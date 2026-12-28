@@ -1,0 +1,64 @@
+#------------------
+# Unified Korea TDF file (based on Korea KTO)
+#------------------
+
+# Theater name shown in the pick list
+name Unified Korea
+
+# Title shown on theater page
+desc Unified Korea - WARNING: Restart BMS after any theatre change.
+
+# Image cover to display on theater page
+bitmap Add-On Unified Korea\Terrdata\theaterdefinition\Unified Korea.tga
+
+# New Terrain assets directory location
+newterraindir TerrData\Korea\NewTerrain
+
+# In general, you can miss out most of these, and it
+# will use the default, unless another theater changes it
+# so probably best to put in explicitly.
+ 
+# Where the campaign directory is
+campaigndir Add-On Unified Korea\Campaign
+
+# Where the terrain data is
+terraindir Terrdata\korea
+
+# Which tileset to use - overrides the global setting in the cfg file
+tileset POLAK
+
+# Where art is loaded from
+artdir Add-On Unified Korea
+
+# Loading screens
+splashdir Add-On Unified Korea\Art\Splash
+
+# Movies directory location (Warning: Base directory is Movies)
+moviedir 
+ 
+# UIsounds directory location
+#uisounddir Sounds
+
+# Default objects directory location
+objectdir Add-On Unified Korea\Terrdata\objects
+
+# Misc textures directory location
+misctexdir Terrdata\misctex
+
+# 3d object files directory location
+3ddatadir Add-On Unified Korea\Terrdata\objects
+
+# Sounds directory location
+sounddir Sounds
+
+# Simdata directory location
+simdatadir Add-On Unified Korea\Sim
+
+# Minimum tacan channel
+mintacan 1
+
+# Use double resolution 2D UI map
+doubleres2dmap 1
+
+# Magnetic declination
+magneticdeclination 0

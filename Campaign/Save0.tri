@@ -1,0 +1,30 @@
+//////////////////////////////////////////////////////////////////////////////
+// SCARLET YALU 2016
+// Win:  U-ROK (2) holds Sinuiju (1210), Pyongyang (2122) and Hamhung (1840)
+//       when the 14 days are up.
+// Lose: any of the three is not held by U-ROK when the 14 days are up.
+// The first day is day 1, so day 15 means 14 full days have passed.
+//////////////////////////////////////////////////////////////////////////////
+// Required. Raise this if you use event numbers above 21.
+#TOTAL_EVENTS 22
+
+#SET_TEMPO 150
+
+#ENDINIT
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #17 win / Event #14 loss, decided when day 15 begins
+//////////////////////////////////////////////////////////////////////////////
+#IF_CAMPAIGN_DAY >= 15
+	#IF_CONTROLLED 2 AND 1210 2122 1840
+		#DO_EVENT 17
+		#END_GAME 17
+		#DO_MONOLOG U-ROK holds the Yalu, Pyongyang and Hamhung -> END GAME
+	#ELSE
+		#DO_EVENT 14
+		#END_GAME 14
+		#DO_MONOLOG 14 days are up, objectives not held -> END GAME
+	#ENDIF
+#ENDIF
+
+#ENDSCRIPT

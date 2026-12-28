@@ -1,0 +1,69 @@
+//////////////////////////////////////////////////////////////////////////////
+// SAPPHIRE NAKDONG 2016
+// Win:  Daegu (1862) and Gwangju (1960) are both held by the US (1) or
+//       Japan (3), in any combination. Ends as soon as that happens.
+// Lose: that has not happened when the 14 days are up.
+// The first day is day 1, so day 15 means 14 full days have passed.
+//////////////////////////////////////////////////////////////////////////////
+// Required. Raise this if you use event numbers above 21.
+#TOTAL_EVENTS 22
+
+#SET_TEMPO 150
+
+#ENDINIT
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #17 win: one block for each combination of US and Japan
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CONTROLLED 1 AND 1862
+		#IF_CONTROLLED 1 AND 1960
+			#DO_EVENT 17
+			#END_GAME 17
+			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CONTROLLED 1 AND 1862
+		#IF_CONTROLLED 3 AND 1960
+			#DO_EVENT 17
+			#END_GAME 17
+			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CONTROLLED 3 AND 1862
+		#IF_CONTROLLED 1 AND 1960
+			#DO_EVENT 17
+			#END_GAME 17
+			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CONTROLLED 3 AND 1862
+		#IF_CONTROLLED 3 AND 1960
+			#DO_EVENT 17
+			#END_GAME 17
+			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #14 loss: day 15 begins and there has been no win
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CAMPAIGN_DAY >= 15
+		#DO_EVENT 14
+		#END_GAME 14
+		#DO_MONOLOG 14 days are up, Daegu and Gwangju not both held -> END GAME
+	#ENDIF
+#ENDIF
+
+#ENDSCRIPT

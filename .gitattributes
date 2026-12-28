@@ -1,0 +1,8 @@
+# keep every file byte for byte: no line-ending conversion
+* -text
+# never try to merge these
+*.cam binary
+*.tac binary
+*.rsc binary
+*.fmap binary
+*.bml binary

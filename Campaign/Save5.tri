@@ -1,0 +1,23 @@
+//////////////////////////////////////////////////////////////////////////////
+// Unified Korea - blank trigger file
+// No events, no victory, no stalemate and no time limit: the campaign will
+// run until you add your own conditions between #ENDINIT and #ENDSCRIPT.
+// See the KTO Save0-Save5.tri files in Data\Campaign for worked examples.
+//////////////////////////////////////////////////////////////////////////////
+// Required. Raise this if you use event numbers above 21.
+#TOTAL_EVENTS 22
+
+#SET_TEMPO 150
+
+#ENDINIT
+
+//////////////////////////////////////////////////////////////////////////////
+// Example: end the campaign on day 30
+//#IF_CAMPAIGN_DAY >= 30
+//	#PLAY_MOVIE 115
+//	#DO_EVENT 16
+//	#END_GAME 16
+//#ENDIF
+//////////////////////////////////////////////////////////////////////////////
+
+#ENDSCRIPT
