@@ -4,7 +4,7 @@ An add-on theater for Falcon BMS 4.38.2, based on Korea KTO.
 
 This repository holds only the files that differ from default Korea. The setup script copies the rest from your own BMS install, so you need BMS 4.38.2 installed first.
 
-## First-time setup
+## Setup
 
 1. Install GitHub Desktop and sign in.
 2. Choose **File > Clone repository** and pick this repository.
