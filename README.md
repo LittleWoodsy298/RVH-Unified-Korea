@@ -14,13 +14,6 @@ This repository holds only the files that differ from default Korea. The setup s
 4. Open that folder and double-click `Setup\Setup.bat`.
 5. Start BMS, pick Unified Korea on the Theater page, then restart BMS.
 
-## Working together
-
-1. **Before you start:** close BMS and Mission Commander, then click **Fetch origin** and **Pull origin** in GitHub Desktop.
-2. **When you finish:** write a short summary, click **Commit to main**, then **Push origin**.
-
-**Only one person may work on a campaign at a time.** Git cannot merge campaign saves. If two people change the same `.cam` file, one person's work is lost. Agree who has which campaign before you start.
-
 | Files in `Campaign` | Campaign |
 |---|---|
 | `Save0.*` | Scarlet Yalu 2016 |
