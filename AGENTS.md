@@ -10,7 +10,7 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 | Files | Campaign | Story | State |
 |---|---|---|---|
-| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-16 the SA-17, HQ-9 the SA-20A, HQ-7 the SA-8). Triggers written. |
+| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-16 the SA-17, HQ-9 the SA-20A, HQ-7 the SA-8). 2016 has six battalions of our own HQ-17. Triggers written. |
 | `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (185 and 182), including Japanese air defences, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
 | `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
@@ -21,7 +21,7 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 **Agree it with Woody first:**
 - `TerrData/Objects/*.xml` and `Sim/Acdata`: the aircraft, weapon and unit database. A change here affects all six campaigns.
 - Everything in `Art`, including the menu text in `Theater.irc`. The exception is the text for scenarios 5 and 6, which is yours to write in your branch. Don't touch the other lines.
-- `Campaign/Strings.txt`, `Campaign/TePlanes.lst`, `MissionData_XX.xml`, and anything in `Setup`.
+- `Campaign/Strings.txt`, `Campaign/TePlanes.lst`, `Campaign/TeUnits.lst`, `MissionData_XX.xml`, and anything in `Setup`.
 
 **Leave alone:**
 - `Save0` to `Save3`. These are Woody's.
@@ -133,6 +133,8 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **Tankers:** the ROKAF F-15K, F-16s and F-4s refuel from a boom, so they need a KC-135R or KC-10. The KC-130 only has drogues. F-5s can't refuel in the air.
 - **AWACS:** the database has the E-3, E-2C and A-50, but not the ROKAF's E-737. We use the E-3 in its place.
 - **Not in the database:** FA-50, E-737, CN-235 and A330 MRTT.
+- **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
+- **Battalions in the TE editor** are listed by side in `Campaign/TeUnits.lst` (side, subtype, specific). Side 1 is the PRC. A new battalion needs a line there.
 - **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
 - **First owner:** for occupied land, change the owner but leave "first owner" as it was.
 - **Flight altitudes** come from `MissionData_0N.xml`, one per campaign. All six started with the same settings.
