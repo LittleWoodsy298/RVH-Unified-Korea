@@ -1,0 +1,158 @@
+# Briefing for AI agents working on Unified Korea
+
+You are helping someone who is building campaigns for this theater alongside Woody, who started it. This file explains the project, what's yours to change and how we work. `README.md` covers installation. Your own user's instructions come first; use this file for everything they haven't covered.
+
+Current as of 29 December 2026. Check the files before relying on any detail here, because the campaigns change often.
+
+## What this is
+
+Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default Korea (KTO) theater. Its purpose is new campaigns set after Korea has been unified, by one side or the other. There are three stories, each in a 2016 and a 1992 version:
+
+| Files | Campaign | Story | State |
+|---|---|---|---|
+| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and Korea stands alone. | ROK air and helicopter squadrons placed (36 and 32). No ground units. Triggers written. |
+| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. No units. Triggers written. |
+| `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
+
+## What's yours, and what's shared
+
+**Yours to change, in the `emerald-taeryong` branch:** `Save4.*`, `Save5.*`, `MissionData_04.xml` and `MissionData_05.xml`, all in `Campaign`.
+
+**Agree it with Woody first:**
+- `TerrData/Objects/*.xml` and `Sim/Acdata`: the aircraft, weapon and unit database. A change here affects all six campaigns.
+- Everything in `Art`, including the menu text in `Theater.irc`. The exception is the text for scenarios 5 and 6, which is yours to write in your branch. Don't touch the other lines.
+- `Campaign/Strings.txt`, `Campaign/TePlanes.lst`, `MissionData_XX.xml`, and anything in `Setup`.
+
+**Leave alone:**
+- `Save0` to `Save3`. These are Woody's.
+- The PL-8 and PL-12 weapon data. Woody is looking into it personally.
+- The flyable J-11B (`J-11B Flyable`, model 4498). It's an experiment with known problems, including a crash on ejecting.
+- The dogfight module's aircraft list. Adding our custom jets to it caused crashes, so that was undone.
+
+**Never change default Korea.** Every change goes inside this theater's folder. The one accepted exception is the theater's line in `theater.lst`, which Setup adds. If something seems impossible without touching other BMS files, stop and ask.
+
+## Branches: one for each pair of campaigns
+
+Each pair of campaigns is built in its own branch, to keep the work separate:
+
+| Branch | Campaigns | Files that belong there |
+|---|---|---|
+| `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
+| `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
+| `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
+| `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
+
+**The rules**
+1. **Check which branch you're on before you change anything.** If it's the wrong one, stop and tell your user.
+2. **Only change a pair's files in that pair's branch.** This matters most for `.cam` files, because Git can't merge them.
+3. **Make shared changes on `main`,** once they're agreed. Then bring `main` into each campaign branch (in GitHub Desktop: **Branch > Update from main**). The one exception is `Theater.irc`: edit your own scenarios' lines in your own branch, in both copies.
+4. **Merge a campaign branch into `main` when a stage works in game,** not after every edit. Your user and Woody decide when. Keep the branch afterwards and carry on in it.
+5. **If Git reports a conflict in a `.cam` file, stop and ask.** Someone has changed it in the wrong place, and choosing a side throws away the other person's work.
+
+**Switching branches changes the real theater**
+
+The repository is the folder BMS runs from, so switching branches swaps the files BMS loads.
+- Close BMS and Mission Commander first, and commit or discard your changes. Don't carry them across to another branch.
+- On `emerald-taeryong` you see the latest Emerald work, but the other campaigns are only as new as the last update from `main`. That's expected.
+- If BMS is missing files after a switch, run `Setup\Setup.bat` again. It only copies default files that aren't there, and never overwrites anything.
+
+## How we work
+
+1. **Look before you edit.** Read the current file, then make the smallest change that does the job. Someone may have changed it in BMS or Mission Commander since you last looked, so keep edits you didn't make.
+2. **Close BMS and Mission Commander before editing a save.** Afterwards, reload it in the editor before saving from there, or the old version will overwrite yours.
+3. **Back up first,** in a dated folder outside this repository.
+4. **Read the file back afterwards.** Confirm that what you meant to change did change, and that nothing else did.
+5. **Say what's untested.** Reading a file back doesn't prove it works in BMS. Give your user a short list of things to check in game.
+6. **Do what was asked, and offer the rest.** Creative decisions belong to the people building the campaigns: who fights whom, where units go, what counts as winning. If an idea will cause trouble in BMS, say so and suggest an alternative.
+7. **Do one stage at a time.** For example: ownership, then air units, then ground units, then triggers, with a test in between.
+8. **Be honest about history.** Say which facts have a source and which come from memory. Known compromises are fine if they're stated.
+
+### Git
+
+- Switch to the right branch, then pull before you start. Even within a branch, only one person should work on a save at a time: **`.cam` files can't be merged**, so if two people change the same one, one version is lost.
+- Woody commits by hand in GitHub Desktop. Don't commit, push or merge branches unless your user asks you to.
+- Commit only what you meant to change. Leave out files BMS makes while running, such as `tmp.frc`, `tmp.his` and `<campaign name>.ini`. Running a campaign can also alter saves; discard that unless it was deliberate.
+- Git ignores files that match default Korea. If you edit one, run `Setup\Check changed files.bat` so that it's included. Default files are shared, so do this on `main`.
+- The repository is public. Don't put names, email addresses or folder paths from anyone's PC in it.
+
+## House style
+
+**Names**
+- Campaign titles are a colour and a Korean river: `EMERALD TAERYONG 2016`, `EMERALD TAERYONG '92`. The 2016 version comes first. Write `'92`, not `1992`.
+- Team names are "Unified ROK" and "Unified DPRK" in full, "U-ROK" and "U-DPRK" for short.
+- KTO's campaign is written 'Rolling Fire', in single quotes.
+
+**Menu descriptions** (`Theater.irc`; Emerald is scenarios 5 and 6)
+- There are four lines at most. Lines 1 and 2 give the situation, lines 3 and 4 give the goals: `Priority 1: Seize Daegu within 14 days.`
+- Don't add a "Situation:" label or blank lines between them.
+- There are **two copies**, `Art/Main/Theater.irc` and `Art/_FHD/Main/Theater.irc`. Keep them identical.
+- `CAMP_END` shows the length in days. Emerald's is still `-`.
+- The description and the triggers must always say the same thing. Change them together.
+
+**2016 and '92 pairs**
+- Both versions share the same story, map, goals and triggers. Only the equipment and units differ. A change to one usually belongs in the other, so ask your user if it's unclear.
+- '92 uses period equipment: no AMRAAM, no Link 16, no helmet-mounted sights, and nothing that entered service later.
+- We've made two '92 aircraft: `F-16C-32 ROK92` (ROKAF Block 32, no AIM-7) and `F-15CJ 92` (Japanese F-15). Leave the ROKAF F-15K and Block 52 F-16 out of '92.
+
+## Emerald Taeryong: where it stands
+
+- U-ROK owns the whole peninsula, including Osan and Gunsan. The PRC owns its side of the Yalu, so the two share a land border.
+- U-ROK and the PRC are at war, both ways. The US and Japan are allied with U-ROK. They are hostile to the PRC but **not at war with it**, so decide whether they fight.
+- CIS (Russia) is friendly with the PRC and hostile to U-ROK, but not at war.
+- `Save4.tri` and `Save5.tri` have no end conditions, so the campaigns would run forever.
+
+**A sensible order from here**
+1. Agree the goals: what the PRC wants, what U-ROK must hold, and for how many days.
+2. Place air units. A campaign needs at least one squadron with a flyable aircraft, or there's nothing to join. Scarlet Yalu's ROK squadrons are a ready-made order of battle; ask Woody whether to reuse them.
+3. Place ground units and air defence on both sides of the Yalu, with reserves behind them.
+4. Run it at high speed for a day or two. Check that a front line forms, units move and supplies hold.
+5. Write the triggers, then the matching menu text.
+
+## Triggers (`SaveN.tri`)
+
+Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize cities, or lose the beachheads) are good models. Default Korea's own `.tri` files in `Data\Campaign` show more commands.
+
+- We use event 17 for a win and event 14 for a loss, each with `#DO_EVENT` and `#END_GAME`.
+- Day 1 is the first day, so `#IF_CAMPAIGN_DAY >= 15` means 14 full days have passed.
+- `#IF_CONTROLLED <team> AND <ids>` is true if the team holds all of them; `OR` means any of them.
+- Those ids are **campaign ids**, not the object ids some tools show. The two are different numbers for the same place.
+- Every `#IF` needs its own `#ENDIF`. Start the file with a comment that states the win and loss conditions in plain words.
+- Check each condition against the campaign's starting position, so that it can't fire on day 1 by accident.
+
+| Place | Campaign id | | Place | Campaign id |
+|---|---|---|---|---|
+| Sinuiju | 1210 | | Daegu | 1862 |
+| Pyongyang | 2122 | | Busan | 1334 |
+| Hamhung | 1840 | | Gwangju | 1960 |
+
+**Team numbers:** 1 US, 2 U-ROK, 3 Japan, 4 CIS, 5 PRC, 6 U-DPRK, 7 NATO.
+
+## Things worth knowing about BMS
+
+- **Tankers:** the ROKAF F-15K, F-16s and F-4s refuel from a boom, so they need a KC-135R or KC-10. The KC-130 only has drogues. F-5s can't refuel in the air.
+- **AWACS:** the database has the E-3, E-2C and A-50, but not the ROKAF's E-737. We use the E-3 in its place.
+- **Not in the database:** FA-50, E-737, CN-235 and A330 MRTT.
+- **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
+- **First owner:** for occupied land, change the owner but leave "first owner" as it was.
+- **Flight altitudes** come from `MissionData_0N.xml`, one per campaign. All six started with the same settings.
+
+## Editing saves directly
+
+Mission Commander is the normal way to place units and change ownership. Use scripts for bulk changes, and only if you can verify the result. We worked the layout below out by inspection, so confirm it on a copy first. Numbers are little-endian, `0x` offsets are from the start of a record, and team `t` is a number from the list above.
+
+- **Container:** the first int32 points to a directory at the end of the file: an int32 count, then for each section a name length byte, the name, an int32 offset and an int32 size.
+- **Compression** (`cmp`, `obj`, `uni`): LZSS with a 4096-byte ring starting at position 1. Flags are read lowest bit first, and 1 means a literal byte. Matches are two bytes, high byte first: 4 bits of length minus 2, then a 12-bit absolute ring position. Position 0 is reserved.
+- **Section headers:** `obj` is int16 count, int32 raw size, int32 packed size, data. `uni` is int32 size, int16 count, int32 raw size, data. `cmp` is int32 size, int32 raw size, data. BMS and our scripts end `cmp` and `uni` slightly differently, and BMS reads both.
+- **Objectives and units** both start with type (uint16 at `0x00`, repeated at `0x0A`), object id (int32 at `0x02`), X and Y (int16 at `0x0C` and `0x0E`), owner (byte at `0x1C`) and campaign id (uint16 at `0x1D`).
+- **Squadrons** are 1696 bytes each. Every squadron also needs a matching 196-byte row in the squadron table inside `cmp`, or the menu will be wrong. Ids must be unique across both units and objectives.
+- **Relations** (`tea`): how team `a` regards team `b` is an int16 at `0x18 + 0x322*a + 2*b`. 1 is allied, 2 friendly, 3 neutral, 4 hostile, 5 war. Set both directions.
+
+The safest way to add a squadron is to copy a working one of the same type and change only what has to differ.
+
+## Not yet tested in game
+
+- The Sapphire Nakdong beachheads and all the campaign triggers.
+- The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
+- Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
+
+If you learn something the hard way, add it here so that the next agent doesn't have to.
