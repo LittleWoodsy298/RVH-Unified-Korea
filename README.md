@@ -1,18 +1,7 @@
 # Unified Korea
 
-An add-on theater for Falcon BMS 4.38.2, based on Korea KTO.
-
-This repository holds only the files that differ from default Korea. The setup script copies the rest from your own BMS install, so you need BMS 4.38.2 installed first.
-
-## Setup
-
-1. Install GitHub Desktop and sign in.
-2. Choose **File > Clone repository** and pick this repository.
-3. Set **Local path** to the `Data` folder of your BMS install, ending in `Add-On Unified Korea`. For example:
-   `C:\Falcon BMS 4.38\Data\Add-On Unified Korea`
-   The name must match exactly, and the folder must not exist yet.
-4. Open that folder and double-click `Setup\Setup.bat`.
-5. Start BMS, pick Unified Korea on the Theater page, then restart BMS.
+An add-on theater for Falcon BMS 4.38.2, based on KTO.
+Falcon BMS 4.38.2 required.
 
 | Files in `Campaign` | Campaign |
 |---|---|
