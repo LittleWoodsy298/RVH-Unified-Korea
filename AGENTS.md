@@ -10,8 +10,8 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 | Files | Campaign | Story | State |
 |---|---|---|---|
-| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and Korea stands alone. | ROK air and helicopter squadrons placed (36 and 32). No ground units. Triggers written. |
-| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. No units. Triggers written. |
+| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-16 the SA-17, HQ-9 the SA-20A, HQ-7 the SA-8). Triggers written. |
+| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (185 and 182), including Japanese air defences, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
 | `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
 ## What's yours, and what's shared
@@ -92,7 +92,8 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 **2016 and '92 pairs**
 - Both versions share the same story, map, goals and triggers. Only the equipment and units differ. A change to one usually belongs in the other, so ask your user if it's unclear.
 - '92 uses period equipment: no AMRAAM, no Link 16, no helmet-mounted sights, and nothing that entered service later.
-- We've made two '92 aircraft: `F-16C-32 ROK92` (ROKAF Block 32, no AIM-7) and `F-15CJ 92` (Japanese F-15). Leave the ROKAF F-15K and Block 52 F-16 out of '92.
+- We've made five '92 aircraft: `F-16C-32 ROK92` (ROKAF Block 32, no AIM-7), `F-15CJ 92` (Japanese F-15), `F-15C 92` (USAF F-15C), `F-16CG-40` (USAF Block 40, also from the Balkans) and `F-16CJ-50` (USAF Block 50, avionics and weapon stations from the Balkans theater; a little too new for '92, on purpose). Leave the ROKAF F-15K and Block 52 F-16 out of '92.
+- The 2016 USAF Block 40 (`F-16CM-40`) can carry HARM but not the HTS pod. The '92 `F-16CG-40` can carry neither.
 
 ## Emerald Taeryong: where it stands
 

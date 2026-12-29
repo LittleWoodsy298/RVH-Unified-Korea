@@ -40,7 +40,7 @@
 // -----Scenario 1-----
 [ADDTEXT] TXT_SCENARIO_1 "SCARLET YALU 2016"
 [ADDTEXT] TXT_SC_1_LINE_1 "'Rolling Fire' has left Korea unified under the ROK. PRC forces have now pushed into the North."
-[ADDTEXT] TXT_SC_1_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and Korea stands alone."
+[ADDTEXT] TXT_SC_1_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and only Japan still backs Korea."
 [ADDTEXT] TXT_SC_1_LINE_3 "Priority 1: Push the PRC back to the Yalu River within 14 days."
 [ADDTEXT] TXT_SC_1_LINE_4 "Priority 2: Hold Hamhung and the east coast."
 [ADDTEXT] TXT_SC_1_CAMP_END "14"
@@ -51,7 +51,7 @@
 // -----Scenario 2-----
 [ADDTEXT] TXT_SCENARIO_2 "SCARLET YALU '92"
 [ADDTEXT] TXT_SC_2_LINE_1 "'Rolling Fire' has left Korea unified under the ROK. PRC forces have now pushed into the North."
-[ADDTEXT] TXT_SC_2_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and Korea stands alone."
+[ADDTEXT] TXT_SC_2_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and only Japan still backs Korea."
 [ADDTEXT] TXT_SC_2_LINE_3 "Priority 1: Push the PRC back to the Yalu River within 14 days."
 [ADDTEXT] TXT_SC_2_LINE_4 "Priority 2: Hold Hamhung and the east coast."
 [ADDTEXT] TXT_SC_2_CAMP_END "14"

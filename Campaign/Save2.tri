@@ -1,7 +1,7 @@
 //////////////////////////////////////////////////////////////////////////////
 // SAPPHIRE NAKDONG 2016
-// Win:  Daegu (1862) and Busan (1334) are both held by the US (1) or
-//       Japan (3), in any combination. Ends as soon as that happens.
+// Win:  Daegu (1862) and Busan (1334) are both taken from U-DPRK (6) by the
+//       US, U-ROK or Japan, in any combination. Ends as soon as that happens.
 // Lose: that has not happened when the 14 days are up, or both beachheads
 //       are lost: U-DPRK (6) holds every key objective in both of them.
 //         Pohang: airbase (3096), port (2468), city (1912)
@@ -14,48 +14,59 @@
 
 #SET_TEMPO 150
 
+// Runs the starting priorities below (event 12)
+#SET_EVENT 12
+
 #ENDINIT
 
 //////////////////////////////////////////////////////////////////////////////
-// Event #17 win: one block for each combination of US and Japan
+// Event #12 starting priorities, run once at campaign start (0 to 100).
+// Pohang is the east beachhead. Jinju covers Tongyeong and Goseong, and Busan
+// covers Geoje, so together they are the west beachhead.
+//////////////////////////////////////////////////////////////////////////////
+#IF_EVENT_PLAYED 12
+	// US
+	#SET_PAK_PRIORITY 1 1862 100
+	#SET_PAK_PRIORITY 1 1334 95
+	#SET_PAK_PRIORITY 1 1912 90
+	#SET_PAK_PRIORITY 1 1302 90
+	#SET_PAK_PRIORITY 1 3228 20
+	#SET_PAK_PRIORITY 1 2122 20
+	// U-ROK
+	#SET_PAK_PRIORITY 2 1862 100
+	#SET_PAK_PRIORITY 2 1334 95
+	#SET_PAK_PRIORITY 2 1912 90
+	#SET_PAK_PRIORITY 2 1302 90
+	#SET_PAK_PRIORITY 2 3228 20
+	#SET_PAK_PRIORITY 2 2122 20
+	// Japan
+	#SET_PAK_PRIORITY 3 1862 100
+	#SET_PAK_PRIORITY 3 1334 95
+	#SET_PAK_PRIORITY 3 1912 90
+	#SET_PAK_PRIORITY 3 1302 90
+	#SET_PAK_PRIORITY 3 3228 20
+	#SET_PAK_PRIORITY 3 2122 20
+	// U-DPRK
+	#SET_PAK_PRIORITY 6 1912 100
+	#SET_PAK_PRIORITY 6 1302 100
+	#SET_PAK_PRIORITY 6 1862 90
+	#SET_PAK_PRIORITY 6 1334 90
+	#SET_PAK_PRIORITY 6 3228 40
+	#SET_PAK_PRIORITY 6 2122 40
+	#RESET_EVENT 12
+	#DO_MONOLOG Starting priorities set
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #17 win: U-DPRK holds neither Daegu nor Busan. Written this way because
+// US ground may count as U-ROK (2), so it works for the US, U-ROK or Japan.
 //////////////////////////////////////////////////////////////////////////////
 #IF_NOT_EVENT_PLAYED 17
-	#IF_CONTROLLED 1 AND 1862
-		#IF_CONTROLLED 1 AND 1334
-			#DO_EVENT 17
-			#END_GAME 17
-			#DO_MONOLOG Daegu and Busan seized -> END GAME
-		#ENDIF
-	#ENDIF
-#ENDIF
-
-#IF_NOT_EVENT_PLAYED 17
-	#IF_CONTROLLED 1 AND 1862
-		#IF_CONTROLLED 3 AND 1334
-			#DO_EVENT 17
-			#END_GAME 17
-			#DO_MONOLOG Daegu and Busan seized -> END GAME
-		#ENDIF
-	#ENDIF
-#ENDIF
-
-#IF_NOT_EVENT_PLAYED 17
-	#IF_CONTROLLED 3 AND 1862
-		#IF_CONTROLLED 1 AND 1334
-			#DO_EVENT 17
-			#END_GAME 17
-			#DO_MONOLOG Daegu and Busan seized -> END GAME
-		#ENDIF
-	#ENDIF
-#ENDIF
-
-#IF_NOT_EVENT_PLAYED 17
-	#IF_CONTROLLED 3 AND 1862
-		#IF_CONTROLLED 3 AND 1334
-			#DO_EVENT 17
-			#END_GAME 17
-			#DO_MONOLOG Daegu and Busan seized -> END GAME
-		#ENDIF
+	#IF_CONTROLLED 6 OR 1862 1334
+	#ELSE
+		#DO_EVENT 17
+		#END_GAME 17
+		#DO_MONOLOG Daegu and Busan seized -> END GAME
 	#ENDIF
 #ENDIF
 
