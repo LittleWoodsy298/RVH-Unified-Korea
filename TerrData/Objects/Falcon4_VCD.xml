@@ -35658,7 +35658,7 @@
         <CtIdx>5367</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1214464</Flags>
-        <Name>HQ-6A</Name>
+        <Name>HQ-64 (CH-SA-6)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35868,7 +35868,7 @@
         <CtIdx>5371</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1181696</Flags>
-        <Name>HQ-16</Name>
+        <Name>HQ-16 (CH-SA-16)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36008,7 +36008,7 @@
         <CtIdx>5373</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>HQ-16 Search</Name>
+        <Name>IBIS-150</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
