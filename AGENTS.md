@@ -40,6 +40,7 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 | `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
 | `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
 | `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
+| `pla-sams` | None directly | New PLA air defences (HQ-6A, HQ-16) and their database records, until they're tested and merged into `main` |
 | `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
 
 **The rules**
@@ -134,6 +135,8 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **AWACS:** the database has the E-3, E-2C and A-50, but not the ROKAF's E-737. We use the E-3 in its place.
 - **Not in the database:** FA-50, E-737, CN-235 and A330 MRTT.
 - **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
+- **HQ-6A:** ours, 2016 only (its missile was accepted in 2001). Vehicles 5367 (launcher), 5368 (radar) and 5369 (LD-2000 gun truck), battalion 5370, models 4500 to 4502, texture 8842. It has the Skyguard's stats, with four missiles per launcher, and the GDF-005's gun.
+- **HQ-16:** ours, 2016 only (in service from 2011). Vehicles 5371 (launcher), 5372 (guidance radar) and 5373 (search radar), battalion 5374, models 4503 to 4505, texture 8841. It has the SA-17's missiles (30 km) and guidance radar and the Snow Drift search radar, on the SA-10's launcher setup. Scarlet Yalu still uses the SA-17 in its place.
 - **Battalions in the TE editor** are listed by side in `Campaign/TeUnits.lst` (side, subtype, specific). Side 1 is the PRC. A new battalion needs a line there.
 - **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
 - **First owner:** for occupied land, change the owner but leave "first owner" as it was.
@@ -154,6 +157,7 @@ The safest way to add a squadron is to copy a working one of the same type and c
 
 ## Not yet tested in game
 
+- The HQ-6A and HQ-16: models, detection, launching and radar warnings.
 - The Sapphire Nakdong beachheads and all the campaign triggers.
 - The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
 - Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
