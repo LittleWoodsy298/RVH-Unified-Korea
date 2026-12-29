@@ -1,8 +1,12 @@
 //////////////////////////////////////////////////////////////////////////////
 // SAPPHIRE NAKDONG 2016
-// Win:  Daegu (1862) and Gwangju (1960) are both held by the US (1) or
+// Win:  Daegu (1862) and Busan (1334) are both held by the US (1) or
 //       Japan (3), in any combination. Ends as soon as that happens.
-// Lose: that has not happened when the 14 days are up.
+// Lose: that has not happened when the 14 days are up, or both beachheads
+//       are lost: U-DPRK (6) holds every key objective in both of them.
+//         Pohang: airbase (3096), port (2468), city (1912)
+//         West:   Tongyeong port (413) and city (1304), Geoje (287),
+//                 Sacheon city (1300)
 // The first day is day 1, so day 15 means 14 full days have passed.
 //////////////////////////////////////////////////////////////////////////////
 // Required. Raise this if you use event numbers above 21.
@@ -17,40 +21,40 @@
 //////////////////////////////////////////////////////////////////////////////
 #IF_NOT_EVENT_PLAYED 17
 	#IF_CONTROLLED 1 AND 1862
-		#IF_CONTROLLED 1 AND 1960
+		#IF_CONTROLLED 1 AND 1334
 			#DO_EVENT 17
 			#END_GAME 17
-			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+			#DO_MONOLOG Daegu and Busan seized -> END GAME
 		#ENDIF
 	#ENDIF
 #ENDIF
 
 #IF_NOT_EVENT_PLAYED 17
 	#IF_CONTROLLED 1 AND 1862
-		#IF_CONTROLLED 3 AND 1960
+		#IF_CONTROLLED 3 AND 1334
 			#DO_EVENT 17
 			#END_GAME 17
-			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+			#DO_MONOLOG Daegu and Busan seized -> END GAME
 		#ENDIF
 	#ENDIF
 #ENDIF
 
 #IF_NOT_EVENT_PLAYED 17
 	#IF_CONTROLLED 3 AND 1862
-		#IF_CONTROLLED 1 AND 1960
+		#IF_CONTROLLED 1 AND 1334
 			#DO_EVENT 17
 			#END_GAME 17
-			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+			#DO_MONOLOG Daegu and Busan seized -> END GAME
 		#ENDIF
 	#ENDIF
 #ENDIF
 
 #IF_NOT_EVENT_PLAYED 17
 	#IF_CONTROLLED 3 AND 1862
-		#IF_CONTROLLED 3 AND 1960
+		#IF_CONTROLLED 3 AND 1334
 			#DO_EVENT 17
 			#END_GAME 17
-			#DO_MONOLOG Daegu and Gwangju seized -> END GAME
+			#DO_MONOLOG Daegu and Busan seized -> END GAME
 		#ENDIF
 	#ENDIF
 #ENDIF
@@ -62,7 +66,20 @@
 	#IF_CAMPAIGN_DAY >= 15
 		#DO_EVENT 14
 		#END_GAME 14
-		#DO_MONOLOG 14 days are up, Daegu and Gwangju not both held -> END GAME
+		#DO_MONOLOG 14 days are up, Daegu and Busan not both held -> END GAME
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #14 loss: both beachheads are lost
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 17
+	#IF_NOT_EVENT_PLAYED 14
+		#IF_CONTROLLED 6 AND 3096 2468 1912 413 1304 287 1300
+			#DO_EVENT 14
+			#END_GAME 14
+			#DO_MONOLOG Both beachheads lost -> END GAME
+		#ENDIF
 	#ENDIF
 #ENDIF
 
