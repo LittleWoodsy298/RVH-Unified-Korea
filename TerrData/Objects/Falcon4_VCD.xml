@@ -35744,7 +35744,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>35</RadarIdx>
+        <RadarIdx>130</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -35954,7 +35954,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>98</RadarIdx>
+        <RadarIdx>131</RadarIdx>
         <NumberOfCrew>6</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
