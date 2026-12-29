@@ -1,0 +1,7 @@
+Dimensions       = 28 -14.9 16.5 -5.2 5.8 -23.8 0
+TextureSets      = 1
+Switches         = 0
+Dofs             = 6
+AddLOD           = Model_0.bml 300
+AddLOD           = Model_1.bml 3000
+AddLOD           = Model_2.bml 50000
