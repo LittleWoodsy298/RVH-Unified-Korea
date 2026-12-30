@@ -529,22 +529,57 @@ BMS scores 49 areas for each side, from 0 to 100. The start values are:
 | Area | Covers | U-ROK | PRC |
 |---|---|---|---|
 | Pyongyang | Also Nampo and Onch'on | 100 | 100 |
-| Seoul | | 95 | 40 |
-| Kwail | The PRC landing | 85 | 20 |
-| Kusong | Coast from Sinuiju to Pakchon | 80 | 90 |
-| Sunch'on | Anju | 60 | 95 |
-| Sariwon | Hwangju | 60 | 90 |
+| Seoul | | 60 | 20 |
+| Kwail | The PRC landing | 95 | 20 |
+| Kusong | Coast from Sinuiju to Pakchon | 90 | 90 |
+| Sunch'on | Anju | 95 | 95 |
+| Sariwon | Hwangju | 60 | 60 |
 | Kaesong | Road to Seoul | 20 | 30 |
 | Manp'o and Hyesan | Border fighting | 10 | 15 |
+| Fusong, Kilchu and Tangch'on | Northeast, no forces nearby | 0 | 0 |
 | All others, except Japan and Russia | | 10 | 10 |
 
 - **Pyongyang falls:** the PRC sets Seoul to 100, Kaesong to 90 and Pyongyang to 60. The U-ROK sets Seoul to 100.
-- **Anju falls:** the U-ROK sets Sunch'on to 90.
+- **Anju falls:** the U-ROK sets Sunch'on to 100.
 - **The landing is cleared** (U-ROK holds Kwail and Onch'on): the U-ROK sets Kusong to 95 and Kwail to 20.
 - Each shift is undone if the place changes hands again.
 - **Endings, after 20 days:** a win if the U-ROK holds Pyongyang and Seoul and has cleared the landing. A stalemate if it holds both cities but not the landing. A loss if the PRC holds either city. It ends early with a win if the U-ROK also takes Sinuiju, or a loss if the PRC holds both cities.
 
 **Initiative** starts at PRC 90, U-ROK 10, but BMS recalculates it every hour. See the next section.
+
+### How BMS picks targets for brigades
+
+In a playtest on 30 December, brigades on both sides ran northeast along the Yalu. BMS gives each brigade one town or city, and only counts those with a priority above 15 (`SecondaryObjPriority` in `Falcon4.aii`). It picks from towns near the front, and the front included the whole Yalu and Tumen border. The PRC also never got orders to capture towns: its initiative was 51 at 03:00, so BMS chose a counterattack instead of a full offensive.
+
+What changed in `Save4.cam`. **Not run in BMS yet.**
+
+| Where | Objectives | Change |
+|---|---|---|
+| Northeast towns with no ground forces within 8 km | 111 towns | Priority 0. 8 of them do have troops nearby, but another town there already gives those brigades a target. |
+| Other northeast objectives, such as bridges and radar sites | 215 | Priority 0, unless one of the owner's units is there |
+| Coast and inland roads from the Yalu to north of Pyongyang | 39 towns | Priority 40, so both sides look there first |
+| PRC towns in the landing area | 18 towns | Priority 16, the lowest that still counts, so PRC brigades in the north aren't sent there |
+| ROK towns around the landing, and Anbyon-up near Wonsan | 11 towns | Priority 15, so they no longer count as targets |
+
+- **Not at 0:** Fusong, Kilchu and Tangch'on have no forces nearby either, but each anchors one of the 49 areas above. In the old FreeFalcon source, removing an area's main city can crash the game. Both sides' area scores there are 0 instead.
+- **PRC:** starts in a full offensive toward Pyongyang, until 01:00 on day 2. After that, BMS chooses again from its initiative.
+- **U-ROK:** starts on the defensive until the same time.
+- **Landing:** five U-ROK brigades have orders to capture the nearest PRC towns. They are marked as scripted, which should stop BMS from sending them elsewhere.
+
+| Brigade | Target |
+|---|---|
+| 70th Infantry | Onch'on |
+| 5th Armored | Chaeryong-ni |
+| 10th Mechanized | Ullyul |
+| 16th Mechanized | Samch'on |
+| 21st Mechanized | Sugyo-ri |
+
+To check in game:
+
+- [ ] The campaign loads.
+- [ ] No brigades run northeast along the Yalu.
+- [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
+- [ ] The five brigades attack the landing and stay there. They won't go on to the next town by themselves.
 
 ## How BMS sets initiative
 
