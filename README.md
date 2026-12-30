@@ -12,16 +12,6 @@ Falcon BMS 4.38.2 required.
 | `Save4.*` | Taegeukgi Spirit 2016 |
 | `Save5.*` | Taegeukgi Spirit '92 |
 
-Each campaign also has its own `MissionData_0x.xml`, with the same number as its save.
-
-Tell each other before changing shared files, such as the database in `TerrData\Objects`, the menus in `Art` and `Campaign\Strings.txt`.
-
-## If a changed file doesn't show up in GitHub Desktop
-
-Git ignores files that are the same as default Korea. If you edit one of them, double-click `Setup\Check changed files.bat` and answer `y` for that file.
-
-New files show up by themselves. Autosaves are always left out.
-
 ## Threat guide: PRC air defences
 
 | SAM | RWR SA / FC | HARM SA / FC | ALIC SA / FC | SA / EWR | Tracking | Min Rng / Alt | Typical Engagement | Max Range / Alt | ECM | CM |
@@ -35,4 +25,9 @@ New files show up by themselves. Autosaves are always left out.
 | CSA-16 | S / **17** | 17A / 17T | 417 / 217 | CSA-16 TAR | CSA-16 FCR | 0.4nm / 98ft | 16nm / 81,000ft | 18.5nm / 115,000ft | 30nm HOJ | No Effect |
 | LD-2000 (30mm) | --- / **A** | --- / AAA | --- / 692 | --- | OB radar | 0nm / 0ft | 2.5nm / 10,000ft | 2.5nm / 14,000ft | --- | Med |
 
-SA: search radar. FC: fire control radar. OB: on board. HOJ: home on jam. ECM: burn-through range. CM: chaff effectiveness.
+SA: search radar.
+FC: fire control radar.
+OB: on board.
+HOJ: home on jam.
+ECM: burn-through range.
+CM: chaff effectiveness.
