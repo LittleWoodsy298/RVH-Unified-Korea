@@ -193,8 +193,9 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 **Why it matters:** in a Taegeukgi Spirit 2016 playtest on 30 December 2026, brigades on both sides ran northeast along the Yalu instead of fighting for Pyongyang. `Save0` to `Save3` and `Save5` have the same setup: all 857 towns and cities on the map are above 15.
 
 **How BMS picks targets.** This comes from the old open-source Falcon code. The playtest saves fit it, but BMS may differ.
-- Only cities and towns are targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
+- Cities and towns are the main targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
 - BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
+- **Attacks also use other objectives.** In the third playtest, during a full offensive, BMS sent 11 extra PRC brigades to airbases, factories, a naval base and villages, some at priority 0. All but one belonged to a town above 15 (its parent in the objective tree), so set that town to 0 to stop it.
 - Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
 - `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
 - A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
@@ -210,13 +211,17 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **Give each brigade its own town in its starting orders.** In the old code, if two brigades have the same target, only the first keeps it. BMS sends the other one somewhere else, possibly far away.
 - **Never lower a city that is above 80 to 80 or less.** In the old code that can crash the game. Set its area to 0 in the `.tri` file instead.
 - **The priority is shared by both sides.** A town at 0 is no target for either.
+- **Starting orders don't last unless the town fits the order.** From the old code and three playtests: a defend or capture order needs a town within about three objective links of enemy land, and a reserve order needs one further back. Otherwise BMS replaces the order within hours. BMS gives reserves new orders whenever it needs a brigade, so a reserve order doesn't hold a brigade in place.
+- **Look for stranded towns.** A town behind enemy lines still counts as a target and pulls a brigade across the front. P'ihyon did this in `Save4`. Set it to 0, or put a unit there.
+- **Retaken towns become targets to defend.** In `Save4`, when scripted brigades retook Onch'on and Samch'on, BMS pulled two more brigades from Kwaksan and Pyongyang to defend them. We have no fix yet.
+- **Scripted brigades (flag `0x100` in the int32 at `0x27`) kept their orders** in the one playtest that had them. Use it for a single local task. In the old code, a scripted defender whose town falls becomes a reserve and keeps retreating, and a scripted attacker stops at its first town.
 - **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
-- **Other objectives, such as bridges and radar sites, aren't brigade targets.** Lowering them doesn't move brigades, and air missions may ignore them.
+- **Lowering other objectives, such as bridges and factories, doesn't stop brigades.** Lower the town they belong to. Air missions may ignore them once they're lowered.
 - **Played saves don't store priorities.** In the old code, BMS reads them from the campaign file instead, so a change should reach saves too. Orders already given are kept in the save, so start a new campaign for a clean test.
 
 **Where it is stored:** in `obj`, one byte per objective. The byte at `0x2A` of the record gives a length, and the priority is at `0x2B` plus that length.
 
-**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. The stricter version hasn't been tested yet. See the notes in `Campaign/Save4.notes.md`.
+**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. The stricter version, with one town per brigade, hasn't been tested yet. See the notes in `Campaign/Save4.notes.md`.
 
 ## Editing saves directly
 
