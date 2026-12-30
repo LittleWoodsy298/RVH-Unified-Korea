@@ -10,7 +10,7 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 | Files | Campaign | Story | State |
 |---|---|---|---|
-| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-16 the SA-17, HQ-9 the SA-20A, HQ-7 the SA-8). 2016 has six battalions of our own HQ-17. Triggers written. |
+| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-7 the SA-8). 2016 has our own PLA battalions: 3 HQ-9, 6 HQ-12, 6 HQ-16, 5 HQ-6A and 6 HQ-17, with 4 SA-2, 5 SA-8 and 3 SA-10 kept. Triggers written. |
 | `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (185 and 182), including Japanese air defences, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
 | `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
@@ -40,7 +40,7 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 | `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
 | `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
 | `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
-| `pla-sams` | None directly | New PLA air defences (HQ-6A, HQ-9, HQ-12, HQ-16) and their database records, until they're tested and merged into `main` |
+| `pla-sams` | Scarlet Yalu 2016 (`Save0.cam`, so don't edit it on another branch until this is merged) | New PLA air defences (HQ-6A, HQ-9, HQ-12, HQ-16) and their database records, until they're tested and merged into `main` |
 | `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
 
 **The rules**
@@ -136,8 +136,8 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **Not in the database:** FA-50, E-737, CN-235 and A330 MRTT.
 - **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
 - **HQ-6A:** ours, 2016 only (its missile was accepted in 2001). Vehicles 5367 (launcher), 5368 (radar) and 5369 (LD-2000 gun truck), battalion 5370, models 4500 to 4502, texture 8842. It has the Skyguard's stats, with four missiles per launcher, and the GDF-005's gun.
-- **HQ-16:** ours, 2016 only (in service from 2011). Vehicles 5371 (launcher), 5372 (guidance radar) and 5373 (search radar), battalion 5374, models 4503 to 4505, texture 8841. It has the SA-17's missiles (30 km) and guidance radar and the Snow Drift search radar, on the SA-10's launcher setup. Scarlet Yalu still uses the SA-17 in its place.
-- **HQ-9:** ours, 2016 only. Vehicles 5375 (`HQ-9 (CH-SA-9)` launcher), 5376 (`HT-233` guidance radar), 5377 (`Type 305B` search radar) and 5378 (`Type 120` low-altitude radar), battalion 5379, models 4506 to 4509, texture 8843. It has the SA-20A's missiles (150 km), radars and command vehicle, with six launchers instead of four. It shows the SA-20A's symbols on the RWR. Scarlet Yalu still uses the SA-20A in its place.
+- **HQ-16:** ours, 2016 only (in service from 2011). Vehicles 5371 (launcher), 5372 (guidance radar) and 5373 (search radar), battalion 5374, models 4503 to 4505, texture 8841. It has the SA-17's missiles (30 km) and guidance radar and the Snow Drift search radar, on the SA-10's launcher setup.
+- **HQ-9:** ours, 2016 only. Vehicles 5375 (`HQ-9 (CH-SA-9)` launcher), 5376 (`HT-233` guidance radar), 5377 (`Type 305B` search radar) and 5378 (`Type 120` low-altitude radar), battalion 5379, models 4506 to 4509, texture 8843. It has the SA-20A's missiles (150 km), radars and command vehicle, with six launchers instead of four. It shows the SA-20A's symbols on the RWR.
 - **HQ-12:** ours, 2016 only. Vehicles 5380 (`HQ-12 (CH-SA-12)` launcher) and 5381 (`H-200` guidance radar with its towed trailer), battalion 5382, models 4510 and 4511, texture 8844. It has the SA-4's missiles (34 km, short of the real 50 km) and guidance radar, six launchers with two missiles each, and shares the HQ-9's `Type 305B` search radar and command vehicle. It shows the SA-4's guidance symbol on the RWR. The missiles on the rails are part of the model, so they stay after firing.
 - **Names:** the HQ-17 is `HQ-17 (CH-SA-15)`. the HQ-6A's launcher is really the HQ-64, so it's `HQ-64 (CH-SA-6)`. The HQ-16's is `HQ-16 (CH-SA-16)` and its search radar is `IBIS-150`. We found no designation for the HQ-6A's radar or the HQ-16's guidance radar, so they stay `HQ-6A RDR` and `HQ-16 RDR`. The CH-SA numbers are widely used but unconfirmed.
 - **Threat rings** for the 2D map are in `Campaign/Ppt.ini` (code, radius in feet, name). Ours use the NATO designations, like the stock ones: `C6` (HQ-6A, 7 nm, the Skyguard's), `C9` (HQ-9, 80.5 nm, the SA-20's), `C12` (HQ-12, 18.4 nm, its launcher's 34 km; the SA-4's own ring is 32 nm), `C15` (HQ-17, 6.5 nm, the SA-15's) and `C16` (HQ-16, 16 nm, its launcher's 30 km; the SA-17's own ring is 24 nm). Missions save the code and radius with each ring, so changing this file doesn't update rings already placed. If a system gets its own missile, update its ring too.
@@ -162,7 +162,7 @@ The safest way to add a squadron is to copy a working one of the same type and c
 
 ## Not yet tested in game
 
-- The HQ-6A and HQ-16: detection, launching, radar warnings and threat rings. Their models show correctly in the recon view.
+- Scarlet Yalu 2016 with the new PLA air defences. The systems themselves work in a TE.
 - The Sapphire Nakdong beachheads and all the campaign triggers.
 - The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
 - Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
