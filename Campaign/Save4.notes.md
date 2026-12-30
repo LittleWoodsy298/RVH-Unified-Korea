@@ -352,7 +352,7 @@ The Chuncheon helicopter bases have no medium-range cover now, and most of the 2
 
 ## ROK ground forces
 
-212 battalions are placed in `Save4.cam` as of 29 December 2026. 199 of them are active from the start: 189 in 73 brigades, and 10 on their own. The other 13 are 7th Corps reserves that wait for a trigger. Another 64 reserve battalions are planned but not placed. **None of this has been run in BMS yet.** Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
+212 battalions are placed in `Save4.cam` as of 30 December 2026. 162 of them are active from the start: 152 in 65 brigades, and 10 on their own. The other 50 are inactive and wait for a trigger or a set time: 13 of the 7th Corps, and 37 held back on 30 December (see "ROK units held back"). Another 64 reserve battalions are planned but not placed. **None of this has been run in BMS yet.** Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
 
 | # | Force | Task at the start |
 |---|---|---|
@@ -363,18 +363,18 @@ The Chuncheon helicopter bases have no medium-range cover now, and most of the 2
 | 5 | 25th Division | 70th Brigade contains Onch'on, 72nd moves to Kangso, 71st holds Pyongyang |
 | 6 | 3rd Division | Hold Kanggye and the Yalu roads. 23rd Brigade moves to Kanggye. |
 | 7 | 7th Division, 3rd Armored Brigade | Close up on Kapsan and P'ungsan, facing Hyesan |
-| 8 | 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | Hold Hamhung, Wonsan and Kowon, and watch the Yalu gap |
+| 8 | 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | The commandos hold Hamhung, Wonsan and Kowon, and watch the Yalu gap. The 15th Division and the artillery brigade are held back. |
 | 9 | 8th Mechanized Division, 5th Armored Brigade | Contain the landing from Anak to Haeju, and hold Nampo |
 | 10 | 6th Division | 2nd Brigade moves to Pyoksong to reinforce the 21st Mechanized Brigade, and the 19th takes its place at Chaeryong. 7th guards the coast at Yonan against more landings. |
 | 11 | 5th Division, V Corps artillery | 27th Brigade moves to Sinchon, the rest of the division to Haeju, and the corps' three rocket and towed battalions to the Chaeryong road. Its four SP battalions move to positions around Pyoksong. |
-| 12 | Capital Mechanized Division | 1st and Cavalry Brigades gather at Kaesong as the reserve for I and V Corps |
+| 12 | Capital Mechanized Division | Held back. The 1st and Cavalry Brigades were to gather at Kaesong as the reserve for I and V Corps. |
 | 13 | Capital Corps | Hold Seoul and the west coast |
-| 14 | III Corps | Hold the south. The 21st Division screens the northeast. |
-| 15 | 1st Armored Brigade, formerly with II Corps | Reserve near Gaecheon, with no route |
+| 14 | III Corps | Hold the south, mostly with token battalions. The 21st Division screens the northeast. |
+| 15 | 1st Armored Brigade, formerly with II Corps | Held back. Returns near Gaecheon. |
 
 How it is set up:
 
-- **Routes:** 62 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column. The longest takes a foot battalion about 25 hours.
+- **Routes:** 56 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column. The longest takes a foot battalion about 25 hours.
 - **Orders:** every brigade has a town or city as its objective. Brigades whose objective is within about 40 km of the PRC have defend orders, and the rest have reserve orders. Artillery near an artillery site has support orders. The 30th Mechanized Division is kept in reserve.
 - **Why both:** in the older FreeFalcon source, BMS gives brigades new orders soon after the start and deletes their stored routes. Orders and objectives last longer.
 - **Brigades:** each brigade is recorded at the position of its central battalion.
@@ -391,7 +391,27 @@ How it is set up:
 | 7th Artillery Brigade | A, B, rockets | 450,405; 453,420; 448,423 |
 | Corps troops | 517th Air Defense, 7th Engineer | 359,572; 452,415 |
 
-They use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. These have 9999, so they won't arrive on their own. The game program contains a trigger command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
+Both groups of reserves use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. These have 9999, so they won't arrive on their own. The game program contains a trigger command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
+
+### ROK units held back
+
+Made inactive on 30 December 2026, so that the ROK doesn't outweigh the PRC as much. This takes the ROK from 7,712 to 6,206 active vehicles, against 3,790 for the PRC. **Not run in BMS yet.** Nothing brings them back yet.
+
+| Unit | Held back | Still active | Returns at |
+|---|---|---|---|
+| 12th Division | 4 battalions | 1 each of the 51st, 52nd and artillery brigades | Same positions |
+| 22nd Division | 5 battalions | 1 each of the 53rd, 55th, 56th and artillery brigades | Same positions |
+| 102nd Armored Brigade | 2 tank, 1 SP gun | 1 mechanized battalion | Same positions |
+| 3rd Artillery Brigade | 1 SP gun, 1 rocket | 1 SP gun battalion | Same positions |
+| 703rd Commando Regiment | 1 battalion | 1 battalion | Same position |
+| 15th Division | All 9 battalions | None | Same positions |
+| Capital Mechanized Division, 1st and Cavalry Brigades | All 6 battalions | None | Same positions, without their routes to Kaesong |
+| 1st Armored Brigade | All 4 battalions | None | Same positions near Gaecheon |
+| 2nd Artillery Brigade | All 3 battalions | None | Wonsan: 506,581; 501,586; 499,575 |
+
+- **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
+- **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389).
+- **Arrivals:** in the old FreeFalcon source, a battalion only arrives if its own side holds the nearest objective within 25 km. The 1st Armored Brigade should come back before the PRC reaches Gaecheon.
 
 - **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5403 and `Falcon4_UCD.xml` 656. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
@@ -402,7 +422,8 @@ To check in game:
 - [ ] A K200 battalion, such as those at Chongju, shows 33 M113s and no tanks.
 - [ ] After an hour or two, the units with routes are still heading for the places in the table.
 - [ ] Brigades and divisions show up near their battalions.
-- [ ] The 7th Corps reserves don't appear or fight.
+- [ ] The 7th Corps reserves and the held-back units don't appear or fight.
+- [ ] The token battalions show in the south, each under its own brigade.
 
 ## PRC ground forces in the north
 
@@ -493,9 +514,9 @@ BMS scores 49 areas for each side, from 0 to 100. The start values are:
 - [ ] Add engineer battalions near airfields, for both sides.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [x] Update the objectives, for both sides. Written, but not run in BMS yet.
-- [ ] Rebalance the active forces, so that the PRC keeps the initiative.
+- [ ] Rebalance the active forces, so that the PRC keeps the initiative. The ROK ground cuts are done. More PRC group armies and all air changes are on hold.
 - [ ] Add the PRC amphibious forces.
-- [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps.
+- [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps and the units held back.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
 
