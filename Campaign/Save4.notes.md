@@ -519,6 +519,82 @@ BMS scores 49 areas for each side, from 0 to 100. The start values are:
 - Starting values, and `#SHIFT_INITIATIVE` in triggers, only last a few hours. The balance of forces decides the rest.
 - Inactive units don't count until they are activated.
 
+## Reserves on both sides
+
+As of 30 December 2026. It covers reserves in `Save4.cam` that aren't active at the start, and reserves that are planned but not built. The PRC amphibious forces are left out. **None of this has been run in BMS yet.** Vehicles are counted from the unit types in the shared database.
+
+| | In `Save4.cam`, inactive | Planned, not built |
+|---|---|---|
+| ROK ground | 60 battalions, 2,258 vehicles | 64 battalions, 2,555 vehicles, and 19 active battalions that could be held back |
+| ROK air | None | 6 active squadrons that could be held back |
+| PRC ground | 24 battalions, 771 vehicles | 56 battalions, 1,834 vehicles |
+| PRC air | None | 12 squadrons, plus attack helicopters |
+
+For comparison, the active forces at the start are 5,811 ROK and 3,790 PRC vehicles, without air defenses.
+
+### In the campaign file
+
+| Side | Formation | Battalions | Vehicles | Returns at | Arrival |
+|---|---|---|---|---|---|
+| PRC | 65th Group Army: 195th Infantry, 193rd Motorized, 65th Armored, 196th and 70th Mech, 65th SP Artillery | 24 | 771 | Along the highways from Shenyang, Haicheng and Zhuanghe | Needs a trigger or time. Suggested when Chongju falls, or at +24 hours. |
+| ROK | 91st Mech, one battalion of the 71st, 1st Artillery (K9) and 130th Artillery | 10 | 395 | Pyongyang | Set to +24 hours |
+| ROK | 1st Armored Brigade | 4 | 169 | Near Gaecheon | Needs a trigger or time, before the PRC gets there |
+| ROK | 2nd Artillery Brigade | 3 | 89 | Wonsan | Needs a trigger or time |
+| ROK | 15th Division | 9 | 386 | Wonsan and Hamhung | Needs a trigger or time |
+| ROK | Capital Mechanized Division, 1st and Cavalry Brigades | 6 | 268 | North of Seoul | Needs a trigger or time |
+| ROK | 12th and 22nd Divisions, 102nd Armored, 3rd Artillery, 703rd Commandos, less their token battalions | 15 | 594 | Their positions in the south | Needs a trigger or time |
+| ROK | 7th Corps: 26th Mech, Capital Division Artillery, Air Assault, 7th Artillery, corps troops | 13 | 357 | North of Seoul, and Pyongyang for the air assault and 517th Air Defense | Needs a trigger or time |
+
+Units that need a trigger or time have arrival number 9999, so nothing brings them in yet. Positions are in "ROK ground forces" and "PRC ground forces in the north".
+
+### Planned, not built: ROK
+
+The force structure of these 64 battalions was approved on 29 December. They have no positions or arrival times yet. A star marks a unit whose number is unknown or couldn't be confirmed.
+
+| Formation | Corps | Brigades | Battalions | Vehicles |
+|---|---|---|---|---|
+| 11th Mechanized Division | 7th | 9th, 13th, third brigade*, artillery | 13 | 501 |
+| 20th Mechanized Division | 7th | 60th, 61st*, third brigade*, artillery* | 11 | 473 |
+| 26th Mechanized Division | 7th | 73rd, 75th, 76th, artillery | 11 | 473 |
+| 28th Infantry Division | V | Three brigades*, artillery* | 9 | 378 |
+| 2nd Infantry Division | III | 17th, two brigades*, artillery* | 9 | 384 |
+| 7th Infantry Division | II | 3rd | 3 | 130 |
+| 51st Homeland Defense Division | Capital | 167th, 168th, 169th, one battalion each | 3 | 81 |
+| 55th Infantry Division | Army command | 170th, 171st, 172nd, one battalion each | 3 | 81 |
+| 36th Homeland Defense Division | Army command | 107th, 108th, one battalion each | 2 | 54 |
+
+Active now, but suggested as reserves. **Not decided.**
+
+| Group | Units | Battalions | Vehicles | Suggested return |
+|---|---|---|---|---|
+| North of Seoul | 35th, 36th and 100th Infantry Brigades, with one battalion of each staying | 4 | 170 | +72 hours |
+| Around and south of Seoul | One battalion each of the 101st, 102nd and 507th Brigades, 17th Division Artillery and Capital Artillery | 5 | 198 | +72 hours |
+| V Corps artillery | 5th Artillery Brigade (all eight battalions) and the 5th Division's artillery | 10 | 352 | +72 hours, or when the amphibious forces are built |
+| Air, on hold | F-5E: 101st and 201st (Suwon), 105th (Gangneung). F-4E: 152nd, 153rd and 156th (Cheongju). | 6 squadrons | 144 aircraft | Not set |
+
+### Planned, not built: PRC
+
+On hold. Positions for the two group armies are drafted, but aren't in the file. Some of their brigade numbers are from memory and need checking.
+
+| Formation | Units | Battalions | Vehicles | Drafted position | Suggested arrival |
+|---|---|---|---|---|---|
+| 26th Group Army | 8th and 26th Armored, 58th, 138th and 199th Mech, 77th Motorized, 26th SP Artillery | 28 | 917 | Xiuyan to Fengcheng | Start, or +48 hours |
+| 54th Group Army | 11th and 54th Armored, 160th, 127th and 161st Mech, 162nd Motorized, 54th SP Artillery | 28 | 917 | Around Kuandian | +12 hours, or +72 hours |
+
+| Squadrons of 18, on hold | Suggested arrival |
+|---|---|
+| 2 J-16 (Taoxian), Q-5N (Liaoyang), J-7G (Dandong) | Start |
+| 2 J-16 (Taoxian, Pulandian), Q-5N and J-7G (Liaoyang) | +12 hours |
+| Su-30MKK (Taoxian), J-16 (Pulandian) | +24 hours |
+| Su-30MKK (Taoxian), J-7G (Dandong) | +36 hours |
+
+Attack helicopter squadrons are on the to-do list, with no number or base chosen yet.
+
+### What to watch
+
+- **Balance:** BMS counts a unit only once it's active. If the ROK reserves all came back, the ROK would have about 10,600 vehicles, and PRC initiative would drop. Bring ROK reserves in late, or along with PRC ones.
+- **Arrivals by time** use the method from Yalu Fire. Arrivals on an event need `#ACTIVATE_UNITS`, which hasn't been tested.
+
 ## To do
 
 - [ ] Add local PRC air defenses for the Yalu bridges.
