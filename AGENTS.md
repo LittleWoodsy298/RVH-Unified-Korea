@@ -195,7 +195,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 **How BMS picks targets.** This comes from the old open-source Falcon code and five playtests of `Save4`. BMS may differ in places we haven't seen.
 - Cities and towns are the main targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
 - BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
-- **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this, and scripted orders for deep targets don't either (below). Starting with fewer attackers and letting the rest arrive later might, but we haven't tried it.
+- **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this, and scripted orders for deep targets don't either (below). Starting with fewer attackers and letting the rest arrive later might. `Save4` now does this, but we haven't playtested it.
 - Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
 - `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
 - A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
@@ -250,7 +250,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 | Placeholder brigades | Worked for 24 hours |
 | Scripted orders for nearby targets | Worked |
 | Scripted orders for deep targets | Failed for seven of eight brigades |
-| Holding back part of the attackers | Not tried yet |
+| Holding back part of the attackers | In `Save4` now, not playtested yet |
 
 Details are in `Campaign/Save4.notes.md`.
 

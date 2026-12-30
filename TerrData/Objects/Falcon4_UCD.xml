@@ -54469,6 +54469,7 @@
         <ElementCount_12>3</ElementCount_12>
         <ElementCount_13>3</ElementCount_13>
         <ElementCount_14>3</ElementCount_14>
+        <ElementCount_15>3</ElementCount_15>
         <VehicleCtIdx_0>29</VehicleCtIdx_0>
         <VehicleCtIdx_1>29</VehicleCtIdx_1>
         <VehicleCtIdx_2>29</VehicleCtIdx_2>
@@ -54483,7 +54484,8 @@
         <VehicleCtIdx_11>29</VehicleCtIdx_11>
         <VehicleCtIdx_12>29</VehicleCtIdx_12>
         <VehicleCtIdx_13>29</VehicleCtIdx_13>
-        <VehicleCtIdx_14>29</VehicleCtIdx_14>
+        <VehicleCtIdx_14>37</VehicleCtIdx_14>
+        <VehicleCtIdx_15>37</VehicleCtIdx_15>
         <ElementFlags_4>1</ElementFlags_4>
         <Flags>12</Flags>
         <Name>Mech</Name>
