@@ -216,16 +216,34 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 
 ## ROK and Japanese air defenses
 
-73 battalions copied from Scarlet Yalu 2016 with the same positions, names and orders: 69 ROK and 4 Japanese. **Not run in BMS yet.** They are separate from the four air defense battalions in the ROK ground forces below.
+75 battalions: 71 ROK and 4 Japanese. 73 are copied from Scarlet Yalu 2016 with the same names and orders, and 2 are new. 11 of the ROK battalions then moved north, and the rest are where Scarlet Yalu has them. **Not run in BMS yet.** They are separate from the four air defense battalions in the ROK ground forces below.
 
 | Side | Battalions |
 |---|---|
-| ROK | 24 KM-SAM, 7 Hawk, 4 Patriot (one at the THAAD site), 2 Skyguard, 12 base defense (Chun-ma and K263), 20 anti-aircraft gun (K263) |
+| ROK | 25 KM-SAM, 7 Hawk, 5 Patriot (one at the THAAD site), 2 Skyguard, 12 base defense (Chun-ma and K263), 20 anti-aircraft gun (K263) |
 | Japan | 2 Patriot, 1 Hawk, 1 Avenger |
 
 The KM-SAM battalions use Hawk launchers and radars in the database.
 
-They still sit where Scarlet Yalu needs them, so nothing longer-ranged than the Chun-ma covers the ROK forces north of Pyongyang and Hamhung.
+Moved north to cover the ROK ground forces up to the Chinese border:
+
+| Type | From | To | Grid |
+|---|---|---|---|
+| KM-SAM | Dongducheon South | Parwon-ni | 354,658 |
+| KM-SAM | Dongducheon West | Aensapo | 340,606 |
+| KM-SAM | Uijeongbu | Tokchon | 410,651 |
+| KM-SAM | Cheorwon | Jonchon | 421,745 |
+| KM-SAM | Chuncheon North | Jangjin | 571,751 |
+| KM-SAM | Chuncheon South | Sinpo | 573,682 |
+| KM-SAM | Gangneung West | Hoemun-ri | 694,838 |
+| KM-SAM | Gimpo | Chaeryong | 351,499 |
+| Patriot | Seongnam | Nasong-ni | 362,583 |
+| Chun-ma | Yecheon AB | Kaechon AB | 374,651 |
+| Chun-ma | Sacheon AB | Hwangju AB | 362,530 |
+
+Two hypothetical battalions fill the gaps this left near Seoul: a Patriot at Seongnam (no. 1131) and a KM-SAM at Gimpo (no. 1415). They are copies of the ones that moved.
+
+The Chuncheon helicopter bases have no medium-range cover now, and most of the 21st Division in the far northeast is out of reach.
 
 ## ROK ground forces
 
