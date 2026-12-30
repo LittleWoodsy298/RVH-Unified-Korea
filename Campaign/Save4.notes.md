@@ -228,7 +228,7 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 
 ## Neutral commercial shipping
 
-170 single cargo ships in `Save4.cam` (object ids 7701 to 7870) stand in for the traffic on the main sea lanes. They use BMS's five stock cargo ships, shuffled evenly, so the shared database didn't change. **Not run in BMS yet.**
+170 single merchant ships in `Save4.cam` (object ids 7701 to 7870) stand in for the traffic on the main sea lanes. 161 are BMS's five stock cargo ships, shuffled evenly, and 9 are its stock tanker. **Not run in BMS yet.**
 
 They belong to the NATO team, which is neutral to every side here. Default Korea does the same with its own merchant ships.
 
@@ -250,12 +250,24 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
 - **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
 - **Clearance:** routes stay at least 2 km from land.
-- **Unit count:** the save now has 662 units. Default Korea's campaigns have up to 763.
+- **Unit count:** the save now has 706 units, with the fishing fleet. Default Korea's campaigns have up to 763.
 - **Northwest lane:** it passes north of the Liaoning group's patrol box.
+
+### Chinese fishing fleet
+
+44 groups with 198 boats (object ids 7871 to 7914) cover the western half of the Yellow Sea: 16 groups with 72 boats north of Weihai, and 28 with 126 boats south of it. Half the groups have 6 boats and half have 3. **Not run in BMS yet.**
+
+- **Placeholders:** BMS has no fishing boats. Two thirds are small trawlers with the Romeo submarine's model, and one third are large trawlers with the Seawolf's.
+- **They aren't submarines:** each trawler is a copy of the stock cargo ship with another model, so it stays on the surface and has no weapons. Trawlers have fewer hit points than the cargo ship (40 and 70, against 100) and a third of its speed.
+- **Team:** NATO, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
+- **Movement:** each group wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
+- **Database:** new entries at the end of three shared files. `Falcon4_CT.xml` 5395 to 5398, `Falcon4_VCD.xml` 472 and 473, and `Falcon4_UCD.xml` 655 and 656. `Save4.cam` needs them, so always share the save and these three files together.
 
 ### To check in game
 
-- [ ] No side attacks the cargo ships, and they don't attack anyone.
+- [ ] BMS starts and loads the campaign with the new trawler entries.
+- [ ] Trawlers sit at the right height in the water, move slowly, and show the right models.
+- [ ] No side attacks the merchant ships or trawlers, and they don't attack anyone.
 - [ ] Ships follow their lanes, and the 16 late departures leave on time.
 - [ ] Sheltering ships stay where they are, with none on land.
 - [ ] Frame rate is fine near Busan and Incheon.
