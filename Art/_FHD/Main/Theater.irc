@@ -81,10 +81,10 @@
 // -----Scenario 5-----
 [ADDTEXT] TXT_SCENARIO_5 "TAEGEUKGI SPIRIT 2016"
 [ADDTEXT] TXT_SC_5_LINE_1 "Following the peaceful reunion of the Korean peninsula under the ROK, rising tensions have prompted an invasion by the PRC."
-[ADDTEXT] TXT_SC_5_LINE_2 ""
-[ADDTEXT] TXT_SC_5_LINE_3 ""
-[ADDTEXT] TXT_SC_5_LINE_4 ""
-[ADDTEXT] TXT_SC_5_CAMP_END "-"
+[ADDTEXT] TXT_SC_5_LINE_2 "PRC armies are crossing the Yalu and have landed on the west coast. They want Pyongyang first, then Seoul."
+[ADDTEXT] TXT_SC_5_LINE_3 "Priority 1: Hold Pyongyang and Seoul for 20 days."
+[ADDTEXT] TXT_SC_5_LINE_4 "Priority 2: Clear the landing on the west coast and push the PRC back to the Yalu River."
+[ADDTEXT] TXT_SC_5_CAMP_END "20"
 [ADDTEXT] TXT_SC_5_CAMP_STALE "-"
 [ADDTEXT] TXT_SC_5_CAMP_DIFF "-"
 

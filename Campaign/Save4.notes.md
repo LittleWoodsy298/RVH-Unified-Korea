@@ -446,13 +446,54 @@ To check in game:
 - [ ] The 65th's reserves don't appear or fight.
 - [ ] The frame rate and the campaign's speed are still fine with 1,092 units.
 
+## Campaign objectives
+
+Written on 30 December 2026 to Karsten's intent. `Save4.tri` holds the priorities, shifts and endings. **Not run in BMS yet.**
+
+BMS scores 49 areas for each side, from 0 to 100. The start values are:
+
+| Area | Covers | U-ROK | PRC |
+|---|---|---|---|
+| Pyongyang | Also Nampo and Onch'on | 100 | 100 |
+| Seoul | | 95 | 40 |
+| Kwail | The PRC landing | 85 | 20 |
+| Kusong | Coast from Sinuiju to Pakchon | 80 | 90 |
+| Sunch'on | Anju | 60 | 95 |
+| Sariwon | Hwangju | 60 | 90 |
+| Kaesong | Road to Seoul | 20 | 30 |
+| Manp'o and Hyesan | Border fighting | 10 | 15 |
+| All others, except Japan and Russia | | 10 | 10 |
+
+- **Pyongyang falls:** the PRC sets Seoul to 100, Kaesong to 90 and Pyongyang to 60. The U-ROK sets Seoul to 100.
+- **Anju falls:** the U-ROK sets Sunch'on to 90.
+- **The landing is cleared** (U-ROK holds Kwail and Onch'on): the U-ROK sets Kusong to 95 and Kwail to 20.
+- Each shift is undone if the place changes hands again.
+- **Endings, after 20 days:** a win if the U-ROK holds Pyongyang and Seoul and has cleared the landing. A stalemate if it holds both cities but not the landing. A loss if the PRC holds either city. It ends early with a win if the U-ROK also takes Sinuiju, or a loss if the PRC holds both cities.
+
+**Initiative** starts at PRC 90, U-ROK 10, but BMS recalculates it every hour. See the next section.
+
+## How BMS sets initiative
+
+`Falcon4.aii` has `NewInitiativePoints = 1`, the same as default Korea. In the old FreeFalcon source, that setting makes BMS move each side's initiative halfway to a target every hour. The target is 50% active ground vehicles, 40% aircraft and 10% losses, each compared with the enemy. A playtest save from 30 December fits the formula: it gives U-ROK 71 at 17:50, and the save has 72.
+
+| Playtest save | U-ROK vehicles | PRC vehicles | U-ROK aircraft | PRC aircraft | U-ROK initiative | PRC initiative |
+|---|---|---|---|---|---|---|
+| Start | 7,712 | 3,790 | 360 | 376 | 0 | 50 |
+| 02:54 | 7,655 | 3,742 | 330 | 365 | 51 | 49 |
+| 17:50 | 7,409 | 3,118 | 220 | 130 | 72 | 28 |
+
+- In that source, a side needs 50 to counterattack and 55 for a full offensive. An offensive that is under way stops below 40.
+- Starting values, and `#SHIFT_INITIATIVE` in triggers, only last a few hours. The balance of forces decides the rest.
+- Inactive units don't count until they are activated.
+
 ## To do
 
 - [ ] Add local PRC air defenses for the Yalu bridges.
 - [ ] Add attack helicopter squadrons to the PRC, as required.
 - [ ] Add engineer battalions near airfields, for both sides.
 - [ ] Check the combat engineer and supply battalions, for both sides.
-- [ ] Update the objectives, for both sides.
+- [x] Update the objectives, for both sides. Written, but not run in BMS yet.
+- [ ] Rebalance the active forces, so that the PRC keeps the initiative.
 - [ ] Add the PRC amphibious forces.
 - [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.

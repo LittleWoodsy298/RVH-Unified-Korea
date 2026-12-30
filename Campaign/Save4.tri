@@ -1,23 +1,235 @@
 //////////////////////////////////////////////////////////////////////////////
-// Unified Korea - blank trigger file
-// No events, no victory, no stalemate and no time limit: the campaign will
-// run until you add your own conditions between #ENDINIT and #ENDSCRIPT.
-// See the KTO Save0-Save5.tri files in Data\Campaign for worked examples.
+// TAEGEUKGI SPIRIT 2016
+// Win:       U-ROK (2) holds Pyongyang (2122) and Seoul (3228) when the 20 days
+//            are up, and has cleared the PRC landing: it holds Kwail (2094) and
+//            Onch'on (1402). Ends early if it also holds Sinuiju (1210).
+// Stalemate: U-ROK keeps both cities for 20 days, but the landing is not cleared.
+// Lose:      the PRC (5) holds either city when the 20 days are up, or both cities
+//            at any time.
+// The first day is day 1, so day 21 means 20 full days have passed.
 //////////////////////////////////////////////////////////////////////////////
 // Required. Raise this if you use event numbers above 21.
 #TOTAL_EVENTS 22
 
 #SET_TEMPO 150
 
+// Runs the starting priorities below (event 12)
+#SET_EVENT 12
+
 #ENDINIT
 
 //////////////////////////////////////////////////////////////////////////////
-// Example: end the campaign on day 30
-//#IF_CAMPAIGN_DAY >= 30
-//	#PLAY_MOVIE 115
-//	#DO_EVENT 16
-//	#END_GAME 16
-//#ENDIF
+// Event #12 starting priorities, run once at campaign start (0 to 100).
+// Each place stands for a whole area. Pyongyang (2122) also covers Nampo and
+// Onch'on, Kwail (2094) the landing, Kusong (1834) the coast from Sinuiju to
+// Pakchon, Sunch'on (1382) Anju, and Sariwon (1500) Hwangju. Every other area is
+// set to 10 so that BMS does not pick its own. Areas in Japan and Russia are left out.
 //////////////////////////////////////////////////////////////////////////////
+#IF_EVENT_PLAYED 12
+	// U-ROK
+	#SET_PAK_PRIORITY 2 2122 100
+	#SET_PAK_PRIORITY 2 3228 95
+	#SET_PAK_PRIORITY 2 2094 85
+	#SET_PAK_PRIORITY 2 1834 80
+	#SET_PAK_PRIORITY 2 1382 60
+	#SET_PAK_PRIORITY 2 1500 60
+	#SET_PAK_PRIORITY 2 1488 20
+	#SET_PAK_PRIORITY 2 1176 10
+	#SET_PAK_PRIORITY 2 2606 10
+	#SET_PAK_PRIORITY 2 245 10
+	#SET_PAK_PRIORITY 2 237 10
+	#SET_PAK_PRIORITY 2 3196 10
+	#SET_PAK_PRIORITY 2 2500 10
+	#SET_PAK_PRIORITY 2 247 10
+	#SET_PAK_PRIORITY 2 240 10
+	#SET_PAK_PRIORITY 2 252 10
+	#SET_PAK_PRIORITY 2 2520 10
+	#SET_PAK_PRIORITY 2 1868 10
+	#SET_PAK_PRIORITY 2 223 10
+	#SET_PAK_PRIORITY 2 1218 10
+	#SET_PAK_PRIORITY 2 518 10
+	#SET_PAK_PRIORITY 2 1840 10
+	#SET_PAK_PRIORITY 2 1850 10
+	#SET_PAK_PRIORITY 2 2158 10
+	#SET_PAK_PRIORITY 2 1344 10
+	#SET_PAK_PRIORITY 2 1340 10
+	#SET_PAK_PRIORITY 2 1508 10
+	#SET_PAK_PRIORITY 2 1744 10
+	#SET_PAK_PRIORITY 2 1338 10
+	#SET_PAK_PRIORITY 2 3570 10
+	#SET_PAK_PRIORITY 2 1336 10
+	#SET_PAK_PRIORITY 2 2180 10
+	#SET_PAK_PRIORITY 2 466 10
+	#SET_PAK_PRIORITY 2 2016 10
+	#SET_PAK_PRIORITY 2 1278 10
+	#SET_PAK_PRIORITY 2 1936 10
+	#SET_PAK_PRIORITY 2 1912 10
+	#SET_PAK_PRIORITY 2 2004 10
+	#SET_PAK_PRIORITY 2 1862 10
+	#SET_PAK_PRIORITY 2 1990 10
+	#SET_PAK_PRIORITY 2 1334 10
+	#SET_PAK_PRIORITY 2 1302 10
+	#SET_PAK_PRIORITY 2 1312 10
+	#SET_PAK_PRIORITY 2 1318 10
+	// PRC
+	#SET_PAK_PRIORITY 5 2122 100
+	#SET_PAK_PRIORITY 5 3228 40
+	#SET_PAK_PRIORITY 5 2094 20
+	#SET_PAK_PRIORITY 5 1834 90
+	#SET_PAK_PRIORITY 5 1382 95
+	#SET_PAK_PRIORITY 5 1500 90
+	#SET_PAK_PRIORITY 5 1488 30
+	#SET_PAK_PRIORITY 5 1176 15
+	#SET_PAK_PRIORITY 5 2606 15
+	#SET_PAK_PRIORITY 5 245 10
+	#SET_PAK_PRIORITY 5 237 10
+	#SET_PAK_PRIORITY 5 3196 10
+	#SET_PAK_PRIORITY 5 2500 10
+	#SET_PAK_PRIORITY 5 247 10
+	#SET_PAK_PRIORITY 5 240 10
+	#SET_PAK_PRIORITY 5 252 10
+	#SET_PAK_PRIORITY 5 2520 10
+	#SET_PAK_PRIORITY 5 1868 10
+	#SET_PAK_PRIORITY 5 223 10
+	#SET_PAK_PRIORITY 5 1218 10
+	#SET_PAK_PRIORITY 5 518 10
+	#SET_PAK_PRIORITY 5 1840 10
+	#SET_PAK_PRIORITY 5 1850 10
+	#SET_PAK_PRIORITY 5 2158 10
+	#SET_PAK_PRIORITY 5 1344 10
+	#SET_PAK_PRIORITY 5 1340 10
+	#SET_PAK_PRIORITY 5 1508 10
+	#SET_PAK_PRIORITY 5 1744 10
+	#SET_PAK_PRIORITY 5 1338 10
+	#SET_PAK_PRIORITY 5 3570 10
+	#SET_PAK_PRIORITY 5 1336 10
+	#SET_PAK_PRIORITY 5 2180 10
+	#SET_PAK_PRIORITY 5 466 10
+	#SET_PAK_PRIORITY 5 2016 10
+	#SET_PAK_PRIORITY 5 1278 10
+	#SET_PAK_PRIORITY 5 1936 10
+	#SET_PAK_PRIORITY 5 1912 10
+	#SET_PAK_PRIORITY 5 2004 10
+	#SET_PAK_PRIORITY 5 1862 10
+	#SET_PAK_PRIORITY 5 1990 10
+	#SET_PAK_PRIORITY 5 1334 10
+	#SET_PAK_PRIORITY 5 1302 10
+	#SET_PAK_PRIORITY 5 1312 10
+	#SET_PAK_PRIORITY 5 1318 10
+	#RESET_EVENT 12
+	#DO_MONOLOG Starting priorities set
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// MID-CAMPAIGN EVENTS
+// Events 1 to 3 switch on and off as places change hands. No two of them set the
+// same team and place, so any of them can be on together.
+//////////////////////////////////////////////////////////////////////////////
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #1 the PRC holds Pyongyang: it turns to Seoul, and U-ROK guards Seoul
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 5 AND 2122
+	#IF_NOT_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 2 3228 100
+		#SET_PAK_PRIORITY 5 2122 60
+		#SET_PAK_PRIORITY 5 3228 100
+		#SET_PAK_PRIORITY 5 1488 90
+		#DO_EVENT 1
+		#DO_MONOLOG Pyongyang lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 2 3228 95
+		#SET_PAK_PRIORITY 5 2122 100
+		#SET_PAK_PRIORITY 5 3228 40
+		#SET_PAK_PRIORITY 5 1488 30
+		#RESET_EVENT 1
+		#DO_MONOLOG Pyongyang no longer held by the PRC
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #2 the PRC holds Anju (1386): U-ROK fights for the road to Pyongyang
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 5 AND 1386
+	#IF_NOT_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 2 1382 90
+		#DO_EVENT 2
+		#DO_MONOLOG Anju lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 2 1382 60
+		#RESET_EVENT 2
+		#DO_MONOLOG Anju no longer held by the PRC
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #3 U-ROK has cleared the landing: it pushes along the coast to the Yalu
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 2 AND 2094 1402
+	#IF_NOT_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 2 2094 20
+		#SET_PAK_PRIORITY 2 1834 95
+		#DO_EVENT 3
+		#DO_MONOLOG The PRC landing is cleared
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 2 2094 85
+		#SET_PAK_PRIORITY 2 1834 80
+		#RESET_EVENT 3
+		#DO_MONOLOG The PRC is back on the west coast
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #14 loss: the PRC holds both cities, at any time
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 14
+	#IF_CONTROLLED 5 AND 2122 3228
+		#DO_EVENT 14
+		#END_GAME 14
+		#DO_MONOLOG Pyongyang and Seoul lost -> END GAME
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #17 early win: both cities held, the landing cleared and Sinuiju taken
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 17
+	#IF_CONTROLLED 2 AND 2122 3228 2094 1402 1210
+		#DO_EVENT 17
+		#END_GAME 17
+		#DO_MONOLOG U-ROK is back on the Yalu -> END GAME
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// The 20 days are up: #14 loss, #17 win or #15 stalemate, decided on day 21
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 14
+	#IF_NOT_EVENT_PLAYED 17
+		#IF_CAMPAIGN_DAY >= 21
+			#IF_CONTROLLED 5 OR 2122 3228
+				#DO_EVENT 14
+				#END_GAME 14
+				#DO_MONOLOG 20 days are up, a city is lost -> END GAME
+			#ELSE
+				#IF_CONTROLLED 2 AND 2122 3228 2094 1402
+					#DO_EVENT 17
+					#END_GAME 17
+					#DO_MONOLOG 20 days are up, cities held and landing cleared -> END GAME
+				#ELSE
+					#DO_EVENT 15
+					#END_GAME 15
+					#DO_MONOLOG 20 days are up, the landing is still there -> END GAME
+				#ENDIF
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
 
 #ENDSCRIPT
