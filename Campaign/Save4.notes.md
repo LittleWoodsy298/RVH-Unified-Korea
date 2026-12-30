@@ -22,11 +22,12 @@ BMS doesn't use this file. It records the PRC air and naval forces in `Save4.cam
 
 ## PRC force structure
 
-What is placed in `Save4.cam` as of 29 December 2026.
+What is placed in `Save4.cam` as of 30 December 2026.
 
 | | Units | Strength |
 |---|---|---|
 | Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
+| Air force, from outside the theater | 16 squadrons, 4 of them active at the start | 280 fighters and attack jets, 70 of them at the start |
 | Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
 | Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 HQ-2, 9 HQ-7, 12 anti-aircraft gun |
 | Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
@@ -60,6 +61,34 @@ Each PLAAF regiment or brigade is one BMS squadron. The 48th Regiment is two.
 | Dalian Base | 88th Brigade | J-7G | 24 | Dandong |
 | | 89th Brigade | J-11B | 24 | Pulandian |
 | | 90th Brigade | J-11B, our choice | 24 | Dalian Sanshilipu |
+
+### Air force: reinforcements from outside the theater
+
+Added on 30 December 2026. 16 squadrons in five waves, 280 aircraft. **Not run in BMS yet.** Object ids are 7024 to 7039. The strengths are the shared database's, so BMS shouldn't cut them.
+
+| Arrives | Unit | Aircraft in the campaign | Number | Base in the campaign |
+|---|---|---|---|---|
+| Start | 54th, 18th Division, Changsha | Su-30MKK | 18 | Taoxian |
+| Start | 19th*, 7th Division, Zhangjiakou | J-11B | 16 | Taoxian |
+| Start | 70th, 24th Division, Yangcun | MiG-29S, for the J-10A | 18 | Liaoyang |
+| Start | 72nd, 24th Division, Yangcun | MiG-29S, for the J-10A | 18 | Liaoyang |
+| +12 hours | 85th*, 29th Division, Quzhou | Su-30MKK | 18 | Taoxian |
+| +12 hours | 8th*, 3rd Division, Wuhu | MiG-29S, for the J-10A | 18 | Pulandian |
+| +12 hours | 82nd*, 28th Division, Hangzhou | Q-5N, for the JH-7A | 18 | Liaoyang |
+| +24 hours | 40th*, 14th Division, Nanchang | J-11B | 16 | Pulandian |
+| +24 hours | 9th*, 3rd Division, Wuhu | MiG-29S, for the J-10A | 18 | Dandong |
+| +24 hours | 83rd*, 28th Division, Hangzhou | Q-5N, for the JH-7A | 18 | Kaiyuan-Tieling |
+| +48 hours | 6th*, 2nd Division, Suixi | J-11B | 16 | Weihai |
+| +48 hours | 44th*, 15th Division, Huairen | MiG-29S, for the J-10A | 18 | Taoxian |
+| +48 hours | 176th Brigade, flight test and training | J-16 | 18 | Taoxian |
+| +72 hours | 98th*, 33rd Division, Chongqing | J-11B | 16 | Taoxian |
+| +72 hours | 131st*, 44th Division, Luliang | MiG-29S, for the J-10A | 18 | Liaoyang |
+| +72 hours | 43rd*, 15th Division, Huairen | J-7G, for the J-7E | 18 | Dandong |
+
+- **Sources:** a star marks a unit whose number, base or aircraft is from memory and needs checking. For the rest, Wikipedia confirms the 54th at Changsha with the Su-30MKK, the 70th and 72nd as part of the 24th Division at Yangcun, and a few J-16s with the 176th from 2015. The J-10A for the 24th Division is from memory too. It also confirms that the 7th Division at Zhangjiakou flew the J-11, but not that the 19th did.
+- **J-16:** a full squadron is optimistic for 2016. Only a few had been delivered.
+- **Left out:** the J-20 and Su-35, as too new for 2016.
+- **Parking:** by a count of the parking points in the database, every base has more spots than aircraft. Taoxian is the fullest, with 104 aircraft for 122 spots.
 
 ### Air force: source table
 
@@ -538,9 +567,9 @@ As of 30 December 2026. It covers reserves in `Save4.cam` that aren't active at 
 | | In `Save4.cam`, inactive | Planned, not built |
 |---|---|---|
 | ROK ground | 81 battalions, 3,062 vehicles | 64 battalions, 2,555 vehicles |
-| ROK air | None | 6 active squadrons that could be held back |
+| ROK air | 6 squadrons, 144 aircraft | None |
 | PRC ground | 24 battalions, 771 vehicles | 56 battalions, 1,834 vehicles |
-| PRC air | None | 12 squadrons, plus attack helicopters |
+| PRC air | 12 squadrons, 210 aircraft | Attack helicopters |
 
 For comparison, the active forces at the start are 5,007 ROK and 3,790 PRC vehicles, without air defenses.
 
@@ -558,6 +587,20 @@ For comparison, the active forces at the start are 5,007 ROK and 3,790 PRC vehic
 | ROK | Capital Mechanized Division, 1st and Cavalry Brigades | 6 | 268 | North of Seoul | Needs a trigger or time |
 | ROK | 12th and 22nd Divisions, 102nd Armored, 3rd Artillery, 703rd Commandos, less their token battalions | 15 | 594 | Their positions in the south | Needs a trigger or time |
 | ROK | 7th Corps: 26th Mech, Capital Division Artillery, Air Assault, 7th Artillery, corps troops | 13 | 357 | North of Seoul, and Pyongyang for the air assault and 517th Air Defense | Needs a trigger or time |
+
+Squadrons, all set to arrive by time at their own base:
+
+| Arrives | ROK | PRC |
+|---|---|---|
+| +12 hours | | 85th, 8th, 82nd |
+| +24 hours | | 40th, 9th, 83rd |
+| +48 hours | 159th, F-16C Block 52, Jungwon | 6th, 44th, 176th |
+| +72 hours | 111th, F-16C Block 52, Gwangju | 98th, 131st, 43rd |
+| +96 hours | 152nd and 156th, F-4E, Cheongju | |
+| +120 hours | 101st and 201st, F-5E, Suwon | |
+
+- The PRC squadrons' aircraft and bases are in "Air force: reinforcements from outside the theater".
+- The ROK starts with 216 of its 360 fighters. Every ROK aircraft type keeps at least one squadron active: the 105th for the F-5E and the 153rd for the F-4E. The 161st at Wonju is the campaign's preselected squadron, so it can't be delayed.
 
 Units that need a trigger or time have arrival number 9999, so nothing brings them in yet. Positions are in "ROK ground forces" and "PRC ground forces in the north".
 
@@ -577,8 +620,6 @@ The force structure of these 64 battalions was approved on 29 December. They hav
 | 55th Infantry Division | Army command | 170th, 171st, 172nd, one battalion each | 3 | 81 |
 | 36th Homeland Defense Division | Army command | 107th, 108th, one battalion each | 2 | 54 |
 
-Six active squadrons could be held back too. **Not decided:** F-5E 101st and 201st (Suwon) and 105th (Gangneung), F-4E 152nd, 153rd and 156th (Cheongju).
-
 ### Planned, not built: PRC
 
 On hold. Positions for the two group armies are drafted, but aren't in the file. Some of their brigade numbers are from memory and need checking.
@@ -587,13 +628,6 @@ On hold. Positions for the two group armies are drafted, but aren't in the file.
 |---|---|---|---|---|---|
 | 26th Group Army | 8th and 26th Armored, 58th, 138th and 199th Mech, 77th Motorized, 26th SP Artillery | 28 | 917 | Xiuyan to Fengcheng | Start, or +48 hours |
 | 54th Group Army | 11th and 54th Armored, 160th, 127th and 161st Mech, 162nd Motorized, 54th SP Artillery | 28 | 917 | Around Kuandian | +12 hours, or +72 hours |
-
-| Squadrons of 18, on hold | Suggested arrival |
-|---|---|
-| 2 J-16 (Taoxian), Q-5N (Liaoyang), J-7G (Dandong) | Start |
-| 2 J-16 (Taoxian, Pulandian), Q-5N and J-7G (Liaoyang) | +12 hours |
-| Su-30MKK (Taoxian), J-16 (Pulandian) | +24 hours |
-| Su-30MKK (Taoxian), J-7G (Dandong) | +36 hours |
 
 Attack helicopter squadrons are on the to-do list, with no number or base chosen yet.
 
@@ -609,7 +643,9 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 - [ ] Add engineer battalions near airfields, for both sides.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [x] Update the objectives, for both sides. Written, but not run in BMS yet.
-- [ ] Rebalance the active forces, so that the PRC keeps the initiative. The ROK ground cuts are done. More PRC group armies and all air changes are on hold.
+- [ ] Rebalance the active forces, so that the PRC keeps the initiative. The ROK ground cuts and the squadron changes on both sides are done, but not run in BMS. More PRC group armies are on hold.
+- [ ] Check the squadron waves in BMS: the 6 ROK and 12 PRC squadrons arrive on time and can fly, and the four new PRC squadrons at Taoxian and Liaoyang fly from the start.
+- [ ] Check the numbers of the new PRC squadrons marked with a star.
 - [ ] Add the PRC amphibious forces.
 - [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps and the units held back.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
