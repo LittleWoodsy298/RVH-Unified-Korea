@@ -1,0 +1,87 @@
+Indx 137 - CSA-12 FCR (H-200) - FCR (HQ-12), copy of Pat_Hand
+Prf 1200 (Unused)
+
+CustomSymbolType 2
+
+TimeToLock 2000
+MaxTwstargets 3
+Timeskillfactor 150
+
+Timetosearch1 10000
+Timetosearch2 8000
+Timetosearch3 6000
+Timetoacuire 6000
+Timetoguide 5000
+
+Timetocoast 4000
+
+Rangetosearch1 295293
+Rangetosearch2 275293
+Rangetosearch3 255293
+Rangetoacuire 225270
+Rangetoguide 133670
+
+Sweeptimesearch1 8000
+Sweeptimesearch2 4000
+Sweeptimesearch3 2000
+Sweeptimeacuire 1000
+Sweeptimeguide 500
+
+Sweeptimecoast 1500
+
+Rwrsoundsearch1 209
+Rwrsoundsearch2 209
+Rwrsoundsearch3 209
+Rwrsoundacuire 209
+Rwrsoundguide 95
+
+Rwrsymbolsearch1 112
+Rwrsymbolsearch2 112
+Rwrsymbolsearch3 112
+Rwrsymbolacuire 112
+Rwrsymbolguide 112
+
+Bandsearch1 H
+Bandsearch2 H
+Bandsearch3 H
+Bandacuire H
+Bandguide H
+
+Typesearch1 P
+Typesearch2 P
+Typesearch3 P
+Typeacuire C 
+Typeguide C 
+
+PRIsearch1 828
+PRIsearch2 828
+PRIsearch3 828
+PRIacuire 828
+PRIguide 694
+
+TrackWarning 1
+LaunchWarning 1
+
+AirFireRate 5000
+AirSalvoRate 20000
+Maxmissilesintheair 6
+Maxmissilespertarget 2
+AntennaTrackAzimuthAngle 60
+AntennaSideLobesAzimuthAngle 120
+AntennaTrackElevationAngle 60
+AntennaSideLobesElevationAngle 90
+
+Elevationbumpamounta 30
+Elevationbumpamountb 0
+
+AverageSpeed 1500
+MaxAngleDiffTws 0.0
+MaxRangeDiffTws 0.0
+MaxAngleDiffSam 0.0
+MaxRangeDiffSam 0.0
+MaxNctrRange 0
+NctrDelta 0.0
+
+MinEngagementAlt 82
+MinEngagementRange 16404
+RwrsymbolALR93Override -112

@@ -10,7 +10,47 @@
 
 #SET_TEMPO 150
 
+// Runs the starting priorities below (event 12)
+#SET_EVENT 12
+
 #ENDINIT
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #12 starting priorities, run once at campaign start (0 to 100).
+// Kusong covers Sinuiju and the Yalu crossing. Japan is on U-ROK's team, so
+// its priorities are the same.
+//////////////////////////////////////////////////////////////////////////////
+#IF_EVENT_PLAYED 12
+	// U-ROK
+	#SET_PAK_PRIORITY 2 1834 100
+	#SET_PAK_PRIORITY 2 2122 95
+	#SET_PAK_PRIORITY 2 1840 95
+	#SET_PAK_PRIORITY 2 1382 85
+	#SET_PAK_PRIORITY 2 518 80
+	#SET_PAK_PRIORITY 2 1850 80
+	#SET_PAK_PRIORITY 2 1218 70
+	#SET_PAK_PRIORITY 2 3228 30
+	// Japan
+	#SET_PAK_PRIORITY 3 1834 100
+	#SET_PAK_PRIORITY 3 2122 95
+	#SET_PAK_PRIORITY 3 1840 95
+	#SET_PAK_PRIORITY 3 1382 85
+	#SET_PAK_PRIORITY 3 518 80
+	#SET_PAK_PRIORITY 3 1850 80
+	#SET_PAK_PRIORITY 3 1218 70
+	#SET_PAK_PRIORITY 3 3228 30
+	// PRC
+	#SET_PAK_PRIORITY 5 2122 100
+	#SET_PAK_PRIORITY 5 1840 95
+	#SET_PAK_PRIORITY 5 1382 85
+	#SET_PAK_PRIORITY 5 1834 80
+	#SET_PAK_PRIORITY 5 518 80
+	#SET_PAK_PRIORITY 5 1850 70
+	#SET_PAK_PRIORITY 5 1218 70
+	#SET_PAK_PRIORITY 5 3228 40
+	#RESET_EVENT 12
+	#DO_MONOLOG Starting priorities set
+#ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
 // Event #17 win / Event #14 loss, decided when day 15 begins

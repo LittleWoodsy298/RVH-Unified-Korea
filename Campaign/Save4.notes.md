@@ -155,7 +155,7 @@ The carrier air wing's 24 fighters and 12 helicopters come from a [published fig
 
 Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved since. **The new positions haven't been run in BMS yet.**
 
-The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5356 to 5361, `Falcon4_UCD.xml` 637 to 642). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
+The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5388 to 5393, `Falcon4_UCD.xml` 648 to 653). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
 
 | No. | Group | Route |
 |---|---|---|
@@ -233,7 +233,7 @@ How it is set up:
 
 They use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. These have 9999, so they won't arrive on their own. The game program contains a trigger command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
 
-- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5362 and `Falcon4_UCD.xml` 643. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5394 and `Falcon4_UCD.xml` 654. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
 
 To check in game:

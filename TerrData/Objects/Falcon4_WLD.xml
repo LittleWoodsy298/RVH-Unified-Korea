@@ -15737,4 +15737,284 @@
         <WpnIdx_0>167</WpnIdx_0>
         <WpnCount_0>1</WpnCount_0>
     </WLD>
+    <WLD Num="673">
+        <Name>F-15C 92 Rail</Name>
+        <WpnIdx_0>174</WpnIdx_0>
+        <WpnIdx_1>175</WpnIdx_1>
+        <WpnIdx_2>193</WpnIdx_2>
+        <WpnIdx_3>767</WpnIdx_3>
+        <WpnIdx_4>768</WpnIdx_4>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+    </WLD>
+    <WLD Num="674">
+        <Name>F-15C 92 Body</Name>
+        <WpnIdx_0>167</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="675">
+        <Name>F-16CG/CJ 1/9</Name>
+        <WpnIdx_0>174</WpnIdx_0>
+        <WpnIdx_1>175</WpnIdx_1>
+        <WpnIdx_2>193</WpnIdx_2>
+        <WpnIdx_3>768</WpnIdx_3>
+        <WpnIdx_4>767</WpnIdx_4>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+    </WLD>
+    <WLD Num="676">
+        <Name>F-16CG/CJ 2/8</Name>
+        <WpnIdx_0>174</WpnIdx_0>
+        <WpnIdx_1>175</WpnIdx_1>
+        <WpnIdx_2>193</WpnIdx_2>
+        <WpnIdx_3>767</WpnIdx_3>
+        <WpnIdx_4>768</WpnIdx_4>
+        <WpnIdx_5>776</WpnIdx_5>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+        <WpnCount_5>1</WpnCount_5>
+    </WLD>
+    <WLD Num="677">
+        <Name>F-16CJ 3/7</Name>
+        <WpnIdx_0>174</WpnIdx_0>
+        <WpnIdx_1>175</WpnIdx_1>
+        <WpnIdx_2>149</WpnIdx_2>
+        <WpnIdx_3>157</WpnIdx_3>
+        <WpnIdx_4>227</WpnIdx_4>
+        <WpnIdx_5>239</WpnIdx_5>
+        <WpnIdx_6>355</WpnIdx_6>
+        <WpnIdx_7>362</WpnIdx_7>
+        <WpnIdx_8>256</WpnIdx_8>
+        <WpnIdx_9>258</WpnIdx_9>
+        <WpnIdx_10>260</WpnIdx_10>
+        <WpnIdx_11>262</WpnIdx_11>
+        <WpnIdx_12>286</WpnIdx_12>
+        <WpnIdx_13>287</WpnIdx_13>
+        <WpnIdx_14>288</WpnIdx_14>
+        <WpnIdx_15>292</WpnIdx_15>
+        <WpnIdx_16>322</WpnIdx_16>
+        <WpnIdx_17>346</WpnIdx_17>
+        <WpnIdx_18>357</WpnIdx_18>
+        <WpnIdx_19>358</WpnIdx_19>
+        <WpnIdx_20>363</WpnIdx_20>
+        <WpnIdx_21>323</WpnIdx_21>
+        <WpnIdx_22>293</WpnIdx_22>
+        <WpnIdx_23>146</WpnIdx_23>
+        <WpnIdx_24>147</WpnIdx_24>
+        <WpnIdx_25>148</WpnIdx_25>
+        <WpnIdx_26>229</WpnIdx_26>
+        <WpnIdx_27>193</WpnIdx_27>
+        <WpnIdx_28>59</WpnIdx_28>
+        <WpnIdx_29>60</WpnIdx_29>
+        <WpnIdx_30>767</WpnIdx_30>
+        <WpnIdx_31>768</WpnIdx_31>
+        <WpnIdx_32>765</WpnIdx_32>
+        <WpnIdx_33>772</WpnIdx_33>
+        <WpnIdx_34>776</WpnIdx_34>
+        <WpnIdx_35>326</WpnIdx_35>
+        <WpnIdx_36>327</WpnIdx_36>
+        <WpnIdx_37>328</WpnIdx_37>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+        <WpnCount_5>3</WpnCount_5>
+        <WpnCount_6>3</WpnCount_6>
+        <WpnCount_7>1</WpnCount_7>
+        <WpnCount_8>2</WpnCount_8>
+        <WpnCount_9>2</WpnCount_9>
+        <WpnCount_10>2</WpnCount_10>
+        <WpnCount_11>2</WpnCount_11>
+        <WpnCount_12>1</WpnCount_12>
+        <WpnCount_13>1</WpnCount_13>
+        <WpnCount_14>2</WpnCount_14>
+        <WpnCount_15>1</WpnCount_15>
+        <WpnCount_16>1</WpnCount_16>
+        <WpnCount_17>3</WpnCount_17>
+        <WpnCount_18>3</WpnCount_18>
+        <WpnCount_19>3</WpnCount_19>
+        <WpnCount_20>1</WpnCount_20>
+        <WpnCount_21>1</WpnCount_21>
+        <WpnCount_22>1</WpnCount_22>
+        <WpnCount_23>3</WpnCount_23>
+        <WpnCount_24>3</WpnCount_24>
+        <WpnCount_25>3</WpnCount_25>
+        <WpnCount_26>6</WpnCount_26>
+        <WpnCount_27>1</WpnCount_27>
+        <WpnCount_28>2</WpnCount_28>
+        <WpnCount_29>2</WpnCount_29>
+        <WpnCount_30>1</WpnCount_30>
+        <WpnCount_31>1</WpnCount_31>
+        <WpnCount_32>1</WpnCount_32>
+        <WpnCount_33>1</WpnCount_33>
+        <WpnCount_34>1</WpnCount_34>
+        <WpnCount_35>2</WpnCount_35>
+        <WpnCount_36>2</WpnCount_36>
+        <WpnCount_37>2</WpnCount_37>
+    </WLD>
+    <WLD Num="678">
+        <Name>F-16CG/CJ 4/6</Name>
+        <WpnIdx_0>239</WpnIdx_0>
+        <WpnIdx_1>355</WpnIdx_1>
+        <WpnIdx_2>362</WpnIdx_2>
+        <WpnIdx_3>256</WpnIdx_3>
+        <WpnIdx_4>258</WpnIdx_4>
+        <WpnIdx_5>260</WpnIdx_5>
+        <WpnIdx_6>262</WpnIdx_6>
+        <WpnIdx_7>286</WpnIdx_7>
+        <WpnIdx_8>287</WpnIdx_8>
+        <WpnIdx_9>288</WpnIdx_9>
+        <WpnIdx_10>292</WpnIdx_10>
+        <WpnIdx_11>346</WpnIdx_11>
+        <WpnIdx_12>357</WpnIdx_12>
+        <WpnIdx_13>358</WpnIdx_13>
+        <WpnIdx_14>363</WpnIdx_14>
+        <WpnIdx_15>93</WpnIdx_15>
+        <WpnIdx_16>293</WpnIdx_16>
+        <WpnIdx_17>103</WpnIdx_17>
+        <WpnIdx_18>229</WpnIdx_18>
+        <WpnIdx_19>59</WpnIdx_19>
+        <WpnIdx_20>60</WpnIdx_20>
+        <WpnIdx_21>776</WpnIdx_21>
+        <WpnCount_0>3</WpnCount_0>
+        <WpnCount_1>3</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>2</WpnCount_3>
+        <WpnCount_4>2</WpnCount_4>
+        <WpnCount_5>2</WpnCount_5>
+        <WpnCount_6>2</WpnCount_6>
+        <WpnCount_7>1</WpnCount_7>
+        <WpnCount_8>1</WpnCount_8>
+        <WpnCount_9>2</WpnCount_9>
+        <WpnCount_10>1</WpnCount_10>
+        <WpnCount_11>3</WpnCount_11>
+        <WpnCount_12>3</WpnCount_12>
+        <WpnCount_13>3</WpnCount_13>
+        <WpnCount_14>1</WpnCount_14>
+        <WpnCount_15>1</WpnCount_15>
+        <WpnCount_16>1</WpnCount_16>
+        <WpnCount_17>1</WpnCount_17>
+        <WpnCount_18>6</WpnCount_18>
+        <WpnCount_19>2</WpnCount_19>
+        <WpnCount_20>2</WpnCount_20>
+        <WpnCount_21>1</WpnCount_21>
+    </WLD>
+    <WLD Num="679">
+        <Name>F-16CG/CJ 5</Name>
+        <WpnIdx_0>188</WpnIdx_0>
+        <WpnIdx_1>189</WpnIdx_1>
+        <WpnIdx_2>329</WpnIdx_2>
+        <WpnIdx_3>85</WpnIdx_3>
+        <WpnIdx_4>776</WpnIdx_4>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+    </WLD>
+    <WLD Num="680">
+        <Name>F-16CJ 5L</Name>
+        <WpnIdx_0>179</WpnIdx_0>
+        <WpnIdx_1>191</WpnIdx_1>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+    </WLD>
+    <WLD Num="681">
+        <Name>F-16CG 5R</Name>
+        <WpnIdx_0>180</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="682">
+        <Name>F-16CG 3/7</Name>
+        <WpnIdx_0>174</WpnIdx_0>
+        <WpnIdx_1>175</WpnIdx_1>
+        <WpnIdx_2>149</WpnIdx_2>
+        <WpnIdx_3>227</WpnIdx_3>
+        <WpnIdx_4>239</WpnIdx_4>
+        <WpnIdx_5>355</WpnIdx_5>
+        <WpnIdx_6>362</WpnIdx_6>
+        <WpnIdx_7>256</WpnIdx_7>
+        <WpnIdx_8>258</WpnIdx_8>
+        <WpnIdx_9>260</WpnIdx_9>
+        <WpnIdx_10>262</WpnIdx_10>
+        <WpnIdx_11>286</WpnIdx_11>
+        <WpnIdx_12>287</WpnIdx_12>
+        <WpnIdx_13>288</WpnIdx_13>
+        <WpnIdx_14>292</WpnIdx_14>
+        <WpnIdx_15>322</WpnIdx_15>
+        <WpnIdx_16>346</WpnIdx_16>
+        <WpnIdx_17>357</WpnIdx_17>
+        <WpnIdx_18>358</WpnIdx_18>
+        <WpnIdx_19>363</WpnIdx_19>
+        <WpnIdx_20>323</WpnIdx_20>
+        <WpnIdx_21>293</WpnIdx_21>
+        <WpnIdx_22>146</WpnIdx_22>
+        <WpnIdx_23>147</WpnIdx_23>
+        <WpnIdx_24>148</WpnIdx_24>
+        <WpnIdx_25>229</WpnIdx_25>
+        <WpnIdx_26>193</WpnIdx_26>
+        <WpnIdx_27>59</WpnIdx_27>
+        <WpnIdx_28>60</WpnIdx_28>
+        <WpnIdx_29>767</WpnIdx_29>
+        <WpnIdx_30>768</WpnIdx_30>
+        <WpnIdx_31>772</WpnIdx_31>
+        <WpnIdx_32>776</WpnIdx_32>
+        <WpnIdx_33>326</WpnIdx_33>
+        <WpnIdx_34>327</WpnIdx_34>
+        <WpnIdx_35>328</WpnIdx_35>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>3</WpnCount_4>
+        <WpnCount_5>3</WpnCount_5>
+        <WpnCount_6>1</WpnCount_6>
+        <WpnCount_7>2</WpnCount_7>
+        <WpnCount_8>2</WpnCount_8>
+        <WpnCount_9>2</WpnCount_9>
+        <WpnCount_10>2</WpnCount_10>
+        <WpnCount_11>1</WpnCount_11>
+        <WpnCount_12>1</WpnCount_12>
+        <WpnCount_13>2</WpnCount_13>
+        <WpnCount_14>1</WpnCount_14>
+        <WpnCount_15>1</WpnCount_15>
+        <WpnCount_16>3</WpnCount_16>
+        <WpnCount_17>3</WpnCount_17>
+        <WpnCount_18>3</WpnCount_18>
+        <WpnCount_19>1</WpnCount_19>
+        <WpnCount_20>1</WpnCount_20>
+        <WpnCount_21>1</WpnCount_21>
+        <WpnCount_22>3</WpnCount_22>
+        <WpnCount_23>3</WpnCount_23>
+        <WpnCount_24>3</WpnCount_24>
+        <WpnCount_25>6</WpnCount_25>
+        <WpnCount_26>1</WpnCount_26>
+        <WpnCount_27>2</WpnCount_27>
+        <WpnCount_28>2</WpnCount_28>
+        <WpnCount_29>1</WpnCount_29>
+        <WpnCount_30>1</WpnCount_30>
+        <WpnCount_31>1</WpnCount_31>
+        <WpnCount_32>1</WpnCount_32>
+        <WpnCount_33>2</WpnCount_33>
+        <WpnCount_34>2</WpnCount_34>
+        <WpnCount_35>2</WpnCount_35>
+    </WLD>
+    <WLD Num="683">
+        <Name>F-16CG 5L</Name>
+        <WpnIdx_0>179</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="684">
+        <Name>F-16CJ 5R Empty</Name>
+    </WLD>
 </WLDRecords>
