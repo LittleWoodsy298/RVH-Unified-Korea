@@ -647,7 +647,21 @@ What the playtests show about these orders:
 | 112th Mechanized | Sukch'on |
 | 113th Mechanized | Sunch'on |
 
-**Why not placeholder brigades?** Karsten suggested one-battalion brigades in a far corner, each holding one of the leftover towns. From the old source and the playtests, they wouldn't work here:
+**Placeholder brigades for mountain cities.** Karsten suggested one-battalion foot infantry brigades in a far corner, to cover towns that can't be lowered. Cities above 80 can't, because each anchors an area. Two of those in the mountains are close enough to the front to draw brigades from the start, Manp'o and Hyesan. In earlier playtests, they drew the 190th Mechanized, 40th Armored, 3rd Armored and 113th Mechanized while the PRC wasn't on a full offensive. BMS can send each city one brigade to defend it and one to secure it, so there are four placeholders, near Fuxin in the northwest corner. **Not run in BMS yet.**
+
+| Brigade | Position | Order |
+|---|---|---|
+| 901st | 34,922 | Defend Manp'o |
+| 902nd | 36,924 | Secure Manp'o |
+| 903rd | 38,922 | Defend Hyesan |
+| 904th | 36,918 | Secure Hyesan |
+
+- They share the made-up division number 250.
+- They will probably march toward their cities, which should take days on foot. If they arrive, they become small garrisons.
+- They aren't scripted, because BMS doesn't count a scripted brigade's town as covered.
+- The other mountain cities (Huichon, Tangch'on, Kilchu, Chongjin, Yanji, Fusong and Tonghua) are too far from the front at the start. A defend order there wouldn't last, so a placeholder can't cover them yet. Huichon is the one to watch if the PRC pushes into the hills.
+
+Placeholders wouldn't work for the landing towns or against the PRC's spillover:
 
 - A brigade only keeps a defend order while its side holds the town. The landing towns start under the PRC, so the placeholders would lose their orders in the first hours, before the towns are retaken.
 - For an attacker, fewer free towns means more brigades left over, so more would go northeast.
@@ -663,6 +677,8 @@ To check in game:
 - [ ] The six brigades attack the landing, now that their target towns have priority 15, and the 5th Armored takes Ryonngnam Port early.
 - [ ] After Onch'on and Samch'on are retaken, no brigades leave the northern line for them.
 - [ ] The 1st Armored Brigade moves up to Anju and defends it.
+- [ ] No PRC brigades go to Manp'o or Hyesan, also after the first 25 hours, when the PRC's full offensive may end.
+- [ ] The four placeholder brigades stay out of the way.
 - [ ] The eight PRC brigades with fixed orders drive down the coast and inland roads, and none go northeast.
 - [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
 - [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
