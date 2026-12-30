@@ -778,6 +778,7 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 - [ ] Add local PRC air defenses for the Yalu bridges.
 - [ ] Add attack helicopter squadrons to the PRC, as required.
 - [ ] Add PRC strategic bombers. Aircraft type, numbers, bases and targets are still to be decided.
+- [ ] Find out why the neutral shipping doesn't show up on the 2D map. The cause isn't known yet. Two things to try first: compare what a U-ROK squadron and the NATO observer squadron see, and check whether default Korea's own merchant ships (`Save5`, also on the NATO team) show up there.
 - [ ] Add engineer battalions near airfields, for both sides.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [x] Update the objectives, for both sides. Written, but not run in BMS yet.
