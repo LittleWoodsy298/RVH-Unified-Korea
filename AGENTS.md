@@ -40,7 +40,6 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 | `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
 | `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
 | `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
-| `pla-sams` | Scarlet Yalu 2016 (`Save0.cam`, so don't edit it on another branch until this is merged) | New PLA air defences (HQ-6A, HQ-9, HQ-12, HQ-16) and their database records, until they're tested and merged into `main` |
 | `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
 
 **The rules**
