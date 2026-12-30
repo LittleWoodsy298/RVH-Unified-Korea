@@ -534,7 +534,7 @@ BMS scores 49 areas for each side, from 0 to 100. The start values are:
 | Sunch'on | Anju | 95 | 95 |
 | Sariwon | Hwangju | 60 | 60 |
 | Kaesong | Road to Seoul | 20 | 30 |
-| Manp'o and Hyesan | Border fighting | 10 | 15 |
+| Manp'o, Hyesan, Yanji, Chongjin and Tonghua | Northeast | 0 | 0 |
 | Fusong, Kilchu and Tangch'on | Northeast, no forces nearby | 0 | 0 |
 | All others, except Japan and Russia | | 10 | 10 |
 
@@ -554,7 +554,8 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 
 | Where | Objectives | Change |
 |---|---|---|
-| Northeast towns with no ground forces within 8 km | 111 towns | Priority 0. 8 of them do have troops nearby, but another town there already gives those brigades a target. |
+| Northeast towns with no ground forces within 8 km | 111 towns | Priority 0. 8 of them do have troops nearby. |
+| All other towns east of grid x 345 and north of y 690 | 34 towns | Priority 0, because the attack along the coast comes first. The troops there may disperse. |
 | Other northeast objectives, such as bridges and radar sites | 215 | Priority 0, unless one of the owner's units is there |
 | Sinhwa-ri, near the Yalu, with no ground forces within 25 km | 1 town | Priority 0, so it doesn't draw ROK brigades from Anju |
 | Coast and inland roads from the Yalu to north of Pyongyang | 39 towns | Priority 40, so both sides look there first |
@@ -562,9 +563,9 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 | PRC towns in the landing area | 18 towns | Priority 16, the lowest that still counts, so PRC brigades in the north aren't sent there |
 | ROK towns around the landing, and Anbyon-up near Wonsan | 11 towns | Priority 15, so they no longer count as targets |
 
-- **Off-road towns left alone:** Donglai, Changchun, Weondeung-ri and Nongsa have troops nearby that need a target. Kangnam is next to Pyongyang. Xinmin and Fuxin are on flat ground. Distances come from the terrain's land cover map.
+- **Off-road towns left alone:** Kangnam is next to Pyongyang. Xinmin and Fuxin are on flat ground. Distances come from the terrain's land cover map.
 - **Priority doesn't set routes.** In the old FreeFalcon source, only towns are targets for brigades, and brigades take the cheapest links between objectives. On the 1 km movement map, hills make ground units slower but don't stop them. Only water stops them.
-- **Not at 0:** Fusong, Kilchu and Tangch'on have no forces nearby either, but each anchors one of the 49 areas above. In the old FreeFalcon source, removing an area's main city can crash the game. Both sides' area scores there are 0 instead.
+- **Not at 0:** nine cities north of y 690 and east of x 345: Fusong, Kilchu, Tangch'on, Manp'o, Hyesan, Yanji, Chongjin, Tonghua and Huichon. Each anchors one of the 49 areas above. In the old FreeFalcon source, removing an area's main city can crash the game. Both sides' area scores there are 0 instead, except Huichon's, which is 10. Manp'o and Hyesan are on the front, so BMS can still give each of them one PRC brigade.
 - **PRC:** starts in a full offensive toward Pyongyang, until 01:00 on day 2. After that, BMS chooses again from its initiative.
 - **U-ROK:** starts on the defensive until the same time.
 - **Landing:** five U-ROK brigades have orders to capture the nearest PRC towns. They are marked as scripted, which should stop BMS from sending them elsewhere.
@@ -588,11 +589,22 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 
 BMS still picks its orders, so it may be sent elsewhere. In a rough model of the first orders, that happened in about 1 run in 20 from here, and in about 3 in 4 from its old positions near Gaecheon with Sinhwa-ri still a target. It isn't marked as scripted, because in the old source a scripted reserve would fall back as the front got close.
 
+**Third playtest, 30 December 2026, saved at 08:23 on day 1.** It had the first set of changes in this section, but not the 1st Armored Brigade, the off-road towns or the 34 towns above. The PRC stayed on its full offensive, and most of its brigades attacked along the coast. The towns left in the northeast still drew brigades away:
+
+| Brigade | Sent to |
+|---|---|
+| PRC 118th Motorized | Kuup-tong |
+| PRC 64th Armored | Namong-ni |
+| PRC 191st Mechanized | Kanggye |
+| PRC 6th Armored | Isongmal, near Namong-ni |
+| ROK 2nd Armored | Namong-ni |
+| ROK 29th Infantry | Kisang-dong |
+
 To check in game:
 
 - [ ] The campaign loads.
 - [ ] The 1st Armored Brigade stays behind Anju, and defends the town when the PRC gets close.
-- [ ] No brigades run northeast along the Yalu.
+- [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
 - [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
 - [ ] The five brigades attack the landing and stay there. They won't go on to the next town by themselves.
 
