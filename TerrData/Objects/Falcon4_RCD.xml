@@ -2568,7 +2568,7 @@
     <RCD Num="135">
         <Name>CSA-9/12 EWR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>88</RwrSymbol>
+        <RwrSymbol>17</RwrSymbol>
         <RadarDatIdx>135</RadarDatIdx>
         <HighAltLethality>0.90</HighAltLethality>
         <LowAltLethality>0.40</LowAltLethality>
@@ -2587,7 +2587,7 @@
     <RCD Num="136">
         <Name>CSA-9 TAR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>88</RwrSymbol>
+        <RwrSymbol>17</RwrSymbol>
         <RadarDatIdx>136</RadarDatIdx>
         <HighAltLethality>0.10</HighAltLethality>
         <LowAltLethality>0.05</LowAltLethality>
@@ -2625,7 +2625,7 @@
     <RCD Num="138">
         <Name>LD-2000 FCR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>22</RwrSymbol>
+        <RwrSymbol>16</RwrSymbol>
         <RadarDatIdx>138</RadarDatIdx>
         <HighAltLethality>0.35</HighAltLethality>
         <LowAltLethality>0.55</LowAltLethality>
@@ -2639,6 +2639,82 @@
         <NotchPenalty>0.900</NotchPenalty>
         <NotchSpeed>40.0</NotchSpeed>
         <ChaffChance>30.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="139">
+        <Name>CSA-4 FCR</Name>
+        <RwrSound>212</RwrSound>
+        <RwrSymbol>9</RwrSymbol>
+        <RadarDatIdx>139</RadarDatIdx>
+        <HighAltLethality>0.25</HighAltLethality>
+        <LowAltLethality>0.55</LowAltLethality>
+        <DetectionRange>10.0</DetectionRange>
+        <BeamWidth>4.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.400</LookDownPenalty>
+        <JammingPenalty>0.700</JammingPenalty>
+        <NotchPenalty>0.900</NotchPenalty>
+        <NotchSpeed>67.5</NotchSpeed>
+        <ChaffChance>22.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="140">
+        <Name>CSA-4 TAR</Name>
+        <RwrSound>212</RwrSound>
+        <RwrSymbol>76</RwrSymbol>
+        <RadarDatIdx>140</RadarDatIdx>
+        <HighAltLethality>0.25</HighAltLethality>
+        <LowAltLethality>0.55</LowAltLethality>
+        <DetectionRange>10.0</DetectionRange>
+        <BeamWidth>4.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.400</LookDownPenalty>
+        <JammingPenalty>0.700</JammingPenalty>
+        <NotchPenalty>0.900</NotchPenalty>
+        <NotchSpeed>67.5</NotchSpeed>
+        <ChaffChance>22.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="141">
+        <Name>CSA-1 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>7</RwrSymbol>
+        <RadarDatIdx>141</RadarDatIdx>
+        <HighAltLethality>0.58</HighAltLethality>
+        <LowAltLethality>0.60</LowAltLethality>
+        <DetectionRange>82.0</DetectionRange>
+        <BeamWidth>1.7</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>75.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.150</JammingPenalty>
+        <NotchPenalty>0.260</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>26.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="142">
+        <Name>CSA-1 TAR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>52</RwrSymbol>
+        <RadarDatIdx>142</RadarDatIdx>
+        <HighAltLethality>0.12</HighAltLethality>
+        <LowAltLethality>0.12</LowAltLethality>
+        <DetectionRange>145.0</DetectionRange>
+        <BeamWidth>6.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>36.0</SweepRate>
+        <CoastTime>8.0</CoastTime>
+        <LookDownPenalty>0.000</LookDownPenalty>
+        <JammingPenalty>0.450</JammingPenalty>
+        <NotchPenalty>0.400</NotchPenalty>
+        <NotchSpeed>20.0</NotchSpeed>
+        <ChaffChance>50.0</ChaffChance>
         <Flags>0</Flags>
     </RCD>
 </RCDRecords>

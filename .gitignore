@@ -3,7 +3,6 @@
 /Campaign/BMS\ Companion\ Backup/
 
 # default Korea files, copied from your own BMS install by Setup
-/Art/Resource/Select.idx
 /Art/Resource/Select.irc
 /Art/Splash/Enter0_16x10.jpg
 /Art/Splash/Enter0_16x9.jpg
@@ -40,7 +39,6 @@
 /Art/_FHD/Main.idx
 /Art/_FHD/Main.irc
 /Art/_FHD/MainBg.idx
-/Art/_FHD/Select.idx
 /Art/_FHD/Select.irc
 /Campaign/Atc.ini
 /Campaign/Attrit.pri
