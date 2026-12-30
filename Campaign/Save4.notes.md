@@ -273,6 +273,17 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - [ ] Circuit ships sail on after a stop, and end up near Busan and Kanmon.
 - [ ] Frame rate is fine near Busan, Kanmon and Incheon, and over the fishing fleet.
 
+## Neutral observer squadron (temporary)
+
+For checking the deployments on the 2D map from a neutral side. **Not run in BMS yet. Take it out before release.**
+
+- **Airfield:** Hiroshima Airport (object ids 2302 and 2303) belongs to NATO instead of Japan. Nothing else was based there.
+- **Squadron:** 35th FS with F-16CM-40s (object id 8100), copied from Iron Dagger's `Save2.cam`, with NATO pilots.
+- **NATO team:** switched to active, as in default Korea's `Save5`, which has NATO squadrons. It's still neutral to everyone.
+- **To take it out:** revert the commit that added it, if `Save4.cam` hasn't changed since. Otherwise remove the squadron, give both parts of Hiroshima back to Japan, and set NATO's team flags (byte `0x0E` of its `tea` record) back from 7 to 4.
+
+- [ ] The squadron shows up in the campaign menu, and the 2D map shows the units on every side.
+
 ## ROK squadron basing
 
 The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South. With all of Korea under the ROK, eight have moved north. **Not run in BMS yet.**
