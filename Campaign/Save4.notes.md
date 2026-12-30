@@ -243,7 +243,7 @@ How it is set up:
 - **Brigades:** each brigade is recorded at the position of its central battalion.
 - **Divisions:** BMS works out a division's position from the brigades that share its number. Each division now has its own number. The Capital Mechanized Division has none in real life, so it uses 100. Corps troops have 0, which means no division.
 - **Reserves:** they use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. Units without an arrival time have 9999, so nothing brings them in yet.
-- **Triggers:** the game program contains a command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
+- **Triggers:** `#ACTIVATE_UNITS <campaign id> ...` brings in units that are stored as inactive. A brigade's id brings its battalions too. It ignores who holds the ground, so check that first with `#IF_CONTROLLED`. It worked in the landing tests in Taegeukgi Spirit '92 on 30 December 2026, but hasn't been used for these reserves yet.
 - **Units held back:** made inactive on 30 December 2026, so that the ROK doesn't outweigh the PRC as much. That took the ROK from 7,712 to 6,206 active vehicles, against 3,790 for the PRC, before the later changes.
 - **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
 - **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st (id 8390) and the brigades split around Seoul (ids 8391 to 8396) are set up in the same way.
@@ -485,7 +485,7 @@ The units and their arrival times are in each side's plan. Vehicles are counted 
 ### What to watch
 
 - **Balance:** BMS counts a unit only once it's active. If the ROK reserves all came back, the ROK would have about 10,600 vehicles, and PRC initiative would drop. Bring ROK reserves in late, or along with PRC ones.
-- **Arrivals by time** use the method from Yalu Fire. Arrivals on an event need `#ACTIVATE_UNITS`, which hasn't been tested.
+- **Arrivals by time** use the method from Yalu Fire. Arrivals on an event use `#ACTIVATE_UNITS`, which worked in the landing tests in Taegeukgi Spirit '92. No reserves in `Save4` use it yet.
 
 ## To do
 
@@ -507,9 +507,15 @@ The units and their arrival times are in each side's plan. Vehicles are counted 
 - [ ] Check the squadron waves in BMS: the 6 ROK and 12 PRC squadrons arrive on time and can fly, and the four new PRC squadrons at Taoxian and Liaoyang fly from the start.
 - [ ] Check the numbers of the new PRC squadrons marked with a star.
 - [ ] Check the PRC landing force in BMS.
+- [ ] **Later: test live ship losses and ship counts.** The landing rules (section 7 of the PRC plan) passed a test in Taegeukgi Spirit '92, but the ships were removed by editing the save. In a running campaign, sink some of a fleet's landing ships and save before and after. Check that:
+  - the fleet's ship count in the save drops by the number sunk, and doesn't go back up while the campaign runs or after loading the save
+  - the fleet's smaller load stays away with 9 or fewer of its 13 landing ships left, and both loads with 6 or fewer
+  - sinking escorts doesn't change the count
+  - the number of neutral (NATO) ships stays between about 400 and 440, because the count is measured against its 419
 - [ ] Adjust the amphibious groups' routes and loading times to the new landing schedule: +6, +12 and +18 hours for main force 2, and +24 and +30 for the reserve.
 - [ ] Decide when the ROK reserves without an arrival time come in: the 15th Division, the 2nd Artillery Brigade and the units in the south. A trigger could do it.
-- [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
+- [x] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. It worked in the landing tests in Taegeukgi Spirit '92.
+- [ ] Place the other 64 ROK reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
 
   | Base | Spots | Aircraft based there |
@@ -519,4 +525,11 @@ The units and their arrival times are in each side's plan. Vehicles are counted 
   | Fuxin Airbase | 20 | 24 |
 
   The other PRC bases in use have more spots than aircraft. The ROK and Japanese bases haven't been checked.
-- [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 a
+- [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 aircraft in `Save4.cam`, but in a save made at the start, BMS had cut them to the shared database's 18 (16 for the J-11B). The Japanese F-2A squadron dropped from 24 to 18 too. Keeping 24 means changing the database, which needs Woody's agreement.
+- [x] Check that all 26 PRC squadrons show on the campaign selection screen. Confirmed in BMS. The save's squadron list still had markings from the squadrons they were copied from, and 19 of them were marked inactive. The list now matches the squadrons.
+- [ ] Carry the pilot nationality fix over to the other campaigns. The ROK tanker squadron and the Japanese E-2C squadron were set up with pilots from the US list. This is fixed in both Emerald campaigns, but the same squadrons still need it here:
+
+  | Campaign | Files | Squadron | Pilots should be |
+  |---|---|---|---|
+  | Scarlet Yalu 2016 and '92 | `Save0`, `Save1` | 261st KC-135R | ROK |
+  | Sapphire Nakdong 2016 and '92 | `Save2`, `Save3` | 601st E-2C | Japanese |

@@ -12,7 +12,7 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 |---|---|---|---|
 | `Save0`, `Save1` | Yalu Fire 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies and navies, placed (394 and 398 units, counting the later arrivals). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. Part of the ROK fighter and helicopter force is forward deployed at Hwangju, Koksan, Kalma, Onchon, Sangwon and Okpyongni, but no F-16s: they stay south, at Seosan, Jungwon, Wonju, Gangneung and Gwangju in 2016 and Jungwon in '92. Fighter and attack squadrons on both sides join in waves at the start, +12, +24 and +48 hours. 2016 also has the 110th FS (F-15K, Daegu, +48 hours) and a PRC Mi-24 squadron at Pukchang-up standing in for the Z-10, which isn't in the database. PLA units use some Soviet stand-ins. The PRC air defence network in 2016 is 4 HQ-9, 6 HQ-12, 8 HQ-16, 7 HQ-2, 5 HQ-6A, 9 HQ-7, 7 HQ-17, 3 stock SA-10 and 15 S-60. An HQ-9 at Manpo covers the middle of the North, HQ-16s at Tokchon and Kuum-ni close the gaps behind the front and on the east coast, HQ-2s hold the rear, and four of the radar stations (1, 7, 11 and 12) have HQ-7s. '92 is 28 HQ-2, 35 S-60 and 5 HQ-7, at Dandong Langtou, Anshan, Shenyang Beiling, Uiju and Kaechon. No stock SA-2s are left on the PRC side. Both navies are stock surface groups on both coasts, with no carriers. ROK: Ulsan and Chamsuri groups, plus a Burke with two Gwanggaetos in 2016. PRC: four Type 053H3 groups in 2016 and five Osa II groups in '92, standing in for China's own Osa copy. Five PRC brigades arrive later: at Sinuiju at +24, +72 and +144 hours, Kanggye at +48 and Pukchong at +120, none of them foot infantry. They're numbered after real PLA divisions, but only 112, 113 and 114 were checked. Five ROK brigades arrive too, so that the ROK can keep up: mechanized at Sariwon at +36 and +144 hours and at Wonsan at +60, and armored at Sariwon at +84 and Wonsan at +108. Of their numbers (60, 61, 3, 5 and 26), only 60 and 26 were checked. Triggers written. |
 | `Save2`, `Save3` | Iron Dagger 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, Japanese and DPRK units placed (244 and 240, counting the later landings), with squadrons at Hiroshima, Iwami and Tsushima as well as Iwakuni and Yamaguchi-Ube. DPRK combat squadrons start about 16% under strength, for losses in taking the South. The DPRK squadrons based in the South fly from the start, and those in the North join at +12, +24 and +48 hours. All US and Japanese squadrons start active, on purpose, except the two US Army helicopter squadrons below. A carrier group (stock CVN-70) sits about 117 nm east of Pohang at 900,280 with all its squadrons active from the start. To move it, move its ship unit, its squadrons and their menu rows together. Other allied ships, all stock groups: a surface group as north picket at 830,330 (Burkes in 2016, Virginia/Leahy/Kidd in '92), one off Ulsan at 730,180 (Ticonderoga and Burke, or Belknap/Leahy/Kidd), a Perry in the Korea Strait at 690,110, supply ships for each beach at 735,205 and 650,70, and the earlier groups at 712,240 and 628,86. 2016 also has a JMSDF group (Osumi and two Shiranes) at 770,130; there is none in '92, because the Osumi entered service in 1998. The 2016 air wing is based on CVW-2: VFA-34 (F/A-18C), VFA-2 (F/A-18F), VFA-192 and VFA-137 (F/A-18E), VAQ-136 (EA-18G) and VAW-113 (E-2C). The '92 one is based on CVW-5: VFA-195 and VFA-192 (F/A-18C), VF-154 and VF-21 (F-14A), VA-115 (A-6E), VAQ-136 (EA-6B) and VAW-115 (E-2C), with no weapons from after '92. Some of the stock escorts are newer than '92. The Harriers are on the Wasp at 745,220. Eight more US brigades land at +6 hours (both beaches), then one at +24, +48, +72, +96, +120 and +144, taking turns between the west beach and Pohang. They have no light infantry, because it can't be seen through a targeting pod. Iwakuni also has EA-6Bs and F-15Es: VMAQ-3 and the 391st FS in 2016, VMAQ-4 and the 90th FS in '92. US Army AH-64s and UH-60Ls (1-227th and 2-227th AVN) join at Pohang airbase at +24 hours. The DPRK has 12 Mi-24s at Gumi highway strip, with a made-up regiment number. Bullseye is at Daegu. This includes Japanese air defences, with a Hawk at each of the three extra bases, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
-| `Save4`, `Save5` | **Taegeukgi Spirit 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
+| `Save4`, `Save5` | **Taegeukgi Spirit 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. 2016 has its units, triggers and menu text: start with `Campaign/Save4.briefing.md`. '92 only has ROK and Japanese squadrons, and blank triggers. |
 
 **Old and new names:** the campaigns were renamed on 30 December 2026. Branch names, older commits and some notes still use the old names.
 
@@ -94,7 +94,7 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 - There are four lines at most. Lines 1 and 2 give the situation, lines 3 and 4 give the goals: `Priority 1: Seize Daegu within 14 days.`
 - Don't add a "Situation:" label or blank lines between them.
 - There are **two copies**, `Art/Main/Theater.irc` and `Art/_FHD/Main/Theater.irc`. Keep them identical.
-- `CAMP_END` shows the length in days. Taegeukgi Spirit's is still `-`.
+- `CAMP_END` shows the length in days. Taegeukgi Spirit's is 20 in 2016, and still `-` in '92.
 - The description and the triggers must always say the same thing. Change them together.
 
 **2016 and '92 pairs**
@@ -105,12 +105,26 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 
 ## Taegeukgi Spirit: where it stands
 
+**Working on Taegeukgi Spirit 2016? Read `Campaign/Save4.briefing.md` first.** These files, all in `Campaign`, cover that campaign only:
+
+| File | What's in it |
+|---|---|
+| `Save4.briefing.md` | Where to start: what to read in which order, where things are, decisions already made, known limits and what to do next |
+| `Save4.plan-rok.md` | The ROK's campaign plan: objectives, order of battle, equipment, positions, tasks and reinforcements for air, ground and sea |
+| `Save4.plan-prc.md` | The same for the PRC, with the landing and the ship schedule |
+| `Save4.notes.md` | Development notes: sources, how the units are set up, playtest results, checks to do in BMS, and the to-do list |
+| `Save4.map-*.jpg` | Maps. Each plan lists its own, with what has changed since they were drawn. |
+
+If forces, orders, timings or goals change, update the plans. If you learn how BMS behaves or finish a task, update the notes.
+
+**Both versions**
+
 - U-ROK owns the whole peninsula, including Osan and Gunsan. The PRC owns its side of the Yalu, so the two share a land border.
 - U-ROK and the PRC are at war, both ways. The US and Japan are allied with U-ROK. They are hostile to the PRC but **not at war with it**, so decide whether they fight.
 - CIS (Russia) is friendly with the PRC and hostile to U-ROK, but not at war.
-- `Save4.tri` and `Save5.tri` have no end conditions, so the campaigns would run forever.
+- `Save4.tri` ends the 2016 campaign after 20 days at the latest. `Save5.tri` has no end conditions, so '92 would run forever.
 
-**A sensible order from here**
+**A sensible order for '92**
 1. Agree the goals: what the PRC wants, what U-ROK must hold, and for how many days.
 2. Place air units. A campaign needs at least one squadron with a flyable aircraft, or there's nothing to join. Yalu Fire's ROK squadrons are a ready-made order of battle; ask Woody whether to reuse them.
 3. Place ground units and air defence on both sides of the Yalu, with reserves behind them.

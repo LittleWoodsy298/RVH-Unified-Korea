@@ -27,13 +27,14 @@ These maps were drawn on 29 and 30 December 2026, while the campaign was being b
 | [`Save4.map-prc-3-kanggye-tonghua.jpg`](Save4.map-prc-3-kanggye-tonghua.jpg) | The 161st Division at Kanggye and Tonghua (section 6) | No PRC positions |
 | [`Save4.map-prc-4-hyesan-border-screen.jpg`](Save4.map-prc-4-hyesan-border-screen.jpg) | The 162nd Division at Hyesan, and the border screen (section 6) | No PRC positions |
 | [`Save4.map-prc-5-planned-26th-54th.jpg`](Save4.map-prc-5-planned-26th-54th.jpg) | **Planned, not built:** drafted positions for the 26th and 54th Group Armies (section 6) | Still on hold |
+| [`Save4.map-prc-6-follow-on-landings.jpg`](Save4.map-prc-6-follow-on-landings.jpg) | **Planned, not in the campaign:** where the follow-on landings come ashore, with their hours (section 7) | New |
 | [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 PRC air defense battalions on the border, and the ROK's (section 5) | The ROK moves marked "suggested" have been made |
 | [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 8) | 21 trawlers and 2 merchant ships have moved since |
 
 - **"Nothing here is in the campaign file yet":** maps 1, 3 and 4 still say this, but their units have been placed since. Only the two group armies on map 5 are still missing.
 - **Division numbers:** maps 1, 3 and 4 were drawn before some numbers changed. The 391st, 392nd, 401st, 402nd, 381st, 382nd, 651st and 652nd are now the 139th, 239th, 140th, 240th, 138th, 238th, 165th and 166th.
 - **ROK units:** the blue boxes show the ROK before its reserves were held back.
-- **No map yet:** the landing (section 7) and the naval groups (section 8).
+- **No map yet:** the first landing force (section 7), which map 6 only shows as grey triangles, and the naval groups (section 8).
 
 ## 1. Objectives
 
@@ -456,7 +457,7 @@ The campaign starts about 36 hours after the first landings. 13 combat battalion
 
 ### Planned: follow-on landings
 
-This schedule was approved on 30 December 2026, but isn't in the campaign yet. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
+This schedule was approved on 30 December 2026. It's built in a copy of the campaign, but isn't in the campaign yet. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
 
 | Wave | Brigade | Shore | Task, not a fixed order | Ashore at (hours) |
 |---|---|---|---|---|
@@ -469,20 +470,45 @@ This schedule was approved on 30 December 2026, but isn't in the campaign yet. T
 
 **Air assault at Kwail Airbase,** as long as the PRC holds it: +28 and +52 in wave 1, +69 and +97 in wave 2.
 
-- The landing positions haven't been mapped yet.
+![Planned: follow-on landings](Save4.map-prc-6-follow-on-landings.jpg)
+
+- **Landing positions:** map 6 shows them. They're beside roads, and none shares a square with another unit at the start.
 - BMS will probably send these brigades toward Nampo and Pyongyang rather than along the perimeter, because the landing towns have low priority.
 - The 8th Armored and 58th couldn't be confirmed as 2016 brigades.
 
+### Future option: waves 3 and 4
+
+An idea for later. It isn't scheduled or built. Two more waves could follow the same pattern as wave 2: the same two fleets, order of landing, unloading rate, port and ship rules, and two air assault battalions per wave at Kwail Airbase. Repeating wave 2 every 45 hours fits the ships' sailing and loading times:
+
+| Wave | Vanguard unloads | Main 1 unloads | Main 2 unloads | Reserve unloads | Air assault |
+|---|---|---|---|---|---|
+| 2, for comparison | 69-75 | 87-96 | 97-106 | 107-113 | +69 and +97 |
+| 3 | 114-120 | 132-141 | 142-151 | 152-158 | +114 and +142 |
+| 4 | 159-165 | 177-186 | 187-196 | 197-203 | +159 and +187 |
+
+- **Still to choose:** the brigades, their shores and tasks. Each wave can carry up to 360 vehicles.
+- **Ships:** the routes would have to be extended. They now end at Dalian after wave 2.
+- **Losses:** the ship rules count what is left of each fleet, so later waves are more likely to be cancelled.
+- **When to decide:** after waves 1 and 2 have been played, because the extra units also affect the balance of forces.
+
 ### Planned: when landings stop
 
-These rules are agreed, but not in this campaign yet. They're being tested in Taegeukgi Spirit '92 first.
+These rules are agreed and built in the copy, but not in this campaign yet. They worked in a test in Taegeukgi Spirit '92, where the ships were removed by editing the save. Real sinkings still have to be tested.
+
+What each landing depends on, as built in the copy:
+
+| Landing | The PRC must hold |
+|---|---|
+| North shore | Ryonngnam Port and Chaeryong-ni |
+| South shore | Pipa-got Submarine Base and Okang-ch'on |
+| Air assault | Kwail Airbase |
 
 - **Port lost:** landings through it wait, and go on if the PRC retakes it.
-- **Below 75% of a fleet's ships:** its smaller load, the vanguard's or the reserve's, is cancelled.
-- **Below 50%:** both of the fleet's loads are cancelled.
+- **Below 75% of a fleet's 13 landing ships, so 9 or fewer:** its smaller load, the vanguard's or the reserve's, is cancelled.
+- **Below 50%, so 6 or fewer:** both of the fleet's loads are cancelled.
 - Units already ashore aren't affected.
 
-So that BMS can count the ships, each fleet's 13 landing ships would move to one of the two spare teams: fleet A to U-DPRK and fleet B to CIS. The escorts stay with the PRC. CIS holds 59 places around Vladivostok, next to Korea. They should go to a neutral team first, or they could open a second front.
+So that BMS can count the ships, each fleet's 13 landing ships move to one of the two spare teams: fleet A to U-DPRK and fleet B to CIS. Both teams get the PRC's color on the 2D map, and both are at war with U-ROK. The escorts stay with the PRC, in groups of their own. CIS holds 59 places around Vladivostok, next to Korea. In the copy they go to the neutral team, NATO, because they could open a second front.
 
 ## 8. Sea
 
@@ -535,6 +561,7 @@ Two fleets that always sail together: **fleet A** is the vanguard and main force
 | 2 | B | Main 2 | 74-91 | 91-97 | 97-106 | 113-119 |
 | 2 | B | Reserve | 74-91 | 91-97 | 107-113 | 113-119 |
 
+- **Berths at Dalian:** the vanguard gets a new one, at 34,577. In the '92 test it never left its old one at 30,577. Main force 2 and the reserve use 33,581 and 34,578. Both left on time in the same test.
 - **Fleet B's arrival:** the plan asked for hour 62 at the latest. It arrives at 52, because main force 2 starts to unload then. The reserve waits offshore until 62.
 - **Lift per trip:** 70 vehicles each for the vanguard and the reserve, and 110 for each main force. An LST carries 10 and a cargo ship 60.
 - **Unloading:** about 12 vehicles an hour.
