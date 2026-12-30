@@ -145,7 +145,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 
 | Radar (`Falcon4_RCD.xml`) | Name | Real radar | `.dat` file | RWR | ALIC code (label) |
 |---|---|---|---|---|---|
-| 130 | `CSA-15 FCR` | on the HQ-17 | `HQ-17_RDR` | 15 | 615 (15) |
+| 130 | `CSA-15 FCR` | on the HQ-17 | `HQ-17_RDR` | 15 | 615 (15T) |
 | 131 | `CSA-6 FCR` | HQ-6A radar | `HQ-6A_RDR` | 66 | 206 (6T) |
 | 132 | `CSA-16 FCR` | HQ-16 guidance | `HQ-16_RDR` | 16 | 217 (17T) |
 | 133 | `CSA-16 TAR` | IBIS-150 | `IBIS-150` | S | 417 (17A) |
