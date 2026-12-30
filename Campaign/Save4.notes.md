@@ -495,7 +495,7 @@ Group armies have two divisions each. This is a simplification for BMS, not the 
 | 16th | 161st: 47th and 48th Infantry, 46th Mech. 162nd: 68th, 69th and 49th Infantry. | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
 | 65th | 165th: 194th and 195th Infantry, 193rd Motorized. 166th: 65th Armored, 196th and 70th Mech. | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest are inactive reserves. |
 
-Each group army also has an artillery brigade. Five more engineer battalions stand alone around Dandong, three north of the Yalu and two south of it, to repair the bridges.
+Each group army also has an artillery brigade. Five more engineer battalions stand alone around Dandong, three north of the Yalu and two south of it, to repair the bridges. One of them now stands on Dandong Langtou Airbase. See "Repair engineers".
 
 The 65th's reserves are placed so that they use three highways:
 
@@ -554,6 +554,29 @@ To check in game:
 - [ ] The Mi-28s fly from Kwail Airbase. Check how many there are after an hour.
 - [ ] The six ROK brigades can still counterattack the landing, without crushing it on the first day.
 - [ ] The air assault battalions show up as infantry and move on foot.
+
+## Repair engineers
+
+15 engineer battalions stand on air bases to speed up repairs, added on 30 December 2026. **Not run in BMS yet.** They are active from the start and belong to no brigade or division.
+
+| Side | Bases | Object ids | Numbers |
+|---|---|---|---|
+| ROK | Kalma, Seoul, Suwon, Seosan, Cheongju, Wonju, Gwangju | 8445 to 8451 | 1201 to 1207 |
+| PRC | Shenyang Taoxian, Liaoyang, Pulandian, Kaiyuan-Tieling, Weihai, Yanji, Tonghua | 8452 to 8458 | 701 to 707 |
+| PRC | Dandong Langtou, moved from the group around Dandong | 8340 | 1 |
+
+- **Types:** the existing engineer battalions, 199 for the ROK and 204 for the PRC. The battalion numbers are placeholders.
+- **Repairs happen without engineers too.** In a playtest, Yanji Airbase went from three destroyed parts to one in about 17 hours, with no engineers within 300 km.
+- **What engineers add:** in the old open-source Falcon code, an engineer battalion on the same 1 km square cuts repair time to a quarter. That's why these share a square with the base, and in some cases with its air defense battalion. BMS may differ.
+- **Possible limit:** the old code checks every engineer battalion of a side and keeps only the last answer, so just one per side may count. We don't know whether BMS fixed that.
+- **Orders:** the flags are `0x13A` (scripted, and no planning), with a reserve order for the base. In playtests, loose engineers near the front wandered 10 to 70 km. We haven't tested whether this setup keeps them in place.
+- **Bridges:** the old code only sends engineers to broken bridges on a route. In one playtest save, two PRC engineer battalions inside armored brigades had repair orders for bridges. Those brigades are unchanged.
+
+To check in game:
+
+- [ ] The engineers are still on their bases after a day.
+- [ ] A damaged base with engineers recovers faster than one without.
+- [ ] More than one base per side gets the faster repairs.
 
 ## Campaign objectives
 
@@ -837,7 +860,7 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 - [ ] Add attack helicopter squadrons to the PRC, as required.
 - [ ] Add PRC strategic bombers. Aircraft type, numbers, bases and targets are still to be decided.
 - [ ] Find out why the neutral shipping doesn't show up on the 2D map. The cause isn't known yet. Two things to try first: compare what a U-ROK squadron and the NATO observer squadron see, and check whether default Korea's own merchant ships (`Save5`, also on the NATO team) show up there.
-- [ ] Add engineer battalions near airfields, for both sides.
+- [x] Add engineer battalions near airfields, for both sides. Placed, but not run in BMS yet.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [x] Update the objectives, for both sides. Written, but not run in BMS yet.
 - [ ] Rebalance the active forces, so that the PRC keeps the initiative. The ROK ground cuts and the squadron changes on both sides are done, but not run in BMS. More PRC group armies are on hold.
