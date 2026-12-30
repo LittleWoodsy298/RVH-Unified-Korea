@@ -406,17 +406,17 @@ To check in game:
 
 ## PRC ground forces in the north
 
-145 battalions, placed on 30 December 2026 to Karsten's plan. 125 are active from the start and 20 wait for a trigger. **Not run in BMS yet.** Object ids are 8200 to 8379. Battalion and brigade types are the ones Woody uses in Yalu Fire 2016, with four battalions to a brigade. Every battalion has its own 1 km square.
+145 battalions, placed on 30 December 2026 to Karsten's plan. 121 are active from the start and 24 wait for a trigger. **Not run in BMS yet.** Object ids are 8200 to 8379. Battalion and brigade types are the ones Woody uses in Yalu Fire 2016, with four battalions to a brigade. Every battalion has its own 1 km square.
 
-Group armies have two divisions each. This is a simplification for BMS, not the real organization. Division numbers are made up from the group army number.
+Group armies have two divisions each. This is a simplification for BMS, not the real organization. Division numbers are made up. **They must stay below 255:** BMS 4.38.2 keeps them in one byte while it counts divisions, and the first version, with numbers up to 652, crashed on load in `BuildDivisionData`.
 
 | Group army | Divisions and brigades | Task at the start |
 |---|---|---|
-| 39th | 391st: 116th and 202nd Mech, 3rd Armored (T-90). 392nd: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 116th and 202nd attack Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
-| 40th | 401st: 40th Armored, 118th Motorized, 119th Infantry. 402nd: 64th Armored, 191st and 120th Mech. | Main effort inland. The 119th leads the 40th Armored to T'aech'on and holds the high ground beside Kusong. The 402nd is the reserve north of the Yalu. |
-| 38th | 381st: 6th Armored, 112th and 113th Mech. 382nd: 1st Armored, 114th and 188th Mech. | Active, waiting on the Shenyang highway (381st, artillery) and the coastal highway (382nd) |
+| 39th | 139th: 116th and 202nd Mech, 3rd Armored (T-90). 239th: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 116th and 202nd attack Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
+| 40th | 140th: 40th Armored, 118th Motorized, 119th Infantry. 240th: 64th Armored, 191st and 120th Mech. | Main effort inland. The 119th leads the 40th Armored to T'aech'on and holds the high ground beside Kusong. The 240th is the reserve north of the Yalu. |
+| 38th | 138th: 6th Armored, 112th and 113th Mech. 238th: 1st Armored, 114th and 188th Mech. | Active, waiting on the Shenyang highway (138th, artillery) and the coastal highway (238th) |
 | 16th | 161st: 47th and 48th Infantry, 46th Mech. 162nd: 68th, 69th and 49th Infantry. | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
-| 65th | 651st: 194th and 195th Infantry, 193rd Motorized. 652nd: 65th Armored, 196th and 70th Mech. | The 194th and 195th garrison Shenyang, Benxi, Anshan, Dandong, Xiuyan and Zhuanghe. The rest are inactive reserves. |
+| 65th | 165th: 194th and 195th Infantry, 193rd Motorized. 166th: 65th Armored, 196th and 70th Mech. | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest are inactive reserves. |
 
 Each group army also has an artillery brigade. Five more engineer battalions stand alone around Dandong, three north of the Yalu and two south of it, to repair the bridges.
 
@@ -425,7 +425,7 @@ The 65th's reserves are placed so that they use three highways:
 | Highway | Units |
 |---|---|
 | G1113, Shenyang to Dandong | 193rd Motorized, 65th Armored, 65th SP Artillery |
-| G16, through Xiuyan | 196th Mech |
+| G16, Haicheng to Xiuyan | 196th Mech, 195th Infantry |
 | G11, along the coast through Zhuanghe | 70th Mech |
 
 How it is set up:
