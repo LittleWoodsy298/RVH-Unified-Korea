@@ -38,7 +38,7 @@
 [ADDTEXT] TXT_TEAM_7 "NATO"
 
 // -----Scenario 1-----
-[ADDTEXT] TXT_SCENARIO_1 "SCARLET YALU 2016"
+[ADDTEXT] TXT_SCENARIO_1 "YALU FIRE 2016"
 [ADDTEXT] TXT_SC_1_LINE_1 "'Rolling Fire' has left Korea unified under the ROK. PRC forces have now pushed into the North."
 [ADDTEXT] TXT_SC_1_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and only Japan still backs Korea."
 [ADDTEXT] TXT_SC_1_LINE_3 "Priority 1: Push the PRC back to the Yalu River within 14 days."
@@ -49,7 +49,7 @@
 [ADDTEXT] NOT_USED "Keep this line!"
 
 // -----Scenario 2-----
-[ADDTEXT] TXT_SCENARIO_2 "SCARLET YALU '92"
+[ADDTEXT] TXT_SCENARIO_2 "YALU FIRE '92"
 [ADDTEXT] TXT_SC_2_LINE_1 "'Rolling Fire' has left Korea unified under the ROK. PRC forces have now pushed into the North."
 [ADDTEXT] TXT_SC_2_LINE_2 "Pyongyang and Hamhung are under siege. The West has grown tired of the war, and only Japan still backs Korea."
 [ADDTEXT] TXT_SC_2_LINE_3 "Priority 1: Push the PRC back to the Yalu River within 14 days."
@@ -59,7 +59,7 @@
 [ADDTEXT] TXT_SC_2_CAMP_DIFF "-"
 
 // -----Scenario 3-----
-[ADDTEXT] TXT_SCENARIO_3 "SAPPHIRE NAKDONG 2016"
+[ADDTEXT] TXT_SCENARIO_3 "IRON DAGGER 2016"
 [ADDTEXT] TXT_SC_3_LINE_1 "Korea has been unified under the DPRK."
 [ADDTEXT] TXT_SC_3_LINE_2 "The US and Japan have launched a naval counter-invasion of the peninsula."
 [ADDTEXT] TXT_SC_3_LINE_3 "Priority 1: Seize Daegu within 14 days."
@@ -69,7 +69,7 @@
 [ADDTEXT] TXT_SC_3_CAMP_DIFF "-"
 
 // -----Scenario 4-----
-[ADDTEXT] TXT_SCENARIO_4 "SAPPHIRE NAKDONG '92"
+[ADDTEXT] TXT_SCENARIO_4 "IRON DAGGER '92"
 [ADDTEXT] TXT_SC_4_LINE_1 "Korea has been unified under the DPRK."
 [ADDTEXT] TXT_SC_4_LINE_2 "The US and Japan have launched a naval counter-invasion of the peninsula."
 [ADDTEXT] TXT_SC_4_LINE_3 "Priority 1: Seize Daegu within 14 days."
@@ -79,7 +79,7 @@
 [ADDTEXT] TXT_SC_4_CAMP_DIFF "-"
 
 // -----Scenario 5-----
-[ADDTEXT] TXT_SCENARIO_5 "EMERALD TAERYONG 2016"
+[ADDTEXT] TXT_SCENARIO_5 "TAEGEUKGI SPIRIT 2016"
 [ADDTEXT] TXT_SC_5_LINE_1 "Following the peaceful reunion of the Korean peninsula under the ROK, rising tensions have prompted an invasion by the PRC."
 [ADDTEXT] TXT_SC_5_LINE_2 ""
 [ADDTEXT] TXT_SC_5_LINE_3 ""
@@ -89,7 +89,7 @@
 [ADDTEXT] TXT_SC_5_CAMP_DIFF "-"
 
 // -----Scenario 6-----
-[ADDTEXT] TXT_SCENARIO_6 "EMERALD TAERYONG '92"
+[ADDTEXT] TXT_SCENARIO_6 "TAEGEUKGI SPIRIT '92"
 [ADDTEXT] TXT_SC_6_LINE_1 "Following the peaceful reunion of the Korean peninsula under the ROK, rising tensions have prompted an invasion by the PRC."
 [ADDTEXT] TXT_SC_6_LINE_2 ""
 [ADDTEXT] TXT_SC_6_LINE_3 ""
