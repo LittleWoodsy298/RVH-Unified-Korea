@@ -161,7 +161,6 @@ The safest way to add a squadron is to copy a working one of the same type and c
 
 ## Not yet tested in game
 
-- Scarlet Yalu 2016 with the new PLA air defences. The systems themselves work in a TE.
 - The Sapphire Nakdong beachheads and all the campaign triggers.
 - The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
 - Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
