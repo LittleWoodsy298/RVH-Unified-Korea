@@ -20,7 +20,7 @@ What is placed in `Save4.cam` as of 29 December 2026.
 |---|---|---|
 | Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
 | Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
-| Air defense | 43 battalions | 5 HQ-6A, 1 HQ-17, 4 HQ-12, 2 HQ-16, 3 HQ-9, 3 SA-10, 4 SA-2, 5 SA-8, 16 anti-aircraft gun |
+| Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 SA-2, 5 SA-8, 16 anti-aircraft gun |
 | Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
 
 ### Air force
@@ -119,15 +119,23 @@ The source only gives a city for the 16th Division. In the campaign the 46th and
 
 ### Air defense
 
-Copied from Scarlet Yalu 2016 (`Save0.cam`) with the same positions, names and orders. Five have new campaign ids, because the old ones were taken here.
+43 battalions are copied from Scarlet Yalu 2016 (`Save0.cam`) with the same positions, names and orders. Where a campaign id was already taken here, the battalion has a new one.
 
-Scarlet Yalu's other 11 were left out, because the U-ROK holds those sites in this campaign:
+Scarlet Yalu's other 11 stand on sites the U-ROK holds in this campaign, so they support the PRC ground forces along the northern border instead. They are on or beside roads, and each has a nearby PRC-held place as its objective. None is in the beachhead at Nampo. They have no routes and hold in place until there are PRC echelons for them to follow. The distance is to the nearest active ROK battalion. The positions are provisional, to be refined once the PRC ground forces are placed.
 
-| System | Sites left out |
-|---|---|
-| HQ-16 | Taechon, Parwon-ni, Anju, Jangjin |
-| HQ-12 | Kanggye, Kowon |
-| HQ-17 | Panghyon, Taechon, Kaechon, Hwangsuwon and Orang airbases |
+| Axis | System | Grid | Near | Behind the front |
+|---|---|---|---|---|
+| Sinuiju | HQ-17 | 259,672 | Ch'aryon'gwan | 13 km |
+| Sinuiju | HQ-12 | 251,694 | Sinuiju and its bridges | 34 km |
+| Kusong | HQ-17 | 316,688 | Osu-dong | 15 km |
+| Kusong | HQ-16 | 317,705 | Taegwan | 27 km |
+| Kanggye | HQ-17 | 427,790 | Southeast of Manpo | 12 km |
+| Kanggye | HQ-16 | 415,804 | Manpo airbase | 16 km |
+| Kanggye | HQ-12 | 385,822 | Northwest of Ji'an | 35 km |
+| Hyesan | HQ-17 | 568,833 | Hyesan | 17 km |
+| Hyesan | HQ-16 | 565,851 | Changbai | 31 km |
+| Northeast | HQ-17 | 646,964 | Caohekolu | 40 km |
+| Northeast | HQ-16 | 635,961 | Helong | 41 km |
 
 Two airbases with PRC squadrons have no air defense within 50 km: Kaiyuan-Tieling and Yingkou. Weihai and Tonghua Sanyuanpu only have guns within 20 km.
 
@@ -205,6 +213,19 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 - [ ] The Liaoning survives. In a test save at 10:15 on day 1 its group was gone, along with two of its three squadrons.
 - [ ] The Liaoning keeps its route. The BMS manual says the campaign engine sets a carrier's course.
 - [ ] The J-15s and Mi-8s fly from the Liaoning.
+
+## ROK and Japanese air defenses
+
+73 battalions copied from Scarlet Yalu 2016 with the same positions, names and orders: 69 ROK and 4 Japanese. **Not run in BMS yet.** They are separate from the four air defense battalions in the ROK ground forces below.
+
+| Side | Battalions |
+|---|---|
+| ROK | 24 KM-SAM, 7 Hawk, 4 Patriot (one at the THAAD site), 2 Skyguard, 12 base defense (Chun-ma and K263), 20 anti-aircraft gun (K263) |
+| Japan | 2 Patriot, 1 Hawk, 1 Avenger |
+
+The KM-SAM battalions use Hawk launchers and radars in the database.
+
+They still sit where Scarlet Yalu needs them, so nothing longer-ranged than the Chun-ma covers the ROK forces north of Pyongyang and Hamhung.
 
 ## ROK ground forces
 
