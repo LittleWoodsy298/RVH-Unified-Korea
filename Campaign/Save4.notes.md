@@ -634,7 +634,14 @@ What the playtests show about these orders:
 - **Scripted orders lasted.** All five brigades at the landing still had their original orders at 08:23 in the third playtest. They still had them at 11:19 in the fourth, even for towns the ROK already held and the front had left behind. The old source says BMS would replace those orders, so BMS 4.38.2 seems to differ.
 - **An attack spills over.** In a full offensive, BMS gives each town near the front to one PRC brigade. Brigades left over get any other ROK objective near the front: airbases, factories, villages and bridges, even at priority 0. In the fourth playtest, eight follow-on brigades went northeast or into the hills this way.
 
-**Fixed orders for the PRC's follow-on brigades.** Those eight now have scripted orders to capture a town on the way to Pyongyang, like the brigades at the landing. **Not run in BMS yet.** They won't pick a new target after that, so the other PRC brigades have to carry the attack on to Pyongyang.
+**Fifth playtest, 30 December 2026, saved at 01:18 on day 2.** The ROK north was overrun.
+
+- **ROK north of Pyongyang:** 33 battalions with 1,291 vehicles at the start, 10 battalions with 301 vehicles left. The 11th, 15th, 28th and 29th Infantry and the 2nd Armored were gone. The 1st Armored still held Anju.
+- **All PRC ground forces:** 3,842 active vehicles at the start, about 3,480 left.
+- **Worked:** the placeholders kept their orders, and no other brigades went to Manp'o or Hyesan. The 5th Armored took Ryonngnam Port and the 72nd took Chaeryong-ni. The only extra ROK unit near the landing was the 71st Infantry's single battalion. Timed arrivals at +12 and +24 hours came in on both sides.
+- **Failed:** the fixed orders for the PRC's follow-on brigades, below. Only the 118th carried its order out. The 3rd, 6th and 64th Armored and the 112th, 113th and 191st Mechanized dug in near where they started. The 40th Armored fell back to Ch'aryon'gwan. **This still has to be fixed,** and the ROK was overrun even without them.
+
+**Fixed orders for the PRC's follow-on brigades.** Those eight have scripted orders to capture a town on the way to Pyongyang, like the brigades at the landing. It didn't work for seven of them. See the fifth playtest above.
 
 | Brigade | Target |
 |---|---|
