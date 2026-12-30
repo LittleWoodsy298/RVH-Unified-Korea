@@ -207,6 +207,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 5. Do the same in the campaign's 2016 or '92 twin, if both should behave alike.
 
 **Watch out for**
+- **Give each brigade its own town in its starting orders.** In the old code, if two brigades have the same target, only the first keeps it. BMS sends the other one somewhere else, possibly far away.
 - **Never lower a city that is above 80 to 80 or less.** In the old code that can crash the game. Set its area to 0 in the `.tri` file instead.
 - **The priority is shared by both sides.** A town at 0 is no target for either.
 - **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
