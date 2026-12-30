@@ -195,7 +195,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 **How BMS picks targets.** This comes from the old open-source Falcon code. The playtest saves fit it, but BMS may differ.
 - Cities and towns are the main targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
 - BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
-- **Attacks also use other objectives.** In the third playtest, during a full offensive, BMS sent 11 extra PRC brigades to airbases, factories, a naval base and villages, some at priority 0. All but one belonged to a town above 15 (its parent in the objective tree), so set that town to 0 to stop it.
+- **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this. Give the extra brigades scripted orders (below).
 - Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
 - `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
 - A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
@@ -213,15 +213,16 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **The priority is shared by both sides.** A town at 0 is no target for either.
 - **Starting orders don't last unless the town fits the order.** From the old code and three playtests: a defend or capture order needs a town within about three objective links of enemy land, and a reserve order needs one further back. Otherwise BMS replaces the order within hours. BMS gives reserves new orders whenever it needs a brigade, so a reserve order doesn't hold a brigade in place.
 - **Look for stranded towns.** A town behind enemy lines still counts as a target and pulls a brigade across the front. P'ihyon did this in `Save4`. Set it to 0, or put a unit there.
-- **Retaken towns become targets to defend.** In `Save4`, when scripted brigades retook Onch'on and Samch'on, BMS pulled two more brigades from Kwaksan and Pyongyang to defend them. We have no fix yet.
-- **Scripted brigades (flag `0x100` in the int32 at `0x27`) kept their orders** in the one playtest that had them. Use it for a single local task. In the old code, a scripted defender whose town falls becomes a reserve and keeps retreating, and a scripted attacker stops at its first town.
+- **Retaken towns become targets to defend.** In `Save4`, seven ROK brigades were pulled off the main front to retaken landing towns at priority 16. Towns at 15 near the front drew none, so we lowered the landing towns to 15. It hasn't been tested yet.
+- **Scripted brigades keep their orders.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. Five of them kept their orders for 11 hours, even after their town was taken and the front had moved on. They don't get a new target by themselves. BMS doesn't count their town as covered either, so it may send a second brigade there.
+- **Placeholder brigades don't work as blockers.** We looked at parking small brigades in a corner to cover unwanted towns. In the old code, a brigade only keeps a defend order while its side holds the town, so it fails for towns that change hands. For an attacker it makes the spillover worse.
 - **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
-- **Lowering other objectives, such as bridges and factories, doesn't stop brigades.** Lower the town they belong to. Air missions may ignore them once they're lowered.
+- **Lowering other objectives, such as bridges and factories, doesn't stop brigades.** Air missions may ignore them once they're lowered.
 - **Played saves don't store priorities.** In the old code, BMS reads them from the campaign file instead, so a change should reach saves too. Orders already given are kept in the save, so start a new campaign for a clean test.
 
 **Where it is stored:** in `obj`, one byte per objective. The byte at `0x2A` of the record gives a length, and the priority is at `0x2B` plus that length.
 
-**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. The stricter version, with one town per brigade, hasn't been tested yet. See the notes in `Campaign/Save4.notes.md`.
+**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. With one town per brigade, most brigades kept to their sector. The latest changes, scripted follow-on brigades and landing towns at 15, haven't been tested yet. See the notes in `Campaign/Save4.notes.md`.
 
 ## Editing saves directly
 
