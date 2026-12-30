@@ -10,9 +10,9 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 | Files | Campaign | Story | State |
 |---|---|---|---|
-| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (323 and 324 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. Part of the ROK fighter and helicopter force is forward deployed at Hwangju, Koksan, Kalma, Onchon, Sangwon and Okpyongni. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-7 the SA-8). 2016 has our own PLA battalions: 3 HQ-9, 6 HQ-12, 6 HQ-16, 5 HQ-6A and 6 HQ-17, with 4 SA-2, 5 SA-8 and 3 SA-10 kept. Triggers written. |
-| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (194 and 190), with squadrons at Hiroshima, Iwami and Tsushima as well as Iwakuni and Yamaguchi-Ube. DPRK combat squadrons start about 16% under strength, for losses in taking the South. Bullseye is at Daegu. This includes Japanese air defences, with a Hawk at each of the three extra bases, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
-| `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
+| `Save0`, `Save1` | Yalu Fire 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (323 and 324 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. Part of the ROK fighter and helicopter force is forward deployed at Hwangju, Koksan, Kalma, Onchon, Sangwon and Okpyongni. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-7 the SA-8). 2016 has our own PLA battalions: 3 HQ-9, 6 HQ-12, 6 HQ-16, 5 HQ-6A and 6 HQ-17, with 4 SA-2, 5 SA-8 and 3 SA-10 kept. Triggers written. |
+| `Save2`, `Save3` | Iron Dagger 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (194 and 190), with squadrons at Hiroshima, Iwami and Tsushima as well as Iwakuni and Yamaguchi-Ube. DPRK combat squadrons start about 16% under strength, for losses in taking the South. Bullseye is at Daegu. This includes Japanese air defences, with a Hawk at each of the three extra bases, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
+| `Save4`, `Save5` | **Taegeukgi Spirit 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
 ## What's yours, and what's shared
 
@@ -37,9 +37,9 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 
 | Branch | Campaigns | Files that belong there |
 |---|---|---|
-| `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
-| `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
-| `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
+| `scarlet-yalu` | Yalu Fire 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
+| `sapphire-nakdong` | Iron Dagger 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
+| `emerald-taeryong` | **Taegeukgi Spirit 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
 | `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
 
 **The rules**
@@ -53,7 +53,7 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 
 The repository is the folder BMS runs from, so switching branches swaps the files BMS loads.
 - Close BMS and Mission Commander first, and commit or discard your changes. Don't carry them across to another branch.
-- On `emerald-taeryong` you see the latest Emerald work, but the other campaigns are only as new as the last update from `main`. That's expected.
+- On `emerald-taeryong` you see the latest Taegeukgi Spirit work, but the other campaigns are only as new as the last update from `main`. That's expected.
 - If BMS is missing files after a switch, run `Setup\Setup.bat` again. It only copies default files that aren't there, and never overwrites anything.
 
 ## How we work
@@ -78,15 +78,15 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 ## House style
 
 **Names**
-- Campaign titles are a colour and a Korean river: `EMERALD TAERYONG 2016`, `EMERALD TAERYONG '92`. The 2016 version comes first. Write `'92`, not `1992`.
+- Campaign titles nod to the original Falcon campaign each one follows: Yalu Fire ('Rolling Fire'), Iron Dagger ('Iron Fortress') and Taegeukgi Spirit ('Tiger Spirit'). The menu banners are our own photos in `Select.rsc`, one per campaign, with the outlined name drawn into the picture. BMS's own label is switched off in `Cs_Load.scf`, so renaming a campaign means a new banner as well as new text in `Theater.irc`. Branch names still use the old titles. Titles are in capitals: `TAEGEUKGI SPIRIT 2016`, `TAEGEUKGI SPIRIT '92`. The 2016 version comes first. Write `'92`, not `1992`.
 - Team names are "Unified ROK" and "Unified DPRK" in full, "U-ROK" and "U-DPRK" for short.
 - KTO's campaign is written 'Rolling Fire', in single quotes.
 
-**Menu descriptions** (`Theater.irc`; Emerald is scenarios 5 and 6)
+**Menu descriptions** (`Theater.irc`; Taegeukgi Spirit is scenarios 5 and 6)
 - There are four lines at most. Lines 1 and 2 give the situation, lines 3 and 4 give the goals: `Priority 1: Seize Daegu within 14 days.`
 - Don't add a "Situation:" label or blank lines between them.
 - There are **two copies**, `Art/Main/Theater.irc` and `Art/_FHD/Main/Theater.irc`. Keep them identical.
-- `CAMP_END` shows the length in days. Emerald's is still `-`.
+- `CAMP_END` shows the length in days. Taegeukgi Spirit's is still `-`.
 - The description and the triggers must always say the same thing. Change them together.
 
 **2016 and '92 pairs**
@@ -95,7 +95,7 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 - We've made five '92 aircraft: `F-16C-32 ROK92` (ROKAF Block 32, no AIM-7), `F-15CJ 92` (Japanese F-15), `F-15C 92` (USAF F-15C), `F-16CG-40` (USAF Block 40, also from the Balkans) and `F-16CJ-50` (USAF Block 50, avionics and weapon stations from the Balkans theater; a little too new for '92, on purpose). Leave the ROKAF F-15K and Block 52 F-16 out of '92.
 - The 2016 USAF Block 40 (`F-16CM-40`) can carry HARM but not the HTS pod. The '92 `F-16CG-40` can carry neither.
 
-## Emerald Taeryong: where it stands
+## Taegeukgi Spirit: where it stands
 
 - U-ROK owns the whole peninsula, including Osan and Gunsan. The PRC owns its side of the Yalu, so the two share a land border.
 - U-ROK and the PRC are at war, both ways. The US and Japan are allied with U-ROK. They are hostile to the PRC but **not at war with it**, so decide whether they fight.
@@ -104,7 +104,7 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 
 **A sensible order from here**
 1. Agree the goals: what the PRC wants, what U-ROK must hold, and for how many days.
-2. Place air units. A campaign needs at least one squadron with a flyable aircraft, or there's nothing to join. Scarlet Yalu's ROK squadrons are a ready-made order of battle; ask Woody whether to reuse them.
+2. Place air units. A campaign needs at least one squadron with a flyable aircraft, or there's nothing to join. Yalu Fire's ROK squadrons are a ready-made order of battle; ask Woody whether to reuse them.
 3. Place ground units and air defence on both sides of the Yalu, with reserves behind them.
 4. Run it at high speed for a day or two. Check that a front line forms, units move and supplies hold.
 5. Write the triggers, then the matching menu text.
@@ -156,7 +156,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 | 138 | `LD-2000 FCR` | on the LD-2000 | `LD-2000` | A | none, shows as unknown (like the ZSU-23-4) |
 
 - **RWR symbols** come from the `Rwrsymbol` lines in each radar's `.dat` file. From 100 up, BMS draws the number minus 100 (116 shows 16). 17 is S. In the ALR-93 override line, a negative number does the same (-116 shows 16) and a positive one is a letter code (83 is S). Only a number or a single letter can be drawn, so C6 and C9 aren't possible without custom fonts for every jet. We use 66 and 99 instead, so the CSA-6 can't be mistaken for an SA-6.
-- **HARM and HTS codes** can't be added. BMS has a fixed list of ALIC codes and labels, and appears to pick one from the radar's `RwrSymbol` in `Falcon4_RCD.xml`, not from the `.dat` file. For example, 11 gives 206, 117 gives 217, 156 gives 220 and 9 gives 204 (the SA-4). Numbers outside the list show as unknown. We worked this out from BMS 4.38.2, so check it again after a BMS update. The HQ-6A moved off the Skyguard's 695 because the ROK has Skyguards in Scarlet Yalu.
+- **HARM and HTS codes** can't be added. BMS has a fixed list of ALIC codes and labels, and appears to pick one from the radar's `RwrSymbol` in `Falcon4_RCD.xml`, not from the `.dat` file. For example, 11 gives 206, 117 gives 217, 156 gives 220 and 9 gives 204 (the SA-4). Numbers outside the list show as unknown. We worked this out from BMS 4.38.2, so check it again after a BMS update. The HQ-6A moved off the Skyguard's 695 because the ROK has Skyguards in Yalu Fire.
 - **Avoid codes 420 and 620.** BMS doesn't turn them back into the number it started from, so HARMs may not guide on them. That would affect the stock SA-20's search radars as well. Our CSA-9 search radars used them at first and now share 410 with the stock SA-10's Big Bird. The CSA-9's guidance radar stays on 220 on purpose, so it isn't mixed up with the SA-10 (210).
 - **Adding a radar** takes three things: a record in `Falcon4_RCD.xml`, a `.dat` file in `Sim/Radar`, and that file's name in `Sim/Radar/RadTypes.lst` at the same position, with the count on the first line raised. An earlier try added only the record, and BMS crashed when an HQ-16 was placed in the TE editor. The missing list entry is the likely cause.
 - **`RadarVehicle`** in a battalion's `Falcon4_UCD.xml` record is the vehicle slot (counting from 0) of its guidance radar. The CSA-9 (battalion record 646) was copied from the stock SA-20 with 3, its command post, which has no radar. It's now 2, the `CSA-9 FCR`. The CSA-9 hadn't fired in any test recording before this, though most were flown out of its reach. After the change it fired in the first test that gave it a clear shot, at 79 and 76 nm against a jet at 20,000 ft. The stock SA-20 (record 618) still has 3 and is left alone on purpose.
@@ -181,9 +181,9 @@ The safest way to add a squadron is to copy a working one of the same type and c
 
 ## Not yet tested in game
 
-- The Sapphire Nakdong beachheads and all the campaign triggers.
-- The newest Scarlet Yalu changes: tankers, the F-4D and F-5 basing, and the forward-deployed ROK squadrons.
-- Sapphire Nakdong's bullseye at Daegu, its squadrons at Hiroshima, Iwami and Tsushima, and whether BMS refills the reduced DPRK squadrons.
+- The Iron Dagger beachheads and all the campaign triggers.
+- The newest Yalu Fire changes: tankers, the F-4D and F-5 basing, and the forward-deployed ROK squadrons.
+- Iron Dagger's bullseye at Daegu, its squadrons at Hiroshima, Iwami and Tsushima, and whether BMS refills the reduced DPRK squadrons.
 - The HQ systems' NATO names, their RWR symbols on each type of RWR, and HARM and HTS shots with codes 217, 206, 420 and 620.
 - Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
 
