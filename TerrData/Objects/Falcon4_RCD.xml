@@ -2470,42 +2470,4 @@
         <ChaffChance>10.0</ChaffChance>
         <Flags>1</Flags>
     </RCD>
-    <RCD Num="130">
-        <Name>HQ-6A RDR</Name>
-        <RwrSound>200</RwrSound>
-        <RwrSymbol>81</RwrSymbol>
-        <RadarDatIdx>35</RadarDatIdx>
-        <HighAltLethality>0.40</HighAltLethality>
-        <LowAltLethality>0.30</LowAltLethality>
-        <DetectionRange>15.0</DetectionRange>
-        <BeamWidth>1.1</BeamWidth>
-        <ScanWidth>360.0</ScanWidth>
-        <SweepRate>360.0</SweepRate>
-        <CoastTime>3.0</CoastTime>
-        <LookDownPenalty>0.100</LookDownPenalty>
-        <JammingPenalty>0.350</JammingPenalty>
-        <NotchPenalty>0.900</NotchPenalty>
-        <NotchSpeed>23.7</NotchSpeed>
-        <ChaffChance>25.0</ChaffChance>
-        <Flags>0</Flags>
-    </RCD>
-    <RCD Num="131">
-        <Name>HQ-16 RDR</Name>
-        <RwrSound>0</RwrSound>
-        <RwrSymbol>116</RwrSymbol>
-        <RadarDatIdx>98</RadarDatIdx>
-        <HighAltLethality>0.68</HighAltLethality>
-        <LowAltLethality>0.58</LowAltLethality>
-        <DetectionRange>43.0</DetectionRange>
-        <BeamWidth>6.0</BeamWidth>
-        <ScanWidth>360.0</ScanWidth>
-        <SweepRate>75.0</SweepRate>
-        <CoastTime>3.0</CoastTime>
-        <LookDownPenalty>0.100</LookDownPenalty>
-        <JammingPenalty>0.700</JammingPenalty>
-        <NotchPenalty>0.600</NotchPenalty>
-        <NotchSpeed>40.0</NotchSpeed>
-        <ChaffChance>1.0</ChaffChance>
-        <Flags>0</Flags>
-    </RCD>
 </RCDRecords>
