@@ -146,14 +146,14 @@ There is no source table for the navy. The groups follow our own design for the 
 | No. | Group | Ships | Starts at (grid) |
 |---|---|---|---|
 | 1 | Liaoning group | Liaoning, 2 Sovremenny, 3 Jiangwei, 1 ammunition ship | 62,508 |
-| 2 | Barrier west | 2 Spruance, 1 Jiangwei | 58,434 |
-| 3 | Barrier centre | 2 Spruance, 1 Jiangwei | 122,443 |
-| 4 | Barrier east | 2 Spruance, 1 Jiangwei | 190,456 |
-| 5 | Northern blocking force | 3 Spruance, 1 Jiangwei | 190,626 |
+| 2 | Barrier west | 2 Spruance, 1 Jiangwei | 112,442 |
+| 3 | Barrier centre | 2 Spruance, 1 Jiangwei | 180,453 |
+| 4 | Barrier east | 2 Spruance, 1 Jiangwei | 236,464 |
+| 5 | Northern blocking force | 3 Spruance, 1 Jiangwei | 286,578 |
 | 6 | Vanguard | 7 LST, 2 Spruance, 4 Jiangwei | 115,541 |
 | 7 | Main force 1 | 5 LST, 1 cargo ship, 1 ammunition ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 302,538 |
-| 8 | Main force 2 | 5 LST, 1 cargo ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 299,549 |
-| 9 | Reserve | 7 LST, 2 Spruance, 4 Jiangwei | 291,548 |
+| 8 | Main force 2 | 5 LST, 1 cargo ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 275,494, off Sagi-ri |
+| 9 | Reserve | 7 LST, 2 Spruance, 4 Jiangwei | 280,507, off Kwail |
 
 The Liaoning carries three squadrons: the 6th and 7th with 12 J-15s each, and the 8th with 12 Mi-8s.
 
@@ -176,19 +176,21 @@ The carrier air wing's 24 fighters and 12 helicopters come from a [published fig
 
 ## PRC naval operations
 
-Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved twice since. **The newest river mouth position hasn't been run in BMS yet.**
+Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved twice since. The river mouth position now works in BMS. **The newest patrol areas and the starts off Sagi-ri and Kwail haven't been run yet.**
 
 The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5388 to 5393, `Falcon4_UCD.xml` 648 to 653). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
 
 | No. | Group | Route |
 |---|---|---|
 | 1 | Liaoning group | Loop west of 122.5 E, all campaign |
-| 2 to 4 | Barrier west, centre, east | Loops on the Weihai to Dumujin line, all campaign |
-| 5 | Northern blocking force | Northwest to southeast loop, all campaign |
+| 2 to 4 | Barrier west, centre, east | Patrol around the northeast ends of their old areas on the Weihai to Dumujin line, all campaign |
+| 5 | Northern blocking force | Patrol between the landing groups and the ROK-held coast north of the Taedong, all campaign |
 | 6 | Vanguard | 3 trips, ends at Dalian about day 11 |
 | 7 | Main force 1 | 2 trips, ends at Dalian about day 15 |
 | 8 | Main force 2 | 2 trips, ends at Dalian about day 15 |
 | 9 | Reserve | 3 trips, ends at Dalian about day 14 |
+
+How BMS handles the patrols: in a test save, it followed each stored loop once, then replaced it with its own box patrol centred on the group's start. So the start position decides where a group patrols. The boxes reached 20, 30 or 40 km each way, apparently the largest size with no land in it, and a group with land within 20 km stopped patrolling and held still. The start positions are chosen so that at least the 20 km box is clear. The stored loops are now short ones around the start.
 
 ### Landing timetable
 
@@ -197,11 +199,12 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 | Force | At the river mouth | At Dalian (leaves at) |
 |---|---|---|
 | Main 1 | 0-18, 157-174, 275-300 | 114, 270, then stays from about 353 |
-| Main 2 | 19-36, 175-192, 325-348 | 114, 270, then stays from about 353 |
-| Reserve | 37-56, 119-138, 203-226, 301-324 | 114, 198, 282, then stays from about 329 |
+| Main 2 | 19-36 after waiting off Sagi-ri, 175-192, 325-348 | 114, 270, then stays from about 353 |
+| Reserve | 37-56 after waiting off Kwail, 119-138, 203-226, 301-324 | 114, 198, 282, then stays from about 329 |
 | Vanguard | 57-80, 139-156, 227-248 | 38, 122, 206, then stays from about 253 |
 
 - **River mouth:** 302,538 on the campaign grid, about 9 km seaward of the barrage. It was 307,537 and then 305,537, but some ships still touched land. The new spot is about 3 km west-northwest of the last one. Two small islets lie about 2 and 3 km straight northwest of the old spot, so the group now stops past them. The barrage blocks the way up to Nampo's port.
+- **Sagi-ri and Kwail:** main force 2 (shown as Ningbo ARG in BMS) and the reserve (9th ARG) start about 6 km off these beaches, as if landing over them. They hold there until hours 18 and 36, sail west of Ch'o-do island to the river mouth, and then follow the same routes as before. On later trips they wait at the old points off the river mouth.
 - **Dalian:** the forces wait 8 to 11 km from the Dalian Terminal. The harbour itself is too tight for a 13-ship group.
 - **Distance from land:** in flight recordings, 10-ship groups spread 2 to 7 km from their centre, so a group needs about 5 km of clear water to be safe. About 0.3% of a 5 km circle around the river mouth point is land, down from 4%. The nearest is one of the islets, 1.5 km away. If ships still end up on land, 299,538 has nothing within 3.8 km.
 - **Main force 1 at Dalian:** it loads at 32,579, about 9 km from the terminal. It was 29,581, 5 km from the terminal, but about 11% of a 5 km circle there is land. The new spot has almost none.
@@ -209,10 +212,38 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 ### To check in game
 
 - [ ] Main force 1 stays at the river mouth until about 19:00 on day 1. It was still there at 10:15 in a test save. This shows whether BMS makes ships wait for a waypoint's time. The routes rely on it, and it comes from the source code of a related Falcon version, not from BMS itself. If the ships leave at once, the stops need patrol legs instead.
-- [ ] No ships sit on land at the river mouth or at Dalian, seen in 3D.
+- [ ] No ships sit on land off Sagi-ri, off Kwail or at Dalian, seen in 3D. The river mouth is confirmed clear.
+- [ ] The four patrol groups stay around their new positions after the first few hours.
 - [ ] The Liaoning survives. In a test save at 10:15 on day 1 its group was gone, along with two of its three squadrons.
 - [ ] The Liaoning keeps its route. The BMS manual says the campaign engine sets a carrier's course.
 - [ ] The J-15s and Mi-8s fly from the Liaoning.
+
+## ROK squadron basing
+
+The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South. With all of Korea under the ROK, eight have moved north. **Not run in BMS yet.**
+
+| Squadron | From | To | Purpose |
+|---|---|---|---|
+| 102nd, F-15K | Daegu | Kalma | Covers the northeast and center |
+| 162nd, F-16C Block 32 | Gangneung | Kalma | Covers the northeast and center |
+| 155th, F-16C Block 52 | Jungwon | Sunchon | Covers the northwest |
+| 120th, F-16C Block 52 | Seosan | Pukchang | Covers the northwest |
+| 122nd, F-15K | Daegu | Osan | Covers the northwest from further back |
+| 261st, KC-135R | Gimhae | Seoul AB (Seongnam) | Tanker for the center |
+| 271st, E-3 | Gimhae | Seoul AB (Seongnam) | AWACS for the center, in place of the E-737 |
+| 251st, C-130H | Gimhae | Cheongju | Transport for the center |
+
+- **Northern bases:** only improved ones that suit modern jets. Kalma has runways of 3,100 and 3,500 m. Sunchon and Pukchang have one of 2,500 m each, so one good hit can close them. Their real upgrades began in 2021 and 2023, so here they count as ROK work after unification.
+- **Sunan** has the longest runways, but is empty for now. It's 54 km from PRC-held land and close to the Nampo landings.
+- **Seoul AB** has two runways and the second most large parking points of the ROK bases, after Gimhae. Two Patriot batteries are within 10 km.
+- Daegu has no squadrons left. The 258th (C-130H) stays at Gimhae.
+
+### To check in game
+
+- [ ] The eight squadrons show at their new bases, and the flyable ones can be joined.
+- [ ] Jets taxi and take off without jams at Kalma, Sunchon and Pukchang.
+- [ ] The tanker and the AWACS take off from Seoul AB and fly their tracks.
+- [ ] Sunchon and Pukchang stay usable through the first days.
 
 ## ROK and Japanese air defenses
 
@@ -312,7 +343,7 @@ To check in game:
 
   The other PRC bases in use have more spots than aircraft. The ROK and Japanese bases haven't been checked.
 - [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 aircraft in `Save4.cam`, but in a save made at the start, BMS had cut them to the shared database's 18 (16 for the J-11B). The Japanese F-2A squadron dropped from 24 to 18 too. Keeping 24 means changing the database, which needs Woody's agreement.
-- [ ] Check that all 26 PRC squadrons show on the campaign selection screen. The save's squadron list still had markings from the squadrons they were copied from, and 19 of them were marked inactive. The list now matches the squadrons.
+- [x] Check that all 26 PRC squadrons show on the campaign selection screen. Confirmed in BMS. The save's squadron list still had markings from the squadrons they were copied from, and 19 of them were marked inactive. The list now matches the squadrons.
 - [ ] Carry the pilot nationality fix over to the other campaigns. The ROK tanker squadron and the Japanese E-2C squadron were set up with pilots from the US list. This is fixed in both Emerald campaigns, but the same squadrons still need it here:
 
   | Campaign | Files | Squadron | Pilots should be |
