@@ -390,7 +390,7 @@ The Chuncheon helicopter bases have no medium-range cover now, and most of the 2
 | 3 | 30th Mechanized Division, 2nd Armored Brigade | Move to Pakchon and T'aech'on as I Corps' counterattack force |
 | 4 | I Corps K9 battalions | Move to Unjon |
 | 5 | 25th Division | 70th Brigade contains Onch'on, 72nd moves to Kangso, 71st holds Pyongyang |
-| 6 | 3rd Division | Hold Kanggye and the Yalu roads. 23rd Brigade moves to Kanggye. |
+| 6 | 3rd Division | Hold Kanggye and the Yalu roads. 23rd Brigade moves to Hahwa-kol, just south of it. |
 | 7 | 7th Division, 3rd Armored Brigade | Close up on Kapsan and P'ungsan, facing Hyesan |
 | 8 | 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | The commandos hold Hamhung, Wonsan and Kowon, and watch the Yalu gap. The 15th Division and the artillery brigade are held back. |
 | 9 | 8th Mechanized Division, 5th Armored Brigade | Contain the landing from Anak to Haeju, and hold Nampo |
@@ -485,8 +485,8 @@ Group armies have two divisions each. This is a simplification for BMS, not the 
 
 | Group army | Divisions and brigades | Task at the start |
 |---|---|---|
-| 39th | 139th: 116th and 202nd Mech, 3rd Armored (T-90). 239th: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 116th and 202nd attack Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
-| 40th | 140th: 40th Armored, 118th Motorized, 119th Infantry. 240th: 64th Armored, 191st and 120th Mech. | Main effort inland. The 119th leads the 40th Armored to T'aech'on and holds the high ground beside Kusong. The 240th is the reserve north of the Yalu. |
+| 39th | 139th: 116th and 202nd Mech, 3rd Armored (T-90). 239th: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 202nd attacks Pansa-ri and the 116th Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
+| 40th | 140th: 40th Armored, 118th Motorized, 119th Infantry. 240th: 64th Armored, 191st and 120th Mech. | Main effort inland. The 40th Armored attacks T'aech'on. The 119th attacks Panghyon and holds the high ground beside Kusong. The 240th is the reserve north of the Yalu. |
 | 38th | 138th: 6th Armored, 112th and 113th Mech. 238th: 1st Armored, 114th and 188th Mech. | Active, waiting on the Shenyang highway (138th, artillery) and the coastal highway (238th) |
 | 16th | 161st: 47th and 48th Infantry, 46th Mech. 162nd: 68th, 69th and 49th Infantry. | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
 | 65th | 165th: 194th and 195th Infantry, 193rd Motorized. 166th: 65th Armored, 196th and 70th Mech. | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest are inactive reserves. |
@@ -503,7 +503,7 @@ The 65th's reserves are placed so that they use three highways:
 
 How it is set up:
 
-- **Attack orders:** the 116th, 202nd, 40th, 119th, 47th and 68th have capture orders. 17 of their battalions have a road route with a waypoint about every 3 km. Battalions of these brigades without a route hold their positions, mostly as flank guards.
+- **Attack orders:** the 116th, 202nd, 40th, 119th, 47th and 68th have capture orders. 16 of their battalions have a road route with a waypoint about every 3 km. Battalions of these brigades without a route hold their positions, mostly as flank guards.
 - **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up.
 - **Reserves:** marked inactive with arrival number 9999, like the ROK 7th Corps, so they won't arrive on their own. The trigger still has to be written. The suggestion is to release them when Chongju falls.
 - **Order numbers** (1 capture, 0 reserve, 6 defend) come from the older FreeFalcon source and haven't been confirmed in BMS 4.38.
@@ -560,6 +560,7 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 | Sinhwa-ri, near the Yalu, with no ground forces within 25 km | 1 town | Priority 0, so it doesn't draw ROK brigades from Anju |
 | Coast and inland roads from the Yalu to north of Pyongyang | 39 towns | Priority 40, so both sides look there first |
 | Towns more than 3 km from a road, mostly in the hills | 25 towns | Priority 0, so brigades aren't sent there. Three of them had been raised to 40, and five are in the landing area. |
+| P'ihyon, a ROK-held town behind the PRC line, with no units within 12 km | 1 town | Priority 0. BMS sent the 11th Infantry there in one playtest and the 90th Mechanized in another. |
 | PRC towns in the landing area | 18 towns | Priority 16, the lowest that still counts, so PRC brigades in the north aren't sent there |
 | ROK towns around the landing, and Anbyon-up near Wonsan | 11 towns | Priority 15, so they no longer count as targets |
 
@@ -602,10 +603,40 @@ BMS still picks its orders, so it may be sent elsewhere. In a rough model of the
 
 **2nd Armored Brigade:** it was sent northeast in the last two playtests on 30 December. It shared its target, T'aech'on, with the 15th Infantry Brigade. In the old source, BMS lets only the first brigade keep a target and gives the other one a new town, which was each time in the northeast. The 15th now has Panghyon, about 6 km from its western battalion, and the 2nd Armored keeps T'aech'on to itself. Avoid giving two brigades the same town.
 
+**One town per brigade.** Every active infantry, mechanized, armored and commando brigade now starts with its own town, on both sides (69 brigades). Artillery brigades still share the town they support. **Not run in BMS yet.** These changed:
+
+| Brigade | Order | Was | Now | Why |
+|---|---|---|---|---|
+| ROK 11th Infantry | Defend | Sonch'on | Pansa-ri | One of its battalions is already there, facing the PRC's coastal attack |
+| ROK 15th Infantry | Defend | T'aech'on | Panghyon | See above |
+| ROK 30th Infantry | Defend | Chongju | Unjon | Its road route ends between the two. The 29th keeps Chongju. |
+| ROK 35th Infantry (token battalion) | Reserve | Haeju | Munsan-eup | Next to it, on the road to Seoul |
+| ROK 36th Infantry (token battalion) | Reserve | Haeju | Paju | Next to it, on the road to Seoul |
+| ROK 701st Commandos | Reserve | Pukchin | Yongbyon | Pukchin has priority 0. Yongbyon covers the inland road to Anju. |
+| ROK 23rd Infantry | Defend | Kanggye | Hahwa-kol | On its route, south of Kanggye. Two battalion routes are cut short there. The 18th keeps Kanggye. |
+| ROK 8th Infantry | Defend | Kapsan | Posong-ni | North of Kapsan, facing Hyesan. The 5th keeps Kapsan. |
+| PRC 202nd Mechanized | Capture | Sonch'on | Pansa-ri | Its road routes already end there. The 116th keeps Sonch'on. |
+| PRC 119th Infantry | Capture | T'aech'on | Panghyon | Supports the 40th Armored from beside Kusong. The 40th keeps T'aech'on. One battalion now holds its position instead of marching to T'aech'on. |
+| PRC 3rd Armored | Reserve | Yongchon | Tasa-ri | Yongchon is too close to the front for a reserve order |
+| PRC 39th Armored | Reserve | Donggou | Yongamp'o | Next on the coast road. The 190th keeps Donggou. |
+| PRC 1st Armored | Reserve | Donggou | Dandong | Next on the highway |
+| PRC 120th Mechanized | Reserve | Uiju | Sinuiju | The 115th keeps Uiju |
+
+What the playtests show about these orders:
+
+- **BMS changes most of them within hours.** By 02:54 on day 1 of the second playtest, nearly every PRC brigade had a new target. Reserve orders never hold a brigade in place.
+- **Defend and capture orders last longest at the front.** In the north, defend orders mostly survived for towns within about three objective links of enemy land, unless two brigades shared the town. The orders for Sonch'on, Kwaksan and Chongju, further back, were all replaced. Sonch'on and Chongju are still too far back, so expect the 116th, 28th, 29th and 30th to get new targets.
+- **Scripted orders lasted.** All five brigades at the landing still had their original orders at 08:23 in the third playtest. The rest aren't scripted: in the old source, a scripted defender whose town falls becomes a reserve and keeps falling back, and a scripted attacker stops at its first town.
+- **An attack doubles up.** In a full offensive, BMS also sent PRC brigades to airbases, factories and villages around a town, such as Taechon Airbase, Onchon Airbase and Kilsang-ni near Panghyon. It did this for 11 PRC brigades by 08:23 in the third playtest. Four went to the northeast. Three of those places belonged to a town that was still a target then. All those towns now have priority 0.
+- **Retaken landing towns draw brigades south.** By 08:23, the 28th Infantry had been sent from Kwaksan to Onch'on and the 71st from Pyongyang to Samch'on, although the brigades that took those towns were still there. This isn't fixed.
+
 To check in game:
 
 - [ ] The campaign loads.
 - [ ] The 2nd Armored Brigade stays around T'aech'on.
+- [ ] The 11th Infantry holds Pansa-ri, and the 15th holds Panghyon.
+- [ ] The PRC 202nd attacks Pansa-ri, the 119th Panghyon and the 40th Armored T'aech'on.
+- [ ] After Onch'on and Samch'on are retaken, no brigades leave the northern line for them.
 - [ ] The 1st Armored Brigade stays behind Anju, and defends the town when the PRC gets close.
 - [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
 - [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
