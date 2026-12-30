@@ -18155,7 +18155,7 @@
         <VehicleCtIdx_0>792</VehicleCtIdx_0>
         <VehicleCtIdx_1>688</VehicleCtIdx_1>
         <VehicleCtIdx_2>707</VehicleCtIdx_2>
-        <VehicleCtIdx_3>797</VehicleCtIdx_3>
+        <VehicleCtIdx_3>5365</VehicleCtIdx_3>
         <VehicleCtIdx_4>792</VehicleCtIdx_4>
         <VehicleCtIdx_5>792</VehicleCtIdx_5>
         <VehicleCtIdx_6>792</VehicleCtIdx_6>
@@ -18224,7 +18224,7 @@
         <Dam_Chemical>8</Dam_Chemical>
         <Dam_Nuclear>32</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-        <RadarVehicle>5</RadarVehicle>
+        <RadarVehicle>3</RadarVehicle>
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10009</UnitIcon>
     </UCD>
@@ -53772,16 +53772,11 @@
         <ElementCount_1>3</ElementCount_1>
         <ElementCount_2>1</ElementCount_2>
         <ElementCount_3>1</ElementCount_3>
-        <ElementCount_4>3</ElementCount_4>
-        <ElementCount_5>1</ElementCount_5>
         <VehicleCtIdx_0>5389</VehicleCtIdx_0>
-        <VehicleCtIdx_1>5389</VehicleCtIdx_1>
+        <VehicleCtIdx_1>707</VehicleCtIdx_1>
         <VehicleCtIdx_2>5390</VehicleCtIdx_2>
-        <VehicleCtIdx_3>5390</VehicleCtIdx_3>
-        <VehicleCtIdx_4>707</VehicleCtIdx_4>
-        <VehicleCtIdx_5>708</VehicleCtIdx_5>
+        <VehicleCtIdx_3>708</VehicleCtIdx_3>
         <ElementFlags_0>1</ElementFlags_0>
-        <ElementFlags_1>1</ElementFlags_1>
         <ElementFlags_2>8</ElementFlags_2>
         <Flags>12</Flags>
         <Name>SHORAD</Name>

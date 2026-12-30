@@ -4,7 +4,7 @@ Prf 0 (Unused)
 CustomSymbolType 2
 
 TimeToLock 1000
-MaxTwstargets 1
+MaxTwstargets 4
 Timeskillfactor 100
 
 Timetosearch1 2000
@@ -56,8 +56,10 @@ Typeguide D
 TrackWarning 1
 LaunchWarning 1
 
+AGMInterceptionPK 50
 AirFireRate 3000
-Maxmissilesintheair 2
+Maxmissilesintheair 8
+Maxmissilespertarget 2
 
 Elevationbumpamounta 140
 Elevationbumpamountb 60

@@ -4,7 +4,7 @@ Prf 4600 (Unused)
 CustomSymbolType 2
 
 TimeToLock 100
-MaxTwstargets 1
+MaxTwstargets 3
 Timeskillfactor 100
 
 Timetosearch1 3200
@@ -62,13 +62,14 @@ PRIguide 106
 TrackWarning 1
 LaunchWarning 1
 
+AGMInterceptionPK 50
 AirFireRate 10000
 AirSalvoRate 30000
-Maxmissilesintheair 2
+Maxmissilesintheair 6
 Maxmissilespertarget 2
-AntennaTrackAzimuthAngle 10
+AntennaTrackAzimuthAngle 60
 AntennaSideLobesAzimuthAngle 120
-AntennaTrackElevationAngle 10
+AntennaTrackElevationAngle 60
 AntennaSideLobesElevationAngle 90
 
 Elevationbumpamounta 10

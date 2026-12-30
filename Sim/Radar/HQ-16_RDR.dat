@@ -35,11 +35,11 @@ Rwrsoundsearch3 100
 Rwrsoundacuire 100
 Rwrsoundguide 101
 
-Rwrsymbolsearch1 116
-Rwrsymbolsearch2 116
-Rwrsymbolsearch3 116
-Rwrsymbolacuire 116
-Rwrsymbolguide 116
+Rwrsymbolsearch1 117
+Rwrsymbolsearch2 117
+Rwrsymbolsearch3 117
+Rwrsymbolacuire 117
+Rwrsymbolguide 117
 
 Bandsearch1 I
 Bandsearch2 I
@@ -85,4 +85,4 @@ NctrDelta 0
 
 MinEngagementAlt 98
 MinEngagementRange 2624
-RwrsymbolALR93Override -116
+RwrsymbolALR93Override -117

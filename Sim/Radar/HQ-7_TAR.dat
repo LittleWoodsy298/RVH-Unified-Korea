@@ -53,8 +53,8 @@ Typesearch3 D
 Typeacuire D
 Typeguide D
 
-TrackWarning 1
-LaunchWarning 1
+TrackWarning 0
+LaunchWarning 0
 
 AGMInterceptionPK 50
 AirFireRate 3000
@@ -74,6 +74,6 @@ MaxRangeDiffSam 0.0
 MaxNctrRange 0
 NctrDelta 0
 
-MinEngagementAlt 656
+MinEngagementAlt 82
 MinEngagementRange 1640
 RwrsymbolALR93Override 83
