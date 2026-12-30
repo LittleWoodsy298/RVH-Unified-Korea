@@ -28,7 +28,7 @@ What is placed in `Save4.cam` as of 29 December 2026.
 |---|---|---|
 | Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
 | Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
-| Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 SA-2, 5 SA-8, 16 anti-aircraft gun |
+| Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 HQ-2, 9 HQ-7, 12 anti-aircraft gun |
 | Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
 
 ### Air force
@@ -144,6 +144,12 @@ Scarlet Yalu's other 11 stand on sites the U-ROK holds in this campaign, so they
 | Hyesan | HQ-16 | 565,851 | Changbai | 31 km |
 | Northeast | HQ-17 | 646,964 | Caohekolu | 40 km |
 | Northeast | HQ-16 | 635,961 | Helong | 41 km |
+
+The mainland was matched to the newer version of Yalu Fire 2016 on 2026-12-30. The positions didn't change. **Not run in BMS yet.**
+
+- The four SA-2s are now HQ-2s, and the five SA-8s are now HQ-7s (Yanji, Fuxin, Taoxian, Laohutun and Pulandian).
+- The guns at radar stations 1, 7, 11 and 12 are now HQ-7s.
+- Yalu Fire's ten new battalions are all in Korea, so they aren't used here. Two of their sites, Manpo (HQ-9, 417,797) and Taegwan (HQ-2, 315,705), are held by the PRC in this campaign too.
 
 Two airbases with PRC squadrons have no air defense within 50 km: Kaiyuan-Tieling and Yingkou. Weihai and Tonghua Sanyuanpu only have guns within 20 km.
 
