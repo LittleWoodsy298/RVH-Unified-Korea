@@ -561,7 +561,7 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 | Coast and inland roads from the Yalu to north of Pyongyang | 39 towns | Priority 40, so both sides look there first |
 | Towns more than 3 km from a road, mostly in the hills | 25 towns | Priority 0, so brigades aren't sent there. Three of them had been raised to 40, and five are in the landing area. |
 | P'ihyon, a ROK-held town behind the PRC line, with no units within 12 km | 1 town | Priority 0. BMS sent the 11th Infantry there in one playtest and the 90th Mechanized in another. |
-| PRC towns in the landing area | 18 towns | Priority 16, the lowest that still counts, so PRC brigades in the north aren't sent there |
+| PRC towns in the landing area | 18 towns | 13 of them have priority 15, just below what counts, and the other five are 0, so neither side sends brigades there. Kwail keeps 81, because it anchors an area. |
 | ROK towns around the landing, and Anbyon-up near Wonsan | 11 towns | Priority 15, so they no longer count as targets |
 
 - **Off-road towns left alone:** Kangnam is next to Pyongyang. Xinmin and Fuxin are on flat ground. Distances come from the terrain's land cover map.
@@ -628,7 +628,7 @@ What the playtests show about these orders:
 - **Defend and capture orders last longest at the front.** In the north, defend orders mostly survived for towns within about three objective links of enemy land, unless two brigades shared the town. The orders for Sonch'on, Kwaksan and Chongju, further back, were all replaced. Sonch'on and Chongju are still too far back, so expect the 116th, 28th, 29th and 30th to get new targets.
 - **Scripted orders lasted.** All five brigades at the landing still had their original orders at 08:23 in the third playtest. The rest aren't scripted: in the old source, a scripted defender whose town falls becomes a reserve and keeps falling back, and a scripted attacker stops at its first town.
 - **An attack doubles up.** In a full offensive, BMS also sent PRC brigades to airbases, factories and villages around a town, such as Taechon Airbase, Onchon Airbase and Kilsang-ni near Panghyon. It did this for 11 PRC brigades by 08:23 in the third playtest. Four went to the northeast. Three of those places belonged to a town that was still a target then. All those towns now have priority 0.
-- **Retaken landing towns draw brigades south.** By 08:23, the 28th Infantry had been sent from Kwaksan to Onch'on and the 71st from Pyongyang to Samch'on, although the brigades that took those towns were still there. This isn't fixed.
+- **Retaken landing towns drew brigades south.** In the fourth playtest, saved at 11:19 on day 1, seven ROK brigades had been sent to retaken landing towns: the 30th and 71st Infantry, 72nd Infantry, 90th Mechanized, 1st Armored, the 30th Mechanized Division's third brigade and the 2nd Infantry. Those towns had priority 16. Four towns near the front with priority 15 drew no ROK brigades, so the 13 landing towns are now at 15 as well. **Not run in BMS yet.** Kwail can still draw one brigade.
 
 To check in game:
 
@@ -636,6 +636,7 @@ To check in game:
 - [ ] The 2nd Armored Brigade stays around T'aech'on.
 - [ ] The 11th Infantry holds Pansa-ri, and the 15th holds Panghyon.
 - [ ] The PRC 202nd attacks Pansa-ri, the 119th Panghyon and the 40th Armored T'aech'on.
+- [ ] The five brigades still attack the landing, now that their target towns have priority 15.
 - [ ] After Onch'on and Samch'on are retaken, no brigades leave the northern line for them.
 - [ ] The 1st Armored Brigade stays behind Anju, and defends the town when the PRC gets close.
 - [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
