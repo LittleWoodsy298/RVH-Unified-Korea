@@ -228,31 +228,35 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 
 ## Neutral commercial shipping
 
-46 single cargo ships in `Save4.cam` (object ids 7701 to 7746) stand in for the traffic on the main sea lanes. They use BMS's five stock cargo ships, shuffled evenly, so the shared database didn't change. **Not run in BMS yet.**
+170 single cargo ships in `Save4.cam` (object ids 7701 to 7870) stand in for the traffic on the main sea lanes. They use BMS's five stock cargo ships, shuffled evenly, so the shared database didn't change. **Not run in BMS yet.**
 
 They belong to the NATO team, which is neutral to every side here. Default Korea does the same with its own merchant ships.
 
 | Lane | Ships | What they do |
 |---|---|---|
-| Yellow Sea, south | 9 | Leave for the East China Sea. 7 are under way at the start, and 2 wait off Weihai until hours 14 and 34. |
-| Yellow Sea, northwest | 5 | 3 head for the Bohai Sea and stop at the map edge, and 2 stop off Dalian. |
-| Incheon, south | 6 | Head down the west coast. 4 are under way, and 2 wait off Incheon until hours 10 and 28. |
-| Busan to the East China Sea | 3 | Both ways |
-| Busan to the Kanmon Strait | 3 | Both ways |
-| Ulsan to Donghae | 3 | Both ways |
-| Japan's west coast | 3 | Both ways |
+| Yellow Sea, south | 36 | Leave for the East China Sea. 28 are under way at the start, and 8 wait off Weihai and leave one by one between hours 8 and 53. |
+| Yellow Sea, northwest | 20 | 12 head for the Bohai Sea and stop at the map edge, and 8 stop off Dalian. |
+| Incheon, south | 24 | Head down the west coast. 16 are under way, and 8 wait off Incheon and leave one by one between hours 6 and 55. |
+| Middle of the Yellow Sea | 16 | 8 make for the Korean coast (Incheon, Gunsan, the southwest) and 8 for the Chinese coast (Dalian, Weihai, Shandong, the map edge toward Qingdao). |
+| Busan to the East China Sea | 12 | Both ways |
+| Busan to the Kanmon Strait | 12 | Both ways |
+| Ulsan to Donghae | 12 | Both ways |
+| Japan's west coast | 12 | Both ways |
+| Away from the main lanes | 12 | 9 go both ways, mostly across the Sea of Japan. 3 leave the Wonsan area, Haeju Bay and Korea Bay for good. |
 | Sheltering in harbor | 14 | Busan 4, Incheon 3, Dalian 3, Weihai 2, Bayuquan 2 |
 
-- **Leaving the Yellow Sea:** ships that reach the map edge stop there, because they can't leave the map. The main lanes should be nearly empty after about two days.
+- **Leaving the Yellow Sea:** ships that reach the map edge stop there, because they can't leave the map. The lanes there should be nearly empty after about two and a half days.
 - **Both ways:** these ships wait 12 to 28 hours at each end. Their routes last about 10 days, and then they stop.
 - **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
 - **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
-- **Clearance:** routes stay at least 3 km from land.
+- **Clearance:** routes stay at least 2 km from land.
+- **Unit count:** the save now has 662 units. Default Korea's campaigns have up to 763.
+- **Northwest lane:** it passes north of the Liaoning group's patrol box.
 
 ### To check in game
 
 - [ ] No side attacks the cargo ships, and they don't attack anyone.
-- [ ] Ships follow their lanes, and the four late departures leave on time.
+- [ ] Ships follow their lanes, and the 16 late departures leave on time.
 - [ ] Sheltering ships stay where they are, with none on land.
 - [ ] Frame rate is fine near Busan and Incheon.
 
