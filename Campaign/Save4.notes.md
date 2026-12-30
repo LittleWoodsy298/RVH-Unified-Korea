@@ -261,6 +261,7 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Placeholders:** BMS has no fishing boats. Two thirds are small trawlers with the Romeo submarine's model, and one third are large trawlers with the Seawolf's.
 - **They aren't submarines:** each trawler is a copy of the stock cargo ship with another model, so it stays on the surface and has no weapons. Trawlers have fewer hit points than the cargo ship (40 and 70, against 100) and a third of its speed.
 - **Team:** NATO, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
+- **Maritime border:** 21 boats were moved by hand in Mission Commander to keep them on the PRC side, and boats near the border only roam west of it. The scripts use an estimated border, worked out from where the boats were left.
 - **Movement:** each boat wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
 - **Database:** new entries at the end of three shared files. `Falcon4_CT.xml` 5395 to 5398, `Falcon4_VCD.xml` 472 and 473, and `Falcon4_UCD.xml` 655 and 656. `Save4.cam` needs them, so always share the save and these three files together.
 
