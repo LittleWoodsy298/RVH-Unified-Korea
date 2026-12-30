@@ -29,6 +29,8 @@ What is placed in `Save4.cam` as of 30 December 2026.
 | Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
 | Air force, from outside the theater | 16 squadrons, 4 of them active at the start | 280 fighters and attack jets, 70 of them at the start |
 | Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
+| Landing force: attack helicopters | 1 squadron at Kwail Airbase | 11 Mi-28s, in place of the Z-10 |
+| Landing force: ground units | 25 battalions, 5 of them landing later | See "PRC landing force". Its three air defense battalions aren't in the row below. |
 | Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 HQ-2, 9 HQ-7, 12 anti-aircraft gun |
 | Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
 
@@ -236,6 +238,8 @@ The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5
 How BMS handles the patrols: in a test save, it followed each stored loop once, then replaced it with its own box patrol centred on the group's start. So the start position decides where a group patrols. The boxes reached 20, 30 or 40 km each way, apparently the largest size with no land in it, and a group with land within 20 km stopped patrolling and held still. The start positions are chosen so that at least the 20 km box is clear. The stored loops are now short ones around the start.
 
 ### Landing timetable
+
+**This no longer matches the landing force.** The campaign now starts about 36 hours after the first landings, and five battalions arrive at +6 to +30 hours (see "PRC landing force"). The ship routes still have to be adjusted.
 
 Hours from the start of the campaign (day 1, 01:00). One force unloads at the river mouth at a time, and the others wait 10 to 20 km offshore. Each crossing takes 5 to 6 hours.
 
@@ -519,6 +523,38 @@ To check in game:
 - [ ] The 65th's reserves don't appear or fight before 48 hours.
 - [ ] The frame rate and the campaign's speed are still fine with 1,092 units.
 
+## PRC landing force
+
+Placed on 30 December 2026. **Not run in BMS yet.** Object ids are 8405 to 8443 for the ground units and 8444 for the helicopter squadron. The campaign starts about 36 hours after the first landings, so 13 combat battalions are already ashore.
+
+| Brigade | Amphibious mechanized battalions | Air assault battalion | Orders |
+|---|---|---|---|
+| 1st Marine | 2, side by side south of Onch'on, facing north | Ryonngnam Port | Defend Onch'on; defend the port |
+| 164th Marine | 2, on the front line west of Nampo | Blocking position facing Unch'on | Capture Nampo; defend the bridge by the blocking position |
+| 1st Amphibious | 2, at Samch'on and just south of it | Un'gye-ni | Defend both places |
+| 5th Amphibious | 1 at Taetan Airbase, 1 at +6 hours | Taetan Airbase | Defend the airbase; the later one defends Sugyo-ri |
+| 124th Amphibious | 1 at +12 hours, 1 at +18 | South of Onch'on | Capture Nampo Port (+12) and Nampo Naval Base (+18); defend the radar site west of Onch'on |
+| 125th Amphibious | 1 at +24 hours, 1 at +30 | Songhwa, in reserve | Defend Okang-ch'on (+24) and Idop'o-ri (+30); defend Songhwa |
+
+- **Later landings:** main force 2 brings the battalions at +6, +12 and +18, and the reserve those at +24 and +30. The +12 and +18 battalions appear south of Onch'on, the others near the river mouth.
+- **Support:** HQ-17 on the north shore, HQ-7 at Kwail Airbase and Songhwa, engineers near Ryonngnam Port and at Changyon, supply at Chaeryong-ni and Kwail. 79 vehicles.
+- **Amphibious mechanized battalion:** 35 vehicles: 27 ZBD-05, 6 ZTD-05 and 2 BMP-1KSh command vehicles.
+- **Air assault battalion:** 36 squads: 27 rifle, 3 AT-3, 3 HN-5A and 3 82 mm mortar. It has no vehicles.
+- **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5408, copied from the ZBD-86A), ZTD-05 (vehicle 5409, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5410 and 5411.
+- **Fixed orders:** all 14 brigade records have them (`0x12A`), because the landing towns have priority 15 or less and BMS could send the brigades elsewhere. We don't know yet whether they work for brigades that arrive later.
+- **Helicopters:** 11 Mi-28s at Kwail Airbase, half the database's 22, standing in for the Z-10. The squadron number, 7, is a placeholder. **BMS will probably refill it to 22:** the Liaoning's Mi-8 squadron is set to 12 in this file, but had 21 about three hours into a playtest. Keeping it at 11 would need a separate squadron type in the database.
+- **Division numbers:** 101 for the 1st and 5th Amphibious and 124 for the 124th and 125th, standing for the two old amphibious divisions. 101 is used because the engineers around Dandong already have division 1. The Marines have none.
+- **Lift:** the vehicles ashore at the start, 324 with support, are more than one trip of the vanguard and main force 1 (180), so it assumes extra trips before the campaign starts.
+
+To check in game:
+
+- [ ] The campaign loads with the new database entries, and the ZBD-05 and ZTD-05 show up and fire.
+- [ ] The landing brigades stay in their sectors, and the 164th Marine attacks Nampo.
+- [ ] The five later battalions arrive on time and follow their orders.
+- [ ] The Mi-28s fly from Kwail Airbase. Check how many there are after an hour.
+- [ ] The six ROK brigades can still counterattack the landing, without crushing it on the first day.
+- [ ] The air assault battalions show up as infantry and move on foot.
+
 ## Campaign objectives
 
 Written on 30 December 2026. `Save4.tri` holds the priorities, shifts and endings. **Not run in BMS yet.**
@@ -582,7 +618,7 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 
 **Ports first:** The ROK should retake the ports near Nampo first, so that no follow-on forces can land there, and then the rest of the pocket and Kwail. The nearest one the PRC holds is Ryonngnam Port, 11 km west of Nampo. In the BMS road network, it and Chaeryong-ni can only be reached directly from the Nampo side. The 5th Armored now goes straight for the port, and the 72nd Infantry, which was to hold Kangso behind it, attacks Chaeryong-ni. The 10th, 16th and 21st Mechanized come from the south. In the fourth playtest, they were within about 5 km of Kwail by 11:19. **Not run in BMS yet.**
 
-**When the PRC amphibious forces go in, look at this again.** The ROK should still be able to counterattack the beach. If six brigades aren't enough, give more of them fixed orders, or raise some of the 13 landing towns from 15 back to 16, so that BMS sends more by itself.
+**The PRC landing force is in now, so look at this again after the next playtest.** The ROK should still be able to counterattack the beach. If six brigades aren't enough, give more of them fixed orders, or raise some of the 13 landing towns from 15 back to 16, so that BMS sends more by itself.
 
 **1st Armored Brigade:** active from the start again, in reserve on the roads south of Anju, because the PRC broke through in the last playtest.
 
@@ -707,7 +743,7 @@ To check in game:
 
 ## Reserves on both sides
 
-As of 30 December 2026. It covers reserves in `Save4.cam` that aren't active at the start, and reserves that are planned but not built. The PRC amphibious forces are left out. **None of this has been run in BMS yet.** Vehicles are counted from the unit types in the shared database.
+As of 30 December 2026. It covers reserves in `Save4.cam` that aren't active at the start, and reserves that are planned but not built. The PRC landing force's later battalions are left out. **None of this has been run in BMS yet.** Vehicles are counted from the unit types in the shared database.
 
 | | In `Save4.cam`, inactive | Planned, not built |
 |---|---|---|
@@ -807,8 +843,8 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 - [ ] Rebalance the active forces, so that the PRC keeps the initiative. The ROK ground cuts and the squadron changes on both sides are done, but not run in BMS. More PRC group armies are on hold.
 - [ ] Check the squadron waves in BMS: the 6 ROK and 12 PRC squadrons arrive on time and can fly, and the four new PRC squadrons at Taoxian and Liaoyang fly from the start.
 - [ ] Check the numbers of the new PRC squadrons marked with a star.
-- [ ] Add the PRC amphibious forces.
-- [ ] Slightly rework the timing of the amphibious operation. Which timings, and by how much, is still to be decided.
+- [ ] Check the PRC landing force in BMS.
+- [ ] Adjust the amphibious groups' routes and loading times to the new landing schedule: +6, +12 and +18 hours for main force 2, and +24 and +30 for the reserve.
 - [ ] Decide when the ROK reserves without an arrival time come in: the 15th Division, the 2nd Artillery Brigade and the units in the south. A trigger could do it.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
