@@ -234,7 +234,7 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 
 | Lane | Ships | What they do |
 |---|---|---|
-| Yellow Sea, south | 36 | Leave for the East China Sea. 28 are under way at the start, and 8 wait off Weihai and leave one by one between hours 8 and 53. |
+| Yellow Sea, south | 36 | Sail south past Weihai, then turn off one by one to 36 different stops along the west edge of the map. 28 are under way at the start, and 8 wait off Weihai and leave one by one between hours 8 and 53. |
 | Yellow Sea, northwest | 9 | The ones that start north of the Weihai peninsula's eastern tip. They head for the map edge toward the Bohai Sea, or stop off Dalian. |
 | Yellow Sea, diverted | 11 | The ones that start south of that tip. They head for the Jeju area instead and join the circuit. |
 | Incheon | 24 | Head down the west coast, past Jeju, and join the circuit. 16 are under way, and 8 wait off Incheon and leave one by one between hours 6 and 55. |
@@ -250,17 +250,17 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
 - **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
 - **Clearance:** routes stay at least 2 km from land.
-- **Unit count:** the save now has 728 units, with the fishing fleet. Default Korea's campaigns have up to 763.
+- **Unit count:** the save now has 860 units, with the fishing fleet. That's more than the 763 in default Korea's largest campaign, so watch how the campaign runs.
 - **Northwest lane:** it passes north of the Liaoning group's patrol box.
 
 ### Chinese fishing fleet
 
-66 groups with 594 boats (object ids 7871 to 7936) cover the western half of the Yellow Sea: 24 groups with 216 boats north of Weihai, and 42 with 378 boats south of it. Half the groups have 12 boats and half have 6, which keeps the unit count down. **Not run in BMS yet.**
+198 single boats (object ids 7871 to 8068) cover the Yellow Sea from its western edge to about 160 km east of the map edge: 72 north of Weihai and 126 south of it. **Not run in BMS yet.**
 
 - **Placeholders:** BMS has no fishing boats. Two thirds are small trawlers with the Romeo submarine's model, and one third are large trawlers with the Seawolf's.
 - **They aren't submarines:** each trawler is a copy of the stock cargo ship with another model, so it stays on the surface and has no weapons. Trawlers have fewer hit points than the cargo ship (40 and 70, against 100) and a third of its speed.
 - **Team:** NATO, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
-- **Movement:** each group wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
+- **Movement:** each boat wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
 - **Database:** new entries at the end of three shared files. `Falcon4_CT.xml` 5395 to 5398, `Falcon4_VCD.xml` 472 and 473, and `Falcon4_UCD.xml` 655 and 656. `Save4.cam` needs them, so always share the save and these three files together.
 
 ### To check in game
