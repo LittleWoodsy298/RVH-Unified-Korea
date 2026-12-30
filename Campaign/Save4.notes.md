@@ -600,9 +600,12 @@ BMS still picks its orders, so it may be sent elsewhere. In a rough model of the
 | ROK 2nd Armored | Namong-ni |
 | ROK 29th Infantry | Kisang-dong |
 
+**2nd Armored Brigade:** it was sent northeast in the last two playtests on 30 December. It shared its target, T'aech'on, with the 15th Infantry Brigade. In the old source, BMS lets only the first brigade keep a target and gives the other one a new town, which was each time in the northeast. The 15th now has Panghyon, about 6 km from its western battalion, and the 2nd Armored keeps T'aech'on to itself. Avoid giving two brigades the same town.
+
 To check in game:
 
 - [ ] The campaign loads.
+- [ ] The 2nd Armored Brigade stays around T'aech'on.
 - [ ] The 1st Armored Brigade stays behind Anju, and defends the town when the PRC gets close.
 - [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
 - [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
