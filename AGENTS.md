@@ -40,7 +40,7 @@ Each pair of campaigns is built in its own branch, to keep the work separate:
 | `scarlet-yalu` | Scarlet Yalu 2016 and '92 | `Save0.*`, `Save1.*`, `MissionData_00.xml`, `MissionData_01.xml`, menu scenarios 1 and 2 |
 | `sapphire-nakdong` | Sapphire Nakdong 2016 and '92 | `Save2.*`, `Save3.*`, `MissionData_02.xml`, `MissionData_03.xml`, menu scenarios 3 and 4 |
 | `emerald-taeryong` | **Emerald Taeryong 2016 and '92 (yours)** | `Save4.*`, `Save5.*`, `MissionData_04.xml`, `MissionData_05.xml`, menu scenarios 5 and 6 |
-| `pla-sams` | None directly | New PLA air defences (HQ-6A, HQ-16) and their database records, until they're tested and merged into `main` |
+| `pla-sams` | None directly | New PLA air defences (HQ-6A, HQ-9, HQ-16) and their database records, until they're tested and merged into `main` |
 | `main` | All six | Tested campaign work, plus everything shared: the database, art, `Setup`, `README.md` and this file |
 
 **The rules**
@@ -137,8 +137,9 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
 - **HQ-6A:** ours, 2016 only (its missile was accepted in 2001). Vehicles 5367 (launcher), 5368 (radar) and 5369 (LD-2000 gun truck), battalion 5370, models 4500 to 4502, texture 8842. It has the Skyguard's stats, with four missiles per launcher, and the GDF-005's gun.
 - **HQ-16:** ours, 2016 only (in service from 2011). Vehicles 5371 (launcher), 5372 (guidance radar) and 5373 (search radar), battalion 5374, models 4503 to 4505, texture 8841. It has the SA-17's missiles (30 km) and guidance radar and the Snow Drift search radar, on the SA-10's launcher setup. Scarlet Yalu still uses the SA-17 in its place.
+- **HQ-9:** ours, 2016 only. Vehicles 5375 (`HQ-9 (CH-SA-9)` launcher), 5376 (`HT-233` guidance radar), 5377 (`Type 305B` search radar) and 5378 (`Type 120` low-altitude radar), battalion 5379, models 4506 to 4509, texture 8843. It has the SA-20A's missiles (150 km), radars and command vehicle, with six launchers instead of four. It shows the SA-20A's symbols on the RWR. Scarlet Yalu still uses the SA-20A in its place.
 - **Names:** the HQ-17 is `HQ-17 (CH-SA-15)`. the HQ-6A's launcher is really the HQ-64, so it's `HQ-64 (CH-SA-6)`. The HQ-16's is `HQ-16 (CH-SA-16)` and its search radar is `IBIS-150`. We found no designation for the HQ-6A's radar or the HQ-16's guidance radar, so they stay `HQ-6A RDR` and `HQ-16 RDR`. The CH-SA numbers are widely used but unconfirmed.
-- **Threat rings** for the 2D map are in `Campaign/Ppt.ini` (code, radius in feet, name). We added `HQ6` (7 nm, the Skyguard's) and `H16` (16 nm, to match the launcher's 30 km range; the SA-17's own ring is 24 nm), plus `H17` for the HQ-17 (6.5 nm, the SA-15's). If either system gets its own missile, update its ring too.
+- **Threat rings** for the 2D map are in `Campaign/Ppt.ini` (code, radius in feet, name). We added `HQ6` (7 nm, the Skyguard's) and `H16` (16 nm, to match the launcher's 30 km range; the SA-17's own ring is 24 nm), plus `H17` for the HQ-17 (6.5 nm, the SA-15's) and `HQ9` (80.5 nm, the SA-20's). If either system gets its own missile, update its ring too.
 - **RWR symbols:** the HQ-6A and HQ-16 share the Skyguard's and SA-17's radars, so they show the same symbols as those (P. and 17) and should use their HARM codes (695, and 217 or 417). We tried giving them their own entries in `Falcon4_RCD.xml`, and BMS crashed when an HQ-16 was placed in the TE editor. A new radar number seems to need a matching entry in BMS's radar data as well, so don't add one to that file alone.
 - **Battalions in the TE editor** are listed by side in `Campaign/TeUnits.lst` (side, subtype, specific). Side 1 is the PRC. A new battalion needs a line there.
 - **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
@@ -160,6 +161,7 @@ The safest way to add a squadron is to copy a working one of the same type and c
 
 ## Not yet tested in game
 
+- The HQ-9: everything.
 - The HQ-6A and HQ-16: detection, launching, radar warnings and threat rings. Their models show correctly in the recon view.
 - The Sapphire Nakdong beachheads and all the campaign triggers.
 - The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
