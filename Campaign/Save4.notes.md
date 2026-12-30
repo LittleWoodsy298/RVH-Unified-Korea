@@ -569,15 +569,20 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 - **Not at 0:** nine cities north of y 690 and east of x 345: Fusong, Kilchu, Tangch'on, Manp'o, Hyesan, Yanji, Chongjin, Tonghua and Huichon. Each anchors one of the 49 areas above. In the old FreeFalcon source, removing an area's main city can crash the game. Both sides' area scores there are 0 instead, except Huichon's, which is 10. Manp'o and Hyesan are on the front, so BMS can still give each of them one PRC brigade.
 - **PRC:** starts in a full offensive toward Pyongyang, until 01:00 on day 2. After that, BMS chooses again from its initiative.
 - **U-ROK:** starts on the defensive until the same time.
-- **Landing:** five U-ROK brigades have orders to capture the nearest PRC towns. They are marked as scripted, which should stop BMS from sending them elsewhere.
+- **Landing:** six U-ROK brigades have fixed capture orders. They are marked as scripted, which should stop BMS from sending them elsewhere.
 
 | Brigade | Target |
 |---|---|
 | 70th Infantry | Onch'on |
-| 5th Armored | Chaeryong-ni |
+| 5th Armored | Ryonngnam Port |
+| 72nd Infantry | Chaeryong-ni |
 | 10th Mechanized | Ullyul |
 | 16th Mechanized | Samch'on |
 | 21st Mechanized | Sugyo-ri |
+
+**Ports first:** Karsten wants the ROK to retake the ports near Nampo first, so that no follow-on forces can land there, and then the rest of the pocket and Kwail. The nearest one the PRC holds is Ryonngnam Port, 11 km west of Nampo. In the BMS road network, it and Chaeryong-ni can only be reached directly from the Nampo side. The 5th Armored now goes straight for the port, and the 72nd Infantry, which was to hold Kangso behind it, attacks Chaeryong-ni. The 10th, 16th and 21st Mechanized come from the south. In the fourth playtest, they were within about 5 km of Kwail by 11:19. **Not run in BMS yet.**
+
+**When the PRC amphibious forces go in, look at this again.** The ROK should still be able to counterattack the beach. If six brigades aren't enough, give more of them fixed orders, or raise some of the 13 landing towns from 15 back to 16, so that BMS sends more by itself.
 
 **1st Armored Brigade:** active from the start again, in reserve on the roads south of Anju, because the PRC broke through in the last playtest.
 
@@ -655,7 +660,7 @@ To check in game:
 - [ ] The 2nd Armored Brigade stays around T'aech'on.
 - [ ] The 11th Infantry holds Pansa-ri, and the 15th holds Panghyon.
 - [ ] The PRC 202nd attacks Pansa-ri, the 119th Panghyon and the 40th Armored T'aech'on.
-- [ ] The five brigades still attack the landing, now that their target towns have priority 15.
+- [ ] The six brigades attack the landing, now that their target towns have priority 15, and the 5th Armored takes Ryonngnam Port early.
 - [ ] After Onch'on and Samch'on are retaken, no brigades leave the northern line for them.
 - [ ] The 1st Armored Brigade moves up to Anju and defends it.
 - [ ] The eight PRC brigades with fixed orders drive down the coast and inland roads, and none go northeast.
