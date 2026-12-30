@@ -20,6 +20,7 @@ What is placed in `Save4.cam` as of 29 December 2026.
 |---|---|---|
 | Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
 | Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
+| Air defense | 43 battalions | 5 HQ-6A, 1 HQ-17, 4 HQ-12, 2 HQ-16, 3 HQ-9, 3 SA-10, 4 SA-2, 5 SA-8, 16 anti-aircraft gun |
 | Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
 
 ### Air force
@@ -116,6 +117,20 @@ The source only gives a city for the 16th Division. In the campaign the 46th and
 - **Numbers we added:** the source doesn't number the regiments of the 12th Division (apart from the 36th), the 21st Division, or the 19th Division's second unit. The 34th, 35th and 61st to 63rd are partly inferred, and so is which of the first two flies the J-7. "56th" is a placeholder.
 - **Strength:** the source gives none. The 20 fighter and attack units have 24 aircraft each. The 47th has 2, and the 48th has 14 An-24s and 22 Mi-8s.
 
+### Air defense
+
+Copied from Scarlet Yalu 2016 (`Save0.cam`) with the same positions, names and orders. Five have new campaign ids, because the old ones were taken here.
+
+Scarlet Yalu's other 11 were left out, because the U-ROK holds those sites in this campaign:
+
+| System | Sites left out |
+|---|---|
+| HQ-16 | Taechon, Parwon-ni, Anju, Jangjin |
+| HQ-12 | Kanggye, Kowon |
+| HQ-17 | Panghyon, Taechon, Kaechon, Hwangsuwon and Orang airbases |
+
+Two airbases with PRC squadrons have no air defense within 50 km: Kaiyuan-Tieling and Yingkou. Weihai and Tonghua Sanyuanpu only have guns within 20 km.
+
 ### Navy
 
 There is no source table for the navy. The groups follow our own design for the landing at Nampo. Routes and timing are under "PRC naval operations" below.
@@ -128,7 +143,7 @@ There is no source table for the navy. The groups follow our own design for the 
 | 4 | Barrier east | 2 Spruance, 1 Jiangwei | 190,456 |
 | 5 | Northern blocking force | 3 Spruance, 1 Jiangwei | 190,626 |
 | 6 | Vanguard | 7 LST, 2 Spruance, 4 Jiangwei | 115,541 |
-| 7 | Main force 1 | 5 LST, 1 cargo ship, 1 ammunition ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 305,537 |
+| 7 | Main force 1 | 5 LST, 1 cargo ship, 1 ammunition ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 302,538 |
 | 8 | Main force 2 | 5 LST, 1 cargo ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 299,549 |
 | 9 | Reserve | 7 LST, 2 Spruance, 4 Jiangwei | 291,548 |
 
@@ -146,14 +161,14 @@ The Liaoning carries three squadrons: the 6th and 7th with 12 J-15s each, and th
 | Z-18 and Z-9 helicopters | Mi-8 | Not in the database. Accepted. |
 | One main landing force of 25 ships | Two groups, of 13 and 12 | A group can hold 16 ships at most |
 | Liaoning in the northeast Yellow Sea | Northwest, west of 122.5 E | West of 122.5 E is the northwest part |
-| Landing forces at Nampo | River mouth, about 6 km seaward of the barrage | The barrage blocks the way up to the port |
+| Landing forces at Nampo | River mouth, about 9 km seaward of the barrage | The barrage blocks the way up to the port |
 | Landing forces in port at Dalian | 8 to 11 km from the terminal | The harbour is too tight for 13 ships, and closer in some would be on land |
 
 The carrier air wing's 24 fighters and 12 helicopters come from a [published figure](https://www.strategypage.com/htmw/htnavai/20160824.aspx) for the full wing.
 
 ## PRC naval operations
 
-Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved since. **The new positions haven't been run in BMS yet.**
+Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved twice since. **The newest river mouth position hasn't been run in BMS yet.**
 
 The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5388 to 5393, `Falcon4_UCD.xml` 648 to 653). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
 
@@ -178,15 +193,16 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 | Reserve | 37-56, 119-138, 203-226, 301-324 | 114, 198, 282, then stays from about 329 |
 | Vanguard | 57-80, 139-156, 227-248 | 38, 122, 206, then stays from about 253 |
 
-- **River mouth:** 305,537 on the campaign grid, about 6 km seaward of the barrage. It was 307,537, but the first test put a few ships on land. The barrage blocks the way up to Nampo's port.
+- **River mouth:** 302,538 on the campaign grid, about 9 km seaward of the barrage. It was 307,537 and then 305,537, but some ships still touched land. The new spot is about 3 km west-northwest of the last one. Two small islets lie about 2 and 3 km straight northwest of the old spot, so the group now stops past them. The barrage blocks the way up to Nampo's port.
 - **Dalian:** the forces wait 8 to 11 km from the Dalian Terminal. The harbour itself is too tight for a 13-ship group.
-- **Distance from land:** in flight recordings, 10-ship groups spread 2 to 7 km from their centre, so a group needs about 5 km of clear water to be safe. About 4% of a 5 km circle around the river mouth point is land, down from 8%. The nearest is a tiny island 1.8 km away. If ships still end up on land, 301,537 cuts that to about 1%.
+- **Distance from land:** in flight recordings, 10-ship groups spread 2 to 7 km from their centre, so a group needs about 5 km of clear water to be safe. About 0.3% of a 5 km circle around the river mouth point is land, down from 4%. The nearest is one of the islets, 1.5 km away. If ships still end up on land, 299,538 has nothing within 3.8 km.
 - **Main force 1 at Dalian:** it loads at 32,579, about 9 km from the terminal. It was 29,581, 5 km from the terminal, but about 11% of a 5 km circle there is land. The new spot has almost none.
 
 ### To check in game
 
-- [ ] Main force 1 stays at the river mouth until about 19:00 on day 1. This shows whether BMS makes ships wait for a waypoint's time. The routes rely on it, and it comes from the source code of a related Falcon version, not from BMS itself. If the ships leave at once, the stops need patrol legs instead.
+- [ ] Main force 1 stays at the river mouth until about 19:00 on day 1. It was still there at 10:15 in a test save. This shows whether BMS makes ships wait for a waypoint's time. The routes rely on it, and it comes from the source code of a related Falcon version, not from BMS itself. If the ships leave at once, the stops need patrol legs instead.
 - [ ] No ships sit on land at the river mouth or at Dalian, seen in 3D.
+- [ ] The Liaoning survives. In a test save at 10:15 on day 1 its group was gone, along with two of its three squadrons.
 - [ ] The Liaoning keeps its route. The BMS manual says the campaign engine sets a carrier's course.
 - [ ] The J-15s and Mi-8s fly from the Liaoning.
 
@@ -256,7 +272,8 @@ To check in game:
   | Fuxin Airbase | 20 | 24 |
 
   The other PRC bases in use have more spots than aircraft. The ROK and Japanese bases haven't been checked.
-- [ ] Check that BMS keeps the PRC regiments at 24. The 20 fighter and attack regiments start with 24 aircraft, but the shared database lists these types at 16 or 18 per squadron. Losses may only be replaced up to that lower number.
+- [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 aircraft in `Save4.cam`, but in a save made at the start, BMS had cut them to the shared database's 18 (16 for the J-11B). The Japanese F-2A squadron dropped from 24 to 18 too. Keeping 24 means changing the database, which needs Woody's agreement.
+- [ ] Check that all 26 PRC squadrons show on the campaign selection screen. The save's squadron list still had markings from the squadrons they were copied from, and 19 of them were marked inactive. The list now matches the squadrons.
 - [ ] Carry the pilot nationality fix over to the other campaigns. The ROK tanker squadron and the Japanese E-2C squadron were set up with pilots from the US list. This is fixed in both Emerald campaigns, but the same squadrons still need it here:
 
   | Campaign | Files | Squadron | Pilots should be |
