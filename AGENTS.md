@@ -202,7 +202,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 **What to do**
 1. Decide where each side should fight, and list the towns near the front there.
 2. Set towns elsewhere to 0: those with no forces nearby, and those far from a road.
-3. Where a quiet sector has troops, leave them a town or two, about one for each brigade. Otherwise BMS may send them somewhere else.
+3. Decide what matters more in a quiet sector. If you leave its troops a few towns as targets, those towns can also pull brigades off the main attack. In a playtest, the few left in the northeast drew six. If the main attack comes first, set them all to 0 and accept that the troops there may disperse.
 4. Raise the towns on the main axis if they need to win. We use 40.
 5. Do the same in the campaign's 2016 or '92 twin, if both should behave alike.
 
@@ -211,11 +211,11 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **The priority is shared by both sides.** A town at 0 is no target for either.
 - **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
 - **Other objectives, such as bridges and radar sites, aren't brigade targets.** Lowering them doesn't move brigades, and air missions may ignore them.
-- **Played saves keep their old priorities,** so start a new campaign to test a change.
+- **Played saves don't store priorities.** In the old code, BMS reads them from the campaign file instead, so a change should reach saves too. Orders already given are kept in the save, so start a new campaign for a clean test.
 
 **Where it is stored:** in `obj`, one byte per objective. The byte at `0x2A` of the record gives a length, and the priority is at `0x2B` plus that length.
 
-**State:** used only in `Save4` so far, and not yet confirmed in a playtest. See the notes in `Campaign/Save4.notes.md`.
+**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. The stricter version hasn't been tested yet. See the notes in `Campaign/Save4.notes.md`.
 
 ## Editing saves directly
 
