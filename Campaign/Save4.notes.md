@@ -235,27 +235,27 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 | Lane | Ships | What they do |
 |---|---|---|
 | Yellow Sea, south | 36 | Leave for the East China Sea. 28 are under way at the start, and 8 wait off Weihai and leave one by one between hours 8 and 53. |
-| Yellow Sea, northwest | 20 | 12 head for the Bohai Sea and stop at the map edge, and 8 stop off Dalian. |
-| Incheon, south | 24 | Head down the west coast. 16 are under way, and 8 wait off Incheon and leave one by one between hours 6 and 55. |
+| Yellow Sea, northwest | 9 | The ones that start north of the Weihai peninsula's eastern tip. They head for the map edge toward the Bohai Sea, or stop off Dalian. |
+| Yellow Sea, diverted | 11 | The ones that start south of that tip. They head for the Jeju area instead and join the circuit. |
+| Incheon | 24 | Head down the west coast, past Jeju, and join the circuit. 16 are under way, and 8 wait off Incheon and leave one by one between hours 6 and 55. |
 | Middle of the Yellow Sea | 16 | 8 make for the Korean coast (Incheon, Gunsan, the southwest) and 8 for the Chinese coast (Dalian, Weihai, Shandong, the map edge toward Qingdao). |
-| Busan to the East China Sea | 12 | Both ways |
-| Busan to the Kanmon Strait | 12 | Both ways |
-| Ulsan to Donghae | 12 | Both ways |
-| Japan's west coast | 12 | Both ways |
+| Circuit | 48 | 12 start on each stretch: Jeju to Busan, Busan to the Kanmon Strait, Busan to Wonsan, and Japan's west coast. |
 | Away from the main lanes | 12 | 9 go both ways, mostly across the Sea of Japan. 3 leave the Wonsan area, Haeju Bay and Korea Bay for good. |
 | Sheltering in harbor | 14 | Busan 4, Incheon 3, Dalian 3, Weihai 2, Bayuquan 2 |
 
 - **Leaving the Yellow Sea:** ships that reach the map edge stop there, because they can't leave the map. The lanes there should be nearly empty after about two and a half days.
-- **Both ways:** these ships wait 12 to 28 hours at each end. Their routes last about 10 days, and then they stop.
+- **Circuit:** one connected network from the Jeju area to Busan, and from there north to Wonsan and east to the Kanmon Strait and up Japan's west coast. 83 ships use it, each on its own random tour. They wait 3 to 8 hours at Jeju, Wonsan and the northeast end. At Busan and Kanmon they either sail on or wait 8 to 20 hours.
+- **Winding down:** one by one, between about day 3 and day 8, the circuit's ships stop for good: 42 near Busan and 41 near Kanmon. No ship has more than 80 waypoints, which is what limits how long they can sail.
+- **Away from the main lanes:** the ships that go both ways wait 12 to 28 hours at each end. Their routes last about 10 days, and then they stop.
 - **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
 - **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
 - **Clearance:** routes stay at least 2 km from land.
-- **Unit count:** the save now has 706 units, with the fishing fleet. Default Korea's campaigns have up to 763.
+- **Unit count:** the save now has 728 units, with the fishing fleet. Default Korea's campaigns have up to 763.
 - **Northwest lane:** it passes north of the Liaoning group's patrol box.
 
 ### Chinese fishing fleet
 
-44 groups with 198 boats (object ids 7871 to 7914) cover the western half of the Yellow Sea: 16 groups with 72 boats north of Weihai, and 28 with 126 boats south of it. Half the groups have 6 boats and half have 3. **Not run in BMS yet.**
+66 groups with 594 boats (object ids 7871 to 7936) cover the western half of the Yellow Sea: 24 groups with 216 boats north of Weihai, and 42 with 378 boats south of it. Half the groups have 12 boats and half have 6, which keeps the unit count down. **Not run in BMS yet.**
 
 - **Placeholders:** BMS has no fishing boats. Two thirds are small trawlers with the Romeo submarine's model, and one third are large trawlers with the Seawolf's.
 - **They aren't submarines:** each trawler is a copy of the stock cargo ship with another model, so it stays on the surface and has no weapons. Trawlers have fewer hit points than the cargo ship (40 and 70, against 100) and a third of its speed.
@@ -270,7 +270,8 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - [ ] No side attacks the merchant ships or trawlers, and they don't attack anyone.
 - [ ] Ships follow their lanes, and the 16 late departures leave on time.
 - [ ] Sheltering ships stay where they are, with none on land.
-- [ ] Frame rate is fine near Busan and Incheon.
+- [ ] Circuit ships sail on after a stop, and end up near Busan and Kanmon.
+- [ ] Frame rate is fine near Busan, Kanmon and Incheon, and over the fishing fleet.
 
 ## ROK squadron basing
 

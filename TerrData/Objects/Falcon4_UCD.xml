@@ -54466,10 +54466,28 @@
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
         <ElementCount_2>1</ElementCount_2>
+        <ElementCount_3>1</ElementCount_3>
+        <ElementCount_4>1</ElementCount_4>
+        <ElementCount_5>1</ElementCount_5>
+        <ElementCount_6>1</ElementCount_6>
+        <ElementCount_7>1</ElementCount_7>
+        <ElementCount_8>1</ElementCount_8>
+        <ElementCount_9>1</ElementCount_9>
+        <ElementCount_10>1</ElementCount_10>
+        <ElementCount_11>1</ElementCount_11>
         <VehicleCtIdx_0>5395</VehicleCtIdx_0>
         <VehicleCtIdx_1>5395</VehicleCtIdx_1>
         <VehicleCtIdx_2>5396</VehicleCtIdx_2>
-        <Description>PRC Fishing Fleet (3)</Description>
+        <VehicleCtIdx_3>5395</VehicleCtIdx_3>
+        <VehicleCtIdx_4>5395</VehicleCtIdx_4>
+        <VehicleCtIdx_5>5396</VehicleCtIdx_5>
+        <VehicleCtIdx_6>5395</VehicleCtIdx_6>
+        <VehicleCtIdx_7>5395</VehicleCtIdx_7>
+        <VehicleCtIdx_8>5396</VehicleCtIdx_8>
+        <VehicleCtIdx_9>5395</VehicleCtIdx_9>
+        <VehicleCtIdx_10>5395</VehicleCtIdx_10>
+        <VehicleCtIdx_11>5396</VehicleCtIdx_11>
+        <Description>PRC Fishing Fleet (12)</Description>
         <Flags>2</Flags>
         <Name>FV</Name>
         <MoveType>6</MoveType>
