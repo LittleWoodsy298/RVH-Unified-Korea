@@ -379,7 +379,7 @@ How it is set up:
 - **Why both:** in the older FreeFalcon source, BMS gives brigades new orders soon after the start and deletes their stored routes. Orders and objectives last longer.
 - **Brigades:** each brigade is recorded at the position of its central battalion.
 - **Divisions:** BMS works out a division's position from the brigades that share its number. Each division now has its own number. The Capital Mechanized Division has none in real life, so it uses 100. Corps troops have 0, which means no division.
-- **No attacks:** the PRC has no ground units yet. Add counterattacks once it does.
+- **No attacks:** no ROK brigade has orders to attack. Add counterattacks once the PRC forces have been tested.
 
 7th Corps reserves, inactive at the positions where they should appear:
 
@@ -403,6 +403,48 @@ To check in game:
 - [ ] After an hour or two, the units with routes are still heading for the places in the table.
 - [ ] Brigades and divisions show up near their battalions.
 - [ ] The 7th Corps reserves don't appear or fight.
+
+## PRC ground forces in the north
+
+145 battalions, placed on 30 December 2026 to Karsten's plan. 125 are active from the start and 20 wait for a trigger. **Not run in BMS yet.** Object ids are 8200 to 8379. Battalion and brigade types are the ones Woody uses in Yalu Fire 2016, with four battalions to a brigade. Every battalion has its own 1 km square.
+
+Group armies have two divisions each. This is a simplification for BMS, not the real organization. Division numbers are made up from the group army number.
+
+| Group army | Divisions and brigades | Task at the start |
+|---|---|---|
+| 39th | 391st: 116th and 202nd Mech, 3rd Armored (T-90). 392nd: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 116th and 202nd attack Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
+| 40th | 401st: 40th Armored, 118th Motorized, 119th Infantry. 402nd: 64th Armored, 191st and 120th Mech. | Main effort inland. The 119th leads the 40th Armored to T'aech'on and holds the high ground beside Kusong. The 402nd is the reserve north of the Yalu. |
+| 38th | 381st: 6th Armored, 112th and 113th Mech. 382nd: 1st Armored, 114th and 188th Mech. | Active, waiting on the Shenyang highway (381st, artillery) and the coastal highway (382nd) |
+| 16th | 161st: 47th and 48th Infantry, 46th Mech. 162nd: 68th, 69th and 49th Infantry. | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
+| 65th | 651st: 194th and 195th Infantry, 193rd Motorized. 652nd: 65th Armored, 196th and 70th Mech. | The 194th and 195th garrison Shenyang, Benxi, Anshan, Dandong, Xiuyan and Zhuanghe. The rest are inactive reserves. |
+
+Each group army also has an artillery brigade. Five more engineer battalions stand alone around Dandong, three north of the Yalu and two south of it, to repair the bridges.
+
+The 65th's reserves are placed so that they use three highways:
+
+| Highway | Units |
+|---|---|
+| G1113, Shenyang to Dandong | 193rd Motorized, 65th Armored, 65th SP Artillery |
+| G16, through Xiuyan | 196th Mech |
+| G11, along the coast through Zhuanghe | 70th Mech |
+
+How it is set up:
+
+- **Attack orders:** the 116th, 202nd, 40th, 119th, 47th and 68th have capture orders. 17 of their battalions have a road route with a waypoint about every 3 km. Battalions of these brigades without a route hold their positions, mostly as flank guards.
+- **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up.
+- **Reserves:** marked inactive with arrival number 9999, like the ROK 7th Corps, so they won't arrive on their own. The trigger still has to be written. The suggestion is to release them when Chongju falls.
+- **Order numbers** (1 capture, 0 reserve, 6 defend) come from the older FreeFalcon source and haven't been confirmed in BMS 4.38.
+- **Unit numbers:** the 1st, 39th, 40th and 64th Armored, 47th and 49th Infantry, 114th, 120th and 188th Mech and all the 65th's brigades are stand-ins or couldn't be confirmed as 2016 brigades of these armies. The engineers' numbers are placeholders.
+- **Bottleneck:** in the BMS road network, both axes depend on the bridges around Dandong and one bridge northwest of Sakchu.
+
+To check in game:
+
+- [ ] The campaign loads, and the PRC units show at their positions with the right vehicles.
+- [ ] The attacking brigades move toward Sonch'on, T'aech'on, Kanggye and Kapsan.
+- [ ] Garrisons and border screens stay spread out. BMS gives orders to whole brigades and may pull them together.
+- [ ] Engineers go to a bridge near Dandong after it is destroyed, and repair it.
+- [ ] The 65th's reserves don't appear or fight.
+- [ ] The frame rate and the campaign's speed are still fine with 1,092 units.
 
 ## To do
 
