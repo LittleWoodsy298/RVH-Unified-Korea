@@ -94,7 +94,7 @@ Don't reopen these unless your user asks.
 
 ## Trigger findings
 
-Tested in Taegeukgi Spirit '92 on 30 December 2026. These are newer than the notes.
+Tested in Taegeukgi Spirit '92 on 30 December 2026.
 
 - **`#ACTIVATE_UNITS <campaign id> ...`** brings in inactive units. A brigade's id brings its battalions too. It ignores who holds the ground, so check that first with `#IF_CONTROLLED`.
 - **`#IF_REINFORCEMENT <team> >= <n>`** counts up by about one an hour, so it can time events by the hour.
@@ -141,7 +141,6 @@ The full list is under "To do" in the notes. This is the short version, by what 
 ## Out of date elsewhere
 
 - **Older copies of `AGENTS.md`:** the one on `main` may still describe an empty campaign with blank triggers. That's only true of '92 now.
-- **Notes on `#ACTIVATE_UNITS`:** several places say we don't know how to call it. We do: see "Trigger findings".
 - **Notes on unit counts:** the 912 and 1,092 units are from earlier stages.
 - **Old names:** Emerald Taeryong is Taegeukgi Spirit, Scarlet Yalu is Yalu Fire and Sapphire Nakdong is Iron Dagger.
 
