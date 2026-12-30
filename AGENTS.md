@@ -186,6 +186,37 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **First owner:** for occupied land, change the owner but leave "first owner" as it was.
 - **Flight altitudes** come from `MissionData_0N.xml`, one per campaign. All six started with the same settings.
 
+## Steering ground units with objective priorities
+
+**In short:** BMS sends brigades to towns, and every town with a priority above 15 counts. To keep an army on its main axis, lower the towns you don't want it to go to.
+
+**Why it matters:** in a Taegeukgi Spirit 2016 playtest on 30 December 2026, brigades on both sides ran northeast along the Yalu instead of fighting for Pyongyang. `Save0` to `Save3` and `Save5` have the same setup: all 857 towns and cities on the map are above 15.
+
+**How BMS picks targets.** This comes from the old open-source Falcon code. The playtest saves fit it, but BMS may differ.
+- Only cities and towns are targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
+- BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
+- Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
+- `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
+- A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
+
+**What to do**
+1. Decide where each side should fight, and list the towns near the front there.
+2. Set towns elsewhere to 0: those with no forces nearby, and those far from a road.
+3. Where a quiet sector has troops, leave them a town or two, about one for each brigade. Otherwise BMS may send them somewhere else.
+4. Raise the towns on the main axis if they need to win. We use 40.
+5. Do the same in the campaign's 2016 or '92 twin, if both should behave alike.
+
+**Watch out for**
+- **Never lower a city that is above 80 to 80 or less.** In the old code that can crash the game. Set its area to 0 in the `.tri` file instead.
+- **The priority is shared by both sides.** A town at 0 is no target for either.
+- **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
+- **Other objectives, such as bridges and radar sites, aren't brigade targets.** Lowering them doesn't move brigades, and air missions may ignore them.
+- **Played saves keep their old priorities,** so start a new campaign to test a change.
+
+**Where it is stored:** in `obj`, one byte per objective. The byte at `0x2A` of the record gives a length, and the priority is at `0x2B` plus that length.
+
+**State:** used only in `Save4` so far, and not yet confirmed in a playtest. See the notes in `Campaign/Save4.notes.md`.
+
 ## Editing saves directly
 
 Mission Commander is the normal way to place units and change ownership. Use scripts for bulk changes, and only if you can verify the result. We worked the layout below out by inspection, so confirm it on a copy first. Numbers are little-endian, `0x` offsets are from the start of a record, and team `t` is a number from the list above.
