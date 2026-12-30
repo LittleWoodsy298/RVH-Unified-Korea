@@ -453,7 +453,9 @@ To check in game:
 - [ ] Add engineer battalions near airfields, for both sides.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [ ] Update the objectives, for both sides.
-- [ ] Work out how to call `#ACTIVATE_UNITS`, then write the reserve triggers and place the other 64 reserve battalions.
+- [ ] Add the PRC amphibious forces.
+- [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps.
+- [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
 
   | Base | Spots | Aircraft based there |
