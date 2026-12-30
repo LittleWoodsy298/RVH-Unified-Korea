@@ -647,7 +647,7 @@ What the playtests show about these orders:
 - A brigade only keeps a defend order while its side holds the town. The landing towns start under the PRC, so the placeholders would lose their orders in the first hours, before the towns are retaken.
 - For an attacker, fewer free towns means more brigades left over, so more would go northeast.
 - A placeholder that loses its town becomes a normal brigade, and could be sent anywhere it can reach by road.
-- **Retaken landing towns drew brigades south.** In the fourth playtest, saved at 11:19 on day 1, seven ROK brigades had been sent to retaken landing towns: the 30th and 71st Infantry, 72nd Infantry, 90th Mechanized, 1st Armored, the 30th Mechanized Division's third brigade and the 2nd Infantry. Those towns had priority 16. Four towns near the front with priority 15 drew no ROK brigades, so the 13 landing towns are now at 15 as well. **Not run in BMS yet.** Kwail can still draw one brigade.
+- **Retaken landing towns drew brigades south.** In the fourth playtest, saved at 11:19 on day 1, seven ROK brigades had been sent to retaken landing towns: the 30th and 71st Infantry, 72nd Infantry, 90th Mechanized, 1st Armored, the 30th Mechanized Division's third brigade and the 2nd Infantry. All of those towns had priority 16, except Kwail (81), which drew the 90th. The 2nd was already nearby. Four towns near the front with priority 15 drew no ROK brigades, so the 13 landing towns are now at 15 as well. **Not run in BMS yet.** Kwail can still draw one brigade.
 
 To check in game:
 
