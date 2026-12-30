@@ -226,6 +226,36 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 - [ ] The Liaoning keeps its route. The BMS manual says the campaign engine sets a carrier's course.
 - [ ] The J-15s and Mi-8s fly from the Liaoning.
 
+## Neutral commercial shipping
+
+46 single cargo ships in `Save4.cam` (object ids 7701 to 7746) stand in for the traffic on the main sea lanes. They use BMS's five stock cargo ships, shuffled evenly, so the shared database didn't change. **Not run in BMS yet.**
+
+They belong to the NATO team, which is neutral to every side here. Default Korea does the same with its own merchant ships.
+
+| Lane | Ships | What they do |
+|---|---|---|
+| Yellow Sea, south | 9 | Leave for the East China Sea. 7 are under way at the start, and 2 wait off Weihai until hours 14 and 34. |
+| Yellow Sea, northwest | 5 | 3 head for the Bohai Sea and stop at the map edge, and 2 stop off Dalian. |
+| Incheon, south | 6 | Head down the west coast. 4 are under way, and 2 wait off Incheon until hours 10 and 28. |
+| Busan to the East China Sea | 3 | Both ways |
+| Busan to the Kanmon Strait | 3 | Both ways |
+| Ulsan to Donghae | 3 | Both ways |
+| Japan's west coast | 3 | Both ways |
+| Sheltering in harbor | 14 | Busan 4, Incheon 3, Dalian 3, Weihai 2, Bayuquan 2 |
+
+- **Leaving the Yellow Sea:** ships that reach the map edge stop there, because they can't leave the map. The main lanes should be nearly empty after about two days.
+- **Both ways:** these ships wait 12 to 28 hours at each end. Their routes last about 10 days, and then they stop.
+- **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
+- **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
+- **Clearance:** routes stay at least 3 km from land.
+
+### To check in game
+
+- [ ] No side attacks the cargo ships, and they don't attack anyone.
+- [ ] Ships follow their lanes, and the four late departures leave on time.
+- [ ] Sheltering ships stay where they are, with none on land.
+- [ ] Frame rate is fine near Busan and Incheon.
+
 ## ROK squadron basing
 
 The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South. With all of Korea under the ROK, eight have moved north. **Not run in BMS yet.**
