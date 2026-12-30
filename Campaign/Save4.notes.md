@@ -1,14 +1,16 @@
-# Emerald Taeryong 2016: open notes
+# Taegeukgi Spirit 2016: development notes
 
-**Campaign names:** the campaigns were renamed on 30 December 2026. This page still uses the old names, so read Emerald Taeryong as Taegeukgi Spirit, and so on:
+BMS doesn't use this file. It's for administration and development: where the data comes from, how `Save4.cam` is set up, what the playtests showed, and what still needs checking.
+
+**Each side's plan has its own file:** `Save4.plan-rok.md` and `Save4.plan-prc.md`. They hold the objectives, order of battle, equipment, dispositions, plans and reinforcement schedules. When one of those changes, update the plan, not this file.
+
+**Campaign names:** the campaigns were renamed on 30 December 2026. Parts of this page still use the old names, so read Emerald Taeryong as Taegeukgi Spirit, and so on:
 
 | Files | Old name | New name |
 |---|---|---|
 | `Save0`, `Save1` | Scarlet Yalu | Yalu Fire |
 | `Save2`, `Save3` | Sapphire Nakdong | Iron Dagger |
 | `Save4`, `Save5` | Emerald Taeryong | Taegeukgi Spirit |
-
-BMS doesn't use this file. It records the PRC air and naval forces in `Save4.cam`, how they differ from their source, how the naval forces move, and what still needs work.
 
 ## To revisit: PRC air units
 
@@ -20,75 +22,15 @@ BMS doesn't use this file. It records the PRC air and naval forces in `Save4.cam
 | 15th Regiment | Laohutun | JH-7A | Q-5II | Same as above. |
 | 90th Brigade | Dalian Sanshilipu (for Yingchengzi) | Unknown | J-11B | The source table lists no aircraft for this brigade. |
 
-## PRC force structure
+## PRC air force
 
-What is placed in `Save4.cam` as of 30 December 2026.
-
-| | Units | Strength |
-|---|---|---|
-| Air force | 23 squadrons | 518 aircraft: 480 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
-| Air force, from outside the theater | 16 squadrons, 4 of them active at the start | 280 fighters and attack jets, 70 of them at the start |
-| Carrier air wing | 3 squadrons | 24 fighters, 12 helicopters |
-| Landing force: attack helicopters | 1 squadron at Kwail Airbase | 11 Mi-28s, in place of the Z-10 |
-| Landing force: ground units | 25 battalions, 5 of them landing later | See "PRC landing force". Its three air defense battalions aren't in the row below. |
-| Air defense | 54 battalions | 5 HQ-6A, 6 HQ-17, 6 HQ-12, 6 HQ-16, 3 HQ-9, 3 SA-10, 4 HQ-2, 9 HQ-7, 12 anti-aircraft gun |
-| Navy | 9 task forces | 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships, 2 ammunition ships |
-
-### Air force
-
-Each PLAAF regiment or brigade is one BMS squadron. The 48th Regiment is two.
-
-| Formation | Unit | Aircraft in the campaign | Number | Base in the campaign |
-|---|---|---|---|---|
-| 1st Fighter Division | 1st Regiment | J-11B | 24 | Anshan |
-| | 2nd Regiment | MiG-29S, for the J-10A | 24 | Fuxin |
-| | 3rd Regiment | J-8I, for the J-8F | 24 | Anshan |
-| 5th Aviation Division | 13th Regiment | Q-5N | 24 | Laohutun |
-| | 14th Regiment | Q-5N | 24 | Laohutun |
-| | 15th Regiment | Q-5II, for the JH-7A | 24 | Laohutun |
-| 11th Division | 31st Regiment | Q-5II, for the JH-7A | 24 | Kaiyuan-Tieling |
-| | 32nd Regiment | Q-5N | 24 | Dalian Sanshilipu |
-| 12th Fighter Aviation Division | 34th Regiment | J-7G | 24 | Tonghua Sanyuanpu |
-| | 35th Regiment | J-8I, for the J-8 | 24 | Tonghua Sanyuanpu |
-| | 36th Regiment | MiG-29S, for the J-10A | 24 | Weihai |
-| 16th Division | 46th Regiment | J-8I, for the recon J-8 | 24 | Shenyang Yuhong |
-| | 47th Regiment | A-50, for the Y-8 | 2 | Shenyang Yuhong |
-| | 48th Regiment | An-24, for the Y-8 | 14 | Shenyang Dongta |
-| | 48th Regiment | Mi-8, for the Z-9 | 22 | Shenyang Dongta |
-| 19th Division | 55th Regiment | J-11B | 24 | Weihai |
-| | 56th Regiment (placeholder number) | Su-27 | 24 | Yingkou |
-| 21st Division | 61st Regiment | J-7G | 24 | Yanji |
-| | 62nd Regiment | J-7G | 24 | Kaiyuan-Tieling |
-| | 63rd Regiment | J-8I, for the J-8H | 24 | Yanji |
-| Dalian Base | 88th Brigade | J-7G | 24 | Dandong |
-| | 89th Brigade | J-11B | 24 | Pulandian |
-| | 90th Brigade | J-11B, our choice | 24 | Dalian Sanshilipu |
+The squadrons, their aircraft and bases are in the PRC plan. This section covers where they come from.
 
 ### Air force: reinforcements from outside the theater
 
-Added on 30 December 2026. 16 squadrons in five waves, 280 aircraft. **Not run in BMS yet.** Object ids are 7024 to 7039. The strengths are the shared database's, so BMS shouldn't cut them.
+Added on 30 December 2026: 16 squadrons in five waves. Object ids are 7024 to 7039. The strengths are the shared database's, so BMS shouldn't cut them. A star in the PRC plan marks a number, base or aircraft that is from memory.
 
-| Arrives | Unit | Aircraft in the campaign | Number | Base in the campaign |
-|---|---|---|---|---|
-| Start | 54th, 18th Division, Changsha | Su-30MKK | 18 | Taoxian |
-| Start | 19th*, 7th Division, Zhangjiakou | J-11B | 16 | Taoxian |
-| Start | 70th, 24th Division, Yangcun | MiG-29S, for the J-10A | 18 | Liaoyang |
-| Start | 72nd, 24th Division, Yangcun | MiG-29S, for the J-10A | 18 | Liaoyang |
-| +12 hours | 85th*, 29th Division, Quzhou | Su-30MKK | 18 | Taoxian |
-| +12 hours | 8th*, 3rd Division, Wuhu | MiG-29S, for the J-10A | 18 | Pulandian |
-| +12 hours | 82nd*, 28th Division, Hangzhou | Q-5N, for the JH-7A | 18 | Liaoyang |
-| +24 hours | 40th*, 14th Division, Nanchang | J-11B | 16 | Pulandian |
-| +24 hours | 9th*, 3rd Division, Wuhu | MiG-29S, for the J-10A | 18 | Dandong |
-| +24 hours | 83rd*, 28th Division, Hangzhou | Q-5N, for the JH-7A | 18 | Kaiyuan-Tieling |
-| +48 hours | 6th*, 2nd Division, Suixi | J-11B | 16 | Weihai |
-| +48 hours | 44th*, 15th Division, Huairen | MiG-29S, for the J-10A | 18 | Taoxian |
-| +48 hours | 176th Brigade, flight test and training | J-16 | 18 | Taoxian |
-| +72 hours | 98th*, 33rd Division, Chongqing | J-11B | 16 | Taoxian |
-| +72 hours | 131st*, 44th Division, Luliang | MiG-29S, for the J-10A | 18 | Liaoyang |
-| +72 hours | 43rd*, 15th Division, Huairen | J-7G, for the J-7E | 18 | Dandong |
-
-- **Sources:** a star marks a unit whose number, base or aircraft is from memory and needs checking. For the rest, Wikipedia confirms the 54th at Changsha with the Su-30MKK, the 70th and 72nd as part of the 24th Division at Yangcun, and a few J-16s with the 176th from 2015. The J-10A for the 24th Division is from memory too. It also confirms that the 7th Division at Zhangjiakou flew the J-11, but not that the 19th did.
-- **J-16:** a full squadron is optimistic for 2016. Only a few had been delivered.
+- **Sources:** for the units without a star, Wikipedia confirms the 54th at Changsha with the Su-30MKK, the 70th and 72nd as part of the 24th Division at Yangcun, and a few J-16s with the 176th from 2015. The J-10A for the 24th Division is from memory too. It also confirms that the 7th Division at Zhangjiakou flew the J-11, but not that the 19th did.
 - **Left out:** the J-20 and Su-35, as too new for 2016.
 - **Parking:** by a count of the parking points in the database, every base has more spots than aircraft. Taoxian is the fullest, with 104 aircraft for 122 spots.
 
@@ -156,25 +98,13 @@ The source only gives a city for the 16th Division. In the campaign the 46th and
 - **Numbers we added:** the source doesn't number the regiments of the 12th Division (apart from the 36th), the 21st Division, or the 19th Division's second unit. The 34th, 35th and 61st to 63rd are partly inferred, and so is which of the first two flies the J-7. "56th" is a placeholder.
 - **Strength:** the source gives none. The 20 fighter and attack units have 24 aircraft each. The 47th has 2, and the 48th has 14 An-24s and 22 Mi-8s.
 
-### Air defense
+## PRC air defense
+
+The battalions and their positions are in the PRC plan.
 
 43 battalions are copied from Scarlet Yalu 2016 (`Save0.cam`) with the same positions, names and orders. Where a campaign id was already taken here, the battalion has a new one.
 
-Scarlet Yalu's other 11 stand on sites the U-ROK holds in this campaign, so they support the PRC ground forces along the northern border instead. They are on or beside roads, and each has a nearby PRC-held place as its objective. None is in the beachhead at Nampo. They have no routes and hold in place until there are PRC echelons for them to follow. The distance is to the nearest active ROK battalion. The positions are provisional, to be refined once the PRC ground forces are placed.
-
-| Axis | System | Grid | Near | Behind the front |
-|---|---|---|---|---|
-| Sinuiju | HQ-17 | 259,672 | Ch'aryon'gwan | 13 km |
-| Sinuiju | HQ-12 | 251,694 | Sinuiju and its bridges | 34 km |
-| Kusong | HQ-17 | 316,688 | Osu-dong | 15 km |
-| Kusong | HQ-16 | 317,705 | Taegwan | 27 km |
-| Kanggye | HQ-17 | 427,790 | Southeast of Manpo | 12 km |
-| Kanggye | HQ-16 | 415,804 | Manpo airbase | 16 km |
-| Kanggye | HQ-12 | 385,822 | Northwest of Ji'an | 35 km |
-| Hyesan | HQ-17 | 568,833 | Hyesan | 17 km |
-| Hyesan | HQ-16 | 565,851 | Changbai | 31 km |
-| Northeast | HQ-17 | 646,964 | Caohekolu | 40 km |
-| Northeast | HQ-16 | 635,961 | Helong | 41 km |
+Scarlet Yalu's other 11 stand on sites the U-ROK holds in this campaign, so they support the PRC ground forces along the northern border instead. Each has a nearby PRC-held place as its objective, and none has a route. They were placed before the PRC ground forces, so their positions are provisional.
 
 The mainland was matched to the newer version of Yalu Fire 2016 on 2026-12-30. The positions didn't change. **Not run in BMS yet.**
 
@@ -182,25 +112,9 @@ The mainland was matched to the newer version of Yalu Fire 2016 on 2026-12-30. T
 - The guns at radar stations 1, 7, 11 and 12 are now HQ-7s.
 - Yalu Fire's ten new battalions are all in Korea, so they aren't used here. Two of their sites, Manpo (HQ-9, 417,797) and Taegwan (HQ-2, 315,705), are held by the PRC in this campaign too.
 
-Two airbases with PRC squadrons have no air defense within 50 km: Kaiyuan-Tieling and Yingkou. Weihai and Tonghua Sanyuanpu only have guns within 20 km.
+## PRC navy
 
-### Navy
-
-There is no source table for the navy. The groups follow our own design for the landing at Nampo. Routes and timing are under "PRC naval operations" below.
-
-| No. | Group | Ships | Starts at (grid) |
-|---|---|---|---|
-| 1 | Liaoning group | Liaoning, 2 Sovremenny, 3 Jiangwei, 1 ammunition ship | 62,508 |
-| 2 | Barrier west | 2 Spruance, 1 Jiangwei | 112,442 |
-| 3 | Barrier centre | 2 Spruance, 1 Jiangwei | 180,453 |
-| 4 | Barrier east | 2 Spruance, 1 Jiangwei | 236,464 |
-| 5 | Northern blocking force | 3 Spruance, 1 Jiangwei | 286,578 |
-| 6 | Vanguard | 7 LST, 2 Spruance, 4 Jiangwei | 115,541 |
-| 7 | Main force 1 | 5 LST, 1 cargo ship, 1 ammunition ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 302,538 |
-| 8 | Main force 2 | 5 LST, 1 cargo ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 275,494, off Sagi-ri |
-| 9 | Reserve | 7 LST, 2 Spruance, 4 Jiangwei | 280,507, off Kwail |
-
-The Liaoning carries three squadrons: the 6th and 7th with 12 J-15s each, and the 8th with 12 Mi-8s.
+The groups, their routes and the landing timetable are in the PRC plan. There is no source table for the navy. The groups follow our own design for the landing at Nampo.
 
 ### Navy: deviations
 
@@ -219,39 +133,16 @@ The Liaoning carries three squadrons: the 6th and 7th with 12 J-15s each, and th
 
 The carrier air wing's 24 fighters and 12 helicopters come from a [published figure](https://www.strategypage.com/htmw/htnavai/20160824.aspx) for the full wing.
 
-## PRC naval operations
+### How the ships are set up
 
-Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved twice since. The river mouth position now works in BMS. **The newest patrol areas and the starts off Sagi-ri and Kwail haven't been run yet.**
+A first test in BMS put a few ships on land, and the stops have moved twice since. The river mouth position now works in BMS. **The newest patrol areas and the starts off Sagi-ri and Kwail haven't been run yet.**
 
 The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5397 to 5402, `Falcon4_UCD.xml` 650 to 655). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
 
-| No. | Group | Route |
-|---|---|---|
-| 1 | Liaoning group | Loop west of 122.5 E, all campaign |
-| 2 to 4 | Barrier west, centre, east | Patrol around the northeast ends of their old areas on the Weihai to Dumujin line, all campaign |
-| 5 | Northern blocking force | Patrol between the landing groups and the ROK-held coast north of the Taedong, all campaign |
-| 6 | Vanguard | 3 trips, ends at Dalian about day 11 |
-| 7 | Main force 1 | 2 trips, ends at Dalian about day 15 |
-| 8 | Main force 2 | 2 trips, ends at Dalian about day 15 |
-| 9 | Reserve | 3 trips, ends at Dalian about day 14 |
-
 How BMS handles the patrols: in a test save, it followed each stored loop once, then replaced it with its own box patrol centred on the group's start. So the start position decides where a group patrols. The boxes reached 20, 30 or 40 km each way, apparently the largest size with no land in it, and a group with land within 20 km stopped patrolling and held still. The start positions are chosen so that at least the 20 km box is clear. The stored loops are now short ones around the start.
 
-### Landing timetable
-
-**This no longer matches the landing force.** The campaign now starts about 36 hours after the first landings, and five battalions arrive at +6 to +30 hours (see "PRC landing force"). The ship routes still have to be adjusted.
-
-Hours from the start of the campaign (day 1, 01:00). One force unloads at the river mouth at a time, and the others wait 10 to 20 km offshore. Each crossing takes 5 to 6 hours.
-
-| Force | At the river mouth | At Dalian (leaves at) |
-|---|---|---|
-| Main 1 | 0-18, 157-174, 275-300 | 114, 270, then stays from about 353 |
-| Main 2 | 19-36 after waiting off Sagi-ri, 175-192, 325-348 | 114, 270, then stays from about 353 |
-| Reserve | 37-56 after waiting off Kwail, 119-138, 203-226, 301-324 | 114, 198, 282, then stays from about 329 |
-| Vanguard | 57-80, 139-156, 227-248 | 38, 122, 206, then stays from about 253 |
-
 - **River mouth:** 302,538 on the campaign grid, about 9 km seaward of the barrage. It was 307,537 and then 305,537, but some ships still touched land. The new spot is about 3 km west-northwest of the last one. Two small islets lie about 2 and 3 km straight northwest of the old spot, so the group now stops past them. The barrage blocks the way up to Nampo's port.
-- **Sagi-ri and Kwail:** main force 2 (shown as Ningbo ARG in BMS) and the reserve (9th ARG) start about 6 km off these beaches, as if landing over them. They hold there until hours 18 and 36, sail west of Ch'o-do island to the river mouth, and then follow the same routes as before. On later trips they wait at the old points off the river mouth.
+- **Sagi-ri and Kwail:** main force 2 (shown as Ningbo ARG in BMS) and the reserve (9th ARG) start about 6 km off these beaches, as if landing over them. They sail west of Ch'o-do island to the river mouth. On later trips they wait at the old points off the river mouth.
 - **Dalian:** the forces wait 8 to 11 km from the Dalian Terminal. The harbour itself is too tight for a 13-ship group.
 - **Distance from land:** in flight recordings, 10-ship groups spread 2 to 7 km from their centre, so a group needs about 5 km of clear water to be safe. About 0.3% of a 5 km circle around the river mouth point is land, down from 4%. The nearest is one of the islets, 1.5 km away. If ships still end up on land, 299,538 has nothing within 3.8 km.
 - **Main force 1 at Dalian:** it loads at 32,579, about 9 km from the terminal. It was 29,581, 5 km from the terminal, but about 11% of a 5 km circle there is land. The new spot has almost none.
@@ -269,7 +160,7 @@ Hours from the start of the campaign (day 1, 01:00). One force unloads at the ri
 
 170 single merchant ships in `Save4.cam` (object ids 7701 to 7870) stand in for the traffic on the main sea lanes. 161 are BMS's five stock cargo ships, shuffled evenly, and 9 are its stock tanker. **Not run in BMS yet.**
 
-They belong to the NATO team, which is neutral to every side here. Default Korea does the same with its own merchant ships.
+They belong to the NATO team, which is neutral to every side here. Default Korea also has its merchant ships on the NATO team, but there NATO is at war with the US, the ROK and Japan.
 
 | Lane | Ships | What they do |
 |---|---|---|
@@ -327,23 +218,7 @@ For checking the deployments on the 2D map from a neutral side. **Not run in BMS
 
 ## ROK squadron basing
 
-The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South. With all of Korea under the ROK, eight have moved north. **Not run in BMS yet.**
-
-| Squadron | From | To | Purpose |
-|---|---|---|---|
-| 102nd, F-15K | Daegu | Kalma | Covers the northeast and center |
-| 162nd, F-16C Block 32 | Gangneung | Kalma | Covers the northeast and center |
-| 155th, F-16C Block 52 | Jungwon | Sunchon | Covers the northwest |
-| 120th, F-16C Block 52 | Seosan | Pukchang | Covers the northwest |
-| 122nd, F-15K | Daegu | Osan | Covers the northwest from further back |
-| 261st, KC-135R | Gimhae | Seoul AB (Seongnam) | Tanker for the center |
-| 271st, E-3 | Gimhae | Seoul AB (Seongnam) | AWACS for the center, in place of the E-737 |
-| 251st, C-130H | Gimhae | Cheongju | Transport for the center |
-
-- **Northern bases:** only improved ones that suit modern jets. Kalma has runways of 3,100 and 3,500 m. Sunchon and Pukchang have one of 2,500 m each, so one good hit can close them. Their real upgrades began in 2021 and 2023, so here they count as ROK work after unification.
-- **Sunan** has the longest runways, but is empty for now. It's 54 km from PRC-held land and close to the Nampo landings.
-- **Seoul AB** has two runways and the second most large parking points of the ROK bases, after Gimhae. Two Patriot batteries are within 10 km.
-- Daegu has no squadrons left. The 258th (C-130H) stays at Gimhae.
+The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South, and eight then moved. The bases and the reasons are in the ROK plan.
 
 ### To check in game
 
@@ -354,165 +229,52 @@ The 36 ROK squadrons were copied from Scarlet Yalu 2016, on bases in the South. 
 
 ## ROK and Japanese air defenses
 
-75 battalions: 71 ROK and 4 Japanese. 73 are copied from Scarlet Yalu 2016 with the same names and orders, and 2 are new. 11 of the ROK battalions then moved north, and the rest are where Scarlet Yalu has them. **Not run in BMS yet.** They are separate from the four air defense battalions in the ROK ground forces below.
-
-| Side | Battalions |
-|---|---|
-| ROK | 25 KM-SAM, 7 Hawk, 5 Patriot (one at the THAAD site), 2 Skyguard, 12 base defense (Chun-ma and K263), 20 anti-aircraft gun (K263) |
-| Japan | 2 Patriot, 1 Hawk, 1 Avenger |
-
-The KM-SAM battalions use Hawk launchers and radars in the database.
-
-Moved north to cover the ROK ground forces up to the Chinese border:
-
-| Type | From | To | Grid |
-|---|---|---|---|
-| KM-SAM | Dongducheon South | Parwon-ni | 354,658 |
-| KM-SAM | Dongducheon West | Aensapo | 340,606 |
-| KM-SAM | Uijeongbu | Tokchon | 410,651 |
-| KM-SAM | Cheorwon | Jonchon | 421,745 |
-| KM-SAM | Chuncheon North | Jangjin | 571,751 |
-| KM-SAM | Chuncheon South | Sinpo | 573,682 |
-| KM-SAM | Gangneung West | Hoemun-ri | 694,838 |
-| KM-SAM | Gimpo | Chaeryong | 351,499 |
-| Patriot | Seongnam | Nasong-ni | 362,583 |
-| Chun-ma | Yecheon AB | Kaechon AB | 374,651 |
-| Chun-ma | Sacheon AB | Hwangju AB | 362,530 |
-
-Two hypothetical battalions fill the gaps this left near Seoul: a Patriot at Seongnam (no. 1131) and a KM-SAM at Gimpo (no. 1415). They are copies of the ones that moved.
-
-The Chuncheon helicopter bases have no medium-range cover now, and most of the 21st Division in the far northeast is out of reach.
+The battalions and their sites are in the ROK plan. 73 of the 75 are copied from Scarlet Yalu 2016 with the same names and orders, and 2 are new: a Patriot at Seongnam (no. 1131) and a KM-SAM at Gimpo (no. 1415), copied from battalions that moved north. **Not run in BMS yet.** The KM-SAM battalions use Hawk launchers and radars in the database.
 
 ## ROK ground forces
 
-212 battalions are placed in `Save4.cam` as of 30 December 2026. 135 of them are active from the start: 125 in 58 brigades, and 10 on their own. The other 77 are inactive: 50 arrive between +10 and +60 hours, and 27 have no arrival time (see "Reserve timings"). Another 64 reserve battalions are planned but not placed. **None of this has been run in BMS yet.** Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
-
-| # | Force | Task at the start |
-|---|---|---|
-| 1 | 1st Division | Hold the coast road facing Ch'aryon'gwan, and the Kusong to T'aech'on road |
-| 2 | 9th Division | 28th Brigade holds Kwaksan and Chongju. 29th and 30th Brigades move to Chongju. |
-| 3 | 30th Mechanized Division, 2nd Armored Brigade | Move to Pakchon and T'aech'on as I Corps' counterattack force |
-| 4 | I Corps K9 battalions | Move to Unjon |
-| 5 | 25th Division | 70th Brigade contains Onch'on, 72nd moves to Kangso, 71st holds Pyongyang |
-| 6 | 3rd Division | Hold Kanggye and the Yalu roads. 23rd Brigade moves to Hahwa-kol, just south of it. |
-| 7 | 7th Division, 3rd Armored Brigade | Close up on Kapsan and P'ungsan, facing Hyesan |
-| 8 | 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | The commandos hold Hamhung, Wonsan and Kowon, and watch the Yalu gap. The 15th Division and the artillery brigade are held back. |
-| 9 | 8th Mechanized Division, 5th Armored Brigade | Contain the landing from Anak to Haeju, and hold Nampo |
-| 10 | 6th Division | 2nd Brigade moves to Pyoksong to reinforce the 21st Mechanized Brigade, and the 19th takes its place at Chaeryong. 7th guards the coast at Yonan against more landings. |
-| 11 | 5th Division, V Corps artillery | 27th Brigade moves to Sinchon. The rest of the division and the corps artillery are held back for 24 hours, except one battalion each of the 35th and 36th, north of Seoul. |
-| 12 | Capital Mechanized Division | Held back. The 1st and Cavalry Brigades were to gather at Kaesong as the reserve for I and V Corps. |
-| 13 | Capital Corps | Hold Seoul and the west coast |
-| 14 | III Corps | Hold the south, mostly with token battalions. The 21st Division screens the northeast. |
-| 15 | 1st Armored Brigade, formerly with II Corps | In reserve behind Anju |
+The order of battle, tasks, positions and arrival times are in the ROK plan. Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
 
 How it is set up:
 
-- **Routes:** 34 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column. The longest takes a foot battalion about 25 hours.
+- **Routes:** 34 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column.
 - **Orders:** every brigade has a town or city as its objective. Brigades whose objective is within about 40 km of the PRC have defend orders, and the rest have reserve orders. Artillery near an artillery site has support orders. The 30th Mechanized Division is kept in reserve.
 - **Why both:** in the older FreeFalcon source, BMS gives brigades new orders soon after the start and deletes their stored routes. Orders and objectives last longer.
 - **Brigades:** each brigade is recorded at the position of its central battalion.
 - **Divisions:** BMS works out a division's position from the brigades that share its number. Each division now has its own number. The Capital Mechanized Division has none in real life, so it uses 100. Corps troops have 0, which means no division.
-- **No attacks:** no ROK brigade has orders to attack. Add counterattacks once the PRC forces have been tested.
-
-7th Corps reserves, inactive at the positions where they should appear:
-
-| Unit | Battalions | Position |
-|---|---|---|
-| 26th Mechanized Brigade | 8th Tank, 35th Tank, 103rd Mech | 455,417; 457,419; 482,404 |
-| Capital Division Artillery | 10th/60th, 61st/808th, Air Defense | 435,414; 443,401; 465,404 |
-| Air assault | 1st, 2nd | 360,575; 352,567 |
-| 7th Artillery Brigade | A, B, rockets | 450,405; 453,420; 448,423 |
-| Corps troops | 517th Air Defense, 7th Engineer | 359,572; 452,415 |
-
-Both groups of reserves use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. These have 9999, so they won't arrive on their own. The game program contains a trigger command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
-
-### ROK units held back
-
-Made inactive on 30 December 2026, so that the ROK doesn't outweigh the PRC as much. This takes the ROK from 7,712 to 6,206 active vehicles, against 3,790 for the PRC. **Not run in BMS yet.** Most now have an arrival time: see "Reserve timings".
-
-| Unit | Held back | Still active | Returns at |
-|---|---|---|---|
-| 12th Division | 4 battalions | 1 each of the 51st, 52nd and artillery brigades | Same positions |
-| 22nd Division | 5 battalions | 1 each of the 53rd, 55th, 56th and artillery brigades | Same positions |
-| 102nd Armored Brigade | 2 tank, 1 SP gun | 1 mechanized battalion | Same positions |
-| 3rd Artillery Brigade | 1 SP gun, 1 rocket | 1 SP gun battalion | Same positions |
-| 703rd Commando Regiment | 1 battalion | 1 battalion | Same position |
-| 15th Division | All 9 battalions | None | Same positions |
-| Capital Mechanized Division, 1st and Cavalry Brigades | All 6 battalions | None | Same positions, without their routes to Kaesong |
-| 2nd Artillery Brigade | All 3 battalions | None | Wonsan: 506,581; 501,586; 499,575 |
-
-A second group arrives at Pyongyang by itself after 10 hours.
-
-| Unit | Arrives | Position |
-|---|---|---|
-| 91st Mechanized Brigade | All 3 battalions | 363,570; 365,572; 358,566 |
-| 71st Infantry Brigade | 1 battalion. The other holds Pyongyang from the start. | 362,565 |
-| 1st Artillery Brigade, K9 | All 4 battalions | 368,567; 367,560; 362,559; 364,553 |
-| 130th Artillery Brigade (30th Division) | Both battalions | 351,564; 350,557 |
-
-They have no routes, so BMS decides where they go. The 72nd stays active, because it blocks the Kangso road from the landing.
-
-A third group arrives at its current positions: V Corps artillery and the 5th Division's after 24 hours, and the units around Seoul after 36. All the times are in "Reserve timings".
-
-| Unit | Arrives | Still active |
-|---|---|---|
-| 35th and 36th Infantry Brigades | 1 battalion each | 1 battalion each. They now stay north of Seoul, without their routes to Haeju. |
-| 100th Infantry Brigade | 1 infantry and 1 tank battalion | 1 infantry battalion |
-| 101st and 102nd Infantry Brigades | All 4 battalions | None |
-| 507th Infantry Brigade, 17th Division Artillery, Capital Artillery | 1 battalion each | 1 battalion each |
-| 5th Artillery Brigade | All 8 battalions, without routes | None |
-| 5th Division Artillery | Both battalions, without routes | None |
-
+- **Reserves:** they use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. Units without an arrival time have 9999, so nothing brings them in yet.
+- **Triggers:** the game program contains a command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
+- **Units held back:** made inactive on 30 December 2026, so that the ROK doesn't outweigh the PRC as much. That took the ROK from 7,712 to 6,206 active vehicles, against 3,790 for the PRC, before the later changes.
 - **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
-- **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st (id 8390) and the brigades split in the third group (ids 8391 to 8396) are set up in the same way.
+- **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st (id 8390) and the brigades split around Seoul (ids 8391 to 8396) are set up in the same way.
 - **Arrivals:** in the old FreeFalcon source, a battalion only arrives if its own side holds the nearest objective within 25 km.
-
-- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5403 and `Falcon4_UCD.xml` 656. It has 30 M113, 3 K263, 3 M106, 9 HMMWV TOW and 3 HEMTT, and started as a copy of no. 239 without its M48A5 tanks. It had 33 M113 and 3 HMMWV TOW until the fifth playtest, where the ROK north was overrun: the Dragons on the M113s reach 1 km and the TOWs 4 km. The six extra TOW vehicles are in vehicle slots 14 and 15, and each battalion's vehicle count in the save was raised to match. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5403 and `Falcon4_UCD.xml` 656. It started as a copy of no. 239 without its M48A5 tanks. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion, TOWs:** it has 33 M113, 3 K263, 3 M106, 6 HMMWV TOW and 3 HEMTT. Three TOWs were added after the fifth playtest, because the Dragons on the M113s reach 1 km and the TOWs 4 km. A first version (commit 506ed6b) added trucks instead of TOWs and cut three M113s. It was corrected later on 30 December 2026: `VehicleCtIdx_14` is 29 (M113) and `VehicleCtIdx_15` is 535 (HMMWV TOW). All 16 vehicle slots are full, so any further vehicle has to replace another. The vehicle counts in the save didn't change. **Not run in BMS yet.**
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
 
 To check in game:
 
 - [ ] The campaign loads, and the ROK ground units show at their starting positions.
-- [ ] A K200 battalion, such as those at Chongju, shows 30 M113s, 9 HMMWV TOWs and no tanks.
-- [ ] After an hour or two, the units with routes are still heading for the places in the table.
+- [ ] A K200 battalion, such as those at Chongju, shows 33 M113s, 6 HMMWV TOWs, 3 trucks and no tanks.
+- [ ] After an hour or two, the units with routes are still heading for their places in the ROK plan.
 - [ ] Brigades and divisions show up near their battalions.
 - [ ] The 7th Corps reserves and the held-back units don't appear or fight.
 - [ ] The token battalions show in the south, each under its own brigade.
-- [ ] The second group arrives around Pyongyang after 10 hours, and not before.
-- [ ] The third group arrives after 24 hours (V Corps) and 36 hours (Seoul), and not before.
+- [ ] The units due at Pyongyang after 10 hours arrive then, and not before.
+- [ ] V Corps' artillery arrives after 24 hours and the units around Seoul after 36, and not before.
 
 ## PRC ground forces in the north
 
-145 battalions, placed on 30 December 2026. 97 are active from the start, 12 arrive after 12 hours, 12 after 24 and the 65th's 24 after 48. **Not run in BMS yet.** Object ids are 8200 to 8379. Battalion and brigade types are the ones Woody uses in Yalu Fire 2016, with four battalions to a brigade. Every battalion has its own 1 km square.
+The order of battle, tasks, positions and arrival times are in the PRC plan. Object ids are 8200 to 8379. Battalion and brigade types are the ones Woody uses in Yalu Fire 2016, with four battalions to a brigade. Every battalion has its own 1 km square.
 
-Group armies have two divisions each. This is a simplification for BMS, not the real organization. Division numbers are made up. **They must stay below 255:** BMS 4.38.2 keeps them in one byte while it counts divisions, and the first version, with numbers up to 652, crashed on load in `BuildDivisionData`.
-
-| Group army | Divisions and brigades | Task at the start |
-|---|---|---|
-| 39th | 139th: 116th and 202nd Mech, 3rd Armored (T-90). 239th: 39th Armored, 190th Mech, 115th Infantry. | Main effort on the coast. The 202nd attacks Pansa-ri and the 116th Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu. |
-| 40th | 140th: 40th Armored, 118th Motorized, 119th Infantry. 240th: 64th Armored, 191st and 120th Mech. | Main effort inland. The 40th Armored attacks T'aech'on. The 119th attacks Panghyon and holds the high ground beside Kusong. The 240th is the reserve north of the Yalu. |
-| 38th | 138th: 6th Armored, 112th and 113th Mech. 238th: 1st Armored, 114th and 188th Mech. | Active, waiting on the Shenyang highway (138th, artillery) and the coastal highway (238th) |
-| 16th | 161st: 47th and 48th Infantry, 46th Mech. 162nd: 68th, 69th and 49th Infantry. | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
-| 65th | 165th: 194th and 195th Infantry, 193rd Motorized. 166th: 65th Armored, 196th and 70th Mech. | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest are inactive reserves. |
-
-Each group army also has an artillery brigade. Five more engineer battalions stand alone around Dandong, three north of the Yalu and two south of it, to repair the bridges. One of them now stands on Dandong Langtou Airbase. See "Repair engineers".
-
-The 65th's reserves are placed so that they use three highways:
-
-| Highway | Units |
-|---|---|
-| G1113, Shenyang to Dandong | 193rd Motorized, 65th Armored, 65th SP Artillery |
-| G16, Haicheng to Xiuyan | 196th Mech, 195th Infantry |
-| G11, along the coast through Zhuanghe | 70th Mech |
+Division numbers are made up. **They must stay below 255:** BMS 4.38.2 keeps them in one byte while it counts divisions, and the first version, with numbers up to 652, crashed on load in `BuildDivisionData`.
 
 How it is set up:
 
 - **Attack orders:** the 116th, 202nd, 40th, 119th, 47th and 68th have capture orders. 16 of their battalions have a road route with a waypoint about every 3 km. Battalions of these brigades without a route hold their positions, mostly as flank guards.
-- **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up. Six of them now arrive as a second wave. See "Reserve timings".
-- **Reserves:** marked inactive with arrival number 9999, like the ROK 7th Corps, so they won't arrive on their own. The trigger still has to be written. The suggestion is to release them when Chongju falls.
+- **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up. Six of them arrive as a second wave.
 - **Order numbers** (1 capture, 0 reserve, 6 defend) come from the older FreeFalcon source and haven't been confirmed in BMS 4.38.
 - **Unit numbers:** the 1st, 39th, 40th and 64th Armored, 47th and 49th Infantry, 114th, 120th and 188th Mech and all the 65th's brigades are stand-ins or couldn't be confirmed as 2016 brigades of these armies. The engineers' numbers are placeholders.
-- **Bottleneck:** in the BMS road network, both axes depend on the bridges around Dandong and one bridge northwest of Sakchu.
 
 To check in game:
 
@@ -525,21 +287,9 @@ To check in game:
 
 ## PRC landing force
 
-Placed on 30 December 2026. **Not run in BMS yet.** Object ids are 8405 to 8443 for the ground units and 8444 for the helicopter squadron. The campaign starts about 36 hours after the first landings, so 13 combat battalions are already ashore.
+The brigades, orders, landing hours and equipment are in the PRC plan. Placed on 30 December 2026. **Not run in BMS yet.** Object ids are 8405 to 8443 for the ground units and 8444 for the helicopter squadron.
 
-| Brigade | Amphibious mechanized battalions | Air assault battalion | Orders |
-|---|---|---|---|
-| 1st Marine | 2, side by side south of Onch'on, facing north | Ryonngnam Port | Defend Onch'on; defend the port |
-| 164th Marine | 2, on the front line west of Nampo | Blocking position facing Unch'on | Capture Nampo; defend the bridge by the blocking position |
-| 1st Amphibious | 2, at Samch'on and just south of it | Un'gye-ni | Defend both places |
-| 5th Amphibious | 1 at Taetan Airbase, 1 at +6 hours | Taetan Airbase | Defend the airbase; the later one defends Sugyo-ri |
-| 124th Amphibious | 1 at +12 hours, 1 at +18 | South of Onch'on | Capture Nampo Port (+12) and Nampo Naval Base (+18); defend the radar site west of Onch'on |
-| 125th Amphibious | 1 at +24 hours, 1 at +30 | Songhwa, in reserve | Defend Okang-ch'on (+24) and Idop'o-ri (+30); defend Songhwa |
-
-- **Later landings:** main force 2 brings the battalions at +6, +12 and +18, and the reserve those at +24 and +30. The +12 and +18 battalions appear south of Onch'on, the others near the river mouth.
-- **Support:** HQ-17 on the north shore, HQ-7 at Kwail Airbase and Songhwa, engineers near Ryonngnam Port and at Changyon, supply at Chaeryong-ni and Kwail. 79 vehicles.
-- **Amphibious mechanized battalion:** 35 vehicles: 27 ZBD-05, 6 ZTD-05 and 2 BMP-1KSh command vehicles.
-- **Air assault battalion:** 36 squads: 27 rifle, 3 AT-3, 3 HN-5A and 3 82 mm mortar. It has no vehicles.
+- **Later landings:** the +12 and +18 battalions appear south of Onch'on, the others near the river mouth.
 - **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5408, copied from the ZBD-86A), ZTD-05 (vehicle 5409, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5410 and 5411.
 - **Fixed orders:** all 14 brigade records have them (`0x12A`), because the landing towns have priority 15 or less and BMS could send the brigades elsewhere. We don't know yet whether they work for brigades that arrive later.
 - **Helicopters:** 11 Mi-28s at Kwail Airbase, half the database's 22, standing in for the Z-10. The squadron number, 7, is a placeholder. **BMS will probably refill it to 22:** the Liaoning's Mi-8 squadron is set to 12 in this file, but had 21 about three hours into a playtest. Keeping it at 11 would need a separate squadron type in the database.
@@ -557,13 +307,13 @@ To check in game:
 
 ## Repair engineers
 
-15 engineer battalions stand on air bases to speed up repairs, added on 30 December 2026. **Not run in BMS yet.** They are active from the start and belong to no brigade or division.
+15 engineer battalions stand on air bases to speed up repairs, added on 30 December 2026. **Not run in BMS yet.** They are active from the start and belong to no brigade or division. The bases are in each side's plan.
 
-| Side | Bases | Object ids | Numbers |
-|---|---|---|---|
-| ROK | Kalma, Seoul, Suwon, Seosan, Cheongju, Wonju, Gwangju | 8445 to 8451 | 1201 to 1207 |
-| PRC | Shenyang Taoxian, Liaoyang, Pulandian, Kaiyuan-Tieling, Weihai, Yanji, Tonghua | 8452 to 8458 | 701 to 707 |
-| PRC | Dandong Langtou, moved from the group around Dandong | 8340 | 1 |
+| Side | Object ids | Numbers |
+|---|---|---|
+| ROK | 8445 to 8451 | 1201 to 1207 |
+| PRC | 8452 to 8458 | 701 to 707 |
+| PRC, at Dandong Langtou, moved from the group around Dandong | 8340 | 1 |
 
 - **Types:** the existing engineer battalions, 199 for the ROK and 204 for the PRC. The battalion numbers are placeholders.
 - **Repairs happen without engineers too.** In a playtest, Yanji Airbase went from three destroyed parts to one in about 17 hours, with no engineers within 300 km.
@@ -580,28 +330,7 @@ To check in game:
 
 ## Campaign objectives
 
-Written on 30 December 2026. `Save4.tri` holds the priorities, shifts and endings. **Not run in BMS yet.**
-
-BMS scores 49 areas for each side, from 0 to 100. The start values are:
-
-| Area | Covers | U-ROK | PRC |
-|---|---|---|---|
-| Pyongyang | Also Nampo and Onch'on | 100 | 100 |
-| Seoul | | 60 | 20 |
-| Kwail | The PRC landing | 95 | 20 |
-| Kusong | Coast from Sinuiju to Pakchon | 90 | 90 |
-| Sunch'on | Anju | 95 | 95 |
-| Sariwon | Hwangju | 60 | 60 |
-| Kaesong | Road to Seoul | 20 | 30 |
-| Manp'o, Hyesan, Yanji, Chongjin and Tonghua | Northeast | 0 | 0 |
-| Fusong, Kilchu and Tangch'on | Northeast, no forces nearby | 0 | 0 |
-| All others, except Japan and Russia | | 10 | 10 |
-
-- **Pyongyang falls:** the PRC sets Seoul to 100, Kaesong to 90 and Pyongyang to 60. The U-ROK sets Seoul to 100.
-- **Anju falls:** the U-ROK sets Sunch'on to 100.
-- **The landing is cleared** (U-ROK holds Kwail and Onch'on): the U-ROK sets Kusong to 95 and Kwail to 20.
-- Each shift is undone if the place changes hands again.
-- **Endings, after 20 days:** a win if the U-ROK holds Pyongyang and Seoul and has cleared the landing. A stalemate if it holds both cities but not the landing. A loss if the PRC holds either city. It ends early with a win if the U-ROK also takes Sinuiju, or a loss if the PRC holds both cities.
+Written on 30 December 2026. `Save4.tri` holds the priorities, shifts and endings, and each side's plan lists its own. BMS scores 49 areas for each side, from 0 to 100. If you change the triggers, change both plans and the menu text to match.
 
 **Initiative** starts at PRC 90, U-ROK 10, but BMS recalculates it every hour. See the next section.
 
@@ -628,29 +357,11 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 - **Not at 0:** nine cities north of y 690 and east of x 345: Fusong, Kilchu, Tangch'on, Manp'o, Hyesan, Yanji, Chongjin, Tonghua and Huichon. Each anchors one of the 49 areas above. In the old FreeFalcon source, removing an area's main city can crash the game. Both sides' area scores there are 0 instead, except Huichon's, which is 10. Manp'o and Hyesan are on the front, so BMS can still give each of them one PRC brigade.
 - **PRC:** starts in a full offensive toward Pyongyang, until 01:00 on day 2. After that, BMS chooses again from its initiative.
 - **U-ROK:** starts on the defensive until the same time.
-- **Landing:** six U-ROK brigades have fixed capture orders. They are marked as scripted, which should stop BMS from sending them elsewhere.
+- **Landing:** six U-ROK brigades have fixed capture orders (targets in the ROK plan). They are marked as scripted, which should stop BMS from sending them elsewhere. In the fourth playtest, the three that come from the south were within about 5 km of Kwail by 11:19.
 
-| Brigade | Target |
-|---|---|
-| 70th Infantry | Onch'on |
-| 5th Armored | Ryonngnam Port |
-| 72nd Infantry | Chaeryong-ni |
-| 10th Mechanized | Ullyul |
-| 16th Mechanized | Samch'on |
-| 21st Mechanized | Sugyo-ri |
+**The PRC landing force is in now, so look at this again after the next playtest.** The ROK should still be able to counterattack the beach. If six brigades aren't enough, the ROK plan has the options.
 
-**Ports first:** The ROK should retake the ports near Nampo first, so that no follow-on forces can land there, and then the rest of the pocket and Kwail. The nearest one the PRC holds is Ryonngnam Port, 11 km west of Nampo. In the BMS road network, it and Chaeryong-ni can only be reached directly from the Nampo side. The 5th Armored now goes straight for the port, and the 72nd Infantry, which was to hold Kangso behind it, attacks Chaeryong-ni. The 10th, 16th and 21st Mechanized come from the south. In the fourth playtest, they were within about 5 km of Kwail by 11:19. **Not run in BMS yet.**
-
-**The PRC landing force is in now, so look at this again after the next playtest.** The ROK should still be able to counterattack the beach. If six brigades aren't enough, give more of them fixed orders, or raise some of the 13 landing towns from 15 back to 16, so that BMS sends more by itself.
-
-**1st Armored Brigade:** active from the start again, in reserve on the roads south of Anju, because the PRC broke through in the last playtest.
-
-| Battalion | Position |
-|---|---|
-| 11th Tank | Taetan (361,619) |
-| 12th Tank | Chaejon-ni (356,628) |
-| 13th Mechanized | Sukch'on (350,615) |
-| 14th Artillery | P'yong-ni (345,619) |
+**1st Armored Brigade:** active from the start again, because the PRC broke through in a playtest.
 
 In the fourth playtest, BMS sent it to the landing. It now has a scripted order to defend Anju, so BMS shouldn't move it elsewhere. The 30th Mechanized Division's third brigade has Sinanju instead of Anju, so that the two don't share a town.
 
@@ -766,88 +477,10 @@ To check in game:
 
 ## Reserves on both sides
 
-As of 30 December 2026. It covers reserves in `Save4.cam` that aren't active at the start, and reserves that are planned but not built. The PRC landing force's later battalions are left out. **None of this has been run in BMS yet.** Vehicles are counted from the unit types in the shared database.
+The units and their arrival times are in each side's plan. Vehicles are counted from the unit types in the shared database.
 
-| | In `Save4.cam`, inactive | Planned, not built |
-|---|---|---|
-| ROK ground | 77 battalions, 2,893 vehicles | 64 battalions, 2,555 vehicles |
-| ROK air | 6 squadrons, 144 aircraft | None |
-| PRC ground | 24 battalions, 771 vehicles | 56 battalions, 1,834 vehicles |
-| PRC air | 12 squadrons, 210 aircraft | Attack helicopters |
-
-For comparison, the active forces at the start are about 5,280 ROK and 2,960 PRC vehicles, without air defenses.
-
-**Reserve timings,** changed after the fifth playtest. **Not run in BMS yet.** The hours are estimates.
-
-| Hours | ROK ground | ROK air | PRC ground | PRC air |
-|---|---|---|---|---|
-| +10 | 91st Mech, 71st, 1st and 130th Artillery | | | |
-| +12 | | 159th | 3rd and 64th Armored, 191st Mech | 85th, 8th, 82nd |
-| +24 | 5th Artillery Brigade, 5th Division Artillery | 111th | 6th Armored, 112th and 113th Mech | 40th, 9th, 83rd |
-| +30 | Capital Mech: 1st and Cavalry Brigades | | | |
-| +36 | 35th, 36th, 100th, 101st, 102nd, 507th, 17th Division and Capital Artillery | 152nd, 156th | | |
-| +48 | | 101st, 201st | 65th Group Army | 6th, 44th, 176th |
-| +60 | 7th Corps | | | |
-| +72 | | | | 98th, 131st, 43rd |
-| None | 15th Division, 2nd Artillery, and the units in the south | | | |
-
+- **Timings:** changed after the fifth playtest. The hours are estimates, and haven't been run in BMS yet.
 - The PRC starts with fewer active vehicles than before. BMS works out initiative from active forces, so the PRC may stop attacking once its preset offensive ends at hour 25. Check this in the next playtest.
-
-### In the campaign file
-
-| Side | Formation | Battalions | Vehicles | Returns at | Arrival |
-|---|---|---|---|---|---|
-| PRC | 65th Group Army: 195th Infantry, 193rd Motorized, 65th Armored, 196th and 70th Mech, 65th SP Artillery | 24 | 771 | Along the highways from Shenyang, Haicheng and Zhuanghe | Set to +48 hours |
-| ROK | 91st Mech, one battalion of the 71st, 1st Artillery (K9) and 130th Artillery | 10 | 404 | Pyongyang | Set to +10 hours |
-| ROK | 35th, 36th, 100th, 101st, 102nd and 507th Brigades, 17th Division and Capital Artillery, less six token battalions | 11 | 452 | Around and south of Seoul | Set to +36 hours |
-| ROK | 5th Artillery Brigade and 5th Division Artillery | 10 | 352 | Between Seoul and Pyongsan | Set to +24 hours |
-| ROK | 2nd Artillery Brigade | 3 | 89 | Wonsan | Needs a trigger or time |
-| ROK | 15th Division | 9 | 386 | Wonsan and Hamhung | Needs a trigger or time |
-| ROK | Capital Mechanized Division, 1st and Cavalry Brigades | 6 | 268 | North of Seoul | Set to +30 hours |
-| ROK | 12th and 22nd Divisions, 102nd Armored, 3rd Artillery, 703rd Commandos, less their token battalions | 15 | 594 | Their positions in the south | Needs a trigger or time |
-| ROK | 7th Corps: 26th Mech, Capital Division Artillery, Air Assault, 7th Artillery, corps troops | 13 | 357 | North of Seoul, and Pyongyang for the air assault and 517th Air Defense | Set to +60 hours |
-
-Squadrons, all set to arrive by time at their own base:
-
-| Arrives | ROK | PRC |
-|---|---|---|
-| +12 hours | 159th, F-16C Block 52, Jungwon | 85th, 8th, 82nd |
-| +24 hours | 111th, F-16C Block 52, Gwangju | 40th, 9th, 83rd |
-| +36 hours | 152nd and 156th, F-4E, Cheongju | |
-| +48 hours | 101st and 201st, F-5E, Suwon | 6th, 44th, 176th |
-| +72 hours | | 98th, 131st, 43rd |
-
-- The PRC squadrons' aircraft and bases are in "Air force: reinforcements from outside the theater".
-- The ROK starts with 216 of its 360 fighters. Every ROK aircraft type keeps at least one squadron active: the 105th for the F-5E and the 153rd for the F-4E. The 161st at Wonju is the campaign's preselected squadron, so it can't be delayed.
-
-Units that need a trigger or time have arrival number 9999, so nothing brings them in yet. Positions are in "ROK ground forces" and "PRC ground forces in the north".
-
-### Planned, not built: ROK
-
-The force structure of these 64 battalions was approved on 29 December. They have no positions or arrival times yet. A star marks a unit whose number is unknown or couldn't be confirmed.
-
-| Formation | Corps | Brigades | Battalions | Vehicles |
-|---|---|---|---|---|
-| 11th Mechanized Division | 7th | 9th, 13th, third brigade*, artillery | 13 | 501 |
-| 20th Mechanized Division | 7th | 60th, 61st*, third brigade*, artillery* | 11 | 473 |
-| 26th Mechanized Division | 7th | 73rd, 75th, 76th, artillery | 11 | 473 |
-| 28th Infantry Division | V | Three brigades*, artillery* | 9 | 378 |
-| 2nd Infantry Division | III | 17th, two brigades*, artillery* | 9 | 384 |
-| 7th Infantry Division | II | 3rd | 3 | 130 |
-| 51st Homeland Defense Division | Capital | 167th, 168th, 169th, one battalion each | 3 | 81 |
-| 55th Infantry Division | Army command | 170th, 171st, 172nd, one battalion each | 3 | 81 |
-| 36th Homeland Defense Division | Army command | 107th, 108th, one battalion each | 2 | 54 |
-
-### Planned, not built: PRC
-
-On hold. Positions for the two group armies are drafted, but aren't in the file. Some of their brigade numbers are from memory and need checking.
-
-| Formation | Units | Battalions | Vehicles | Drafted position | Suggested arrival |
-|---|---|---|---|---|---|
-| 26th Group Army | 8th and 26th Armored, 58th, 138th and 199th Mech, 77th Motorized, 26th SP Artillery | 28 | 917 | Xiuyan to Fengcheng | Start, or +48 hours |
-| 54th Group Army | 11th and 54th Armored, 160th, 127th and 161st Mech, 162nd Motorized, 54th SP Artillery | 28 | 917 | Around Kuandian | +12 hours, or +72 hours |
-
-Attack helicopter squadrons are on the to-do list, with no number or base chosen yet.
 
 ### What to watch
 
@@ -856,10 +489,17 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 
 ## To do
 
+- [ ] Settle the brigade numbers that are in two PRC plans at once: the 8th, 11th, 58th, 138th and 199th are in the planned 26th and 54th Group Armies and in the planned follow-on landings.
 - [ ] Add local PRC air defenses for the Yalu bridges.
 - [ ] Add attack helicopter squadrons to the PRC, as required.
 - [ ] Add PRC strategic bombers. Aircraft type, numbers, bases and targets are still to be decided.
-- [ ] Find out why the neutral shipping doesn't show up on the 2D map. The cause isn't known yet. Two things to try first: compare what a U-ROK squadron and the NATO observer squadron see, and check whether default Korea's own merchant ships (`Save5`, also on the NATO team) show up there.
+- [ ] Show the cargo ships on the 2D map, and keep the fishing fleet off it. On hold: the amphibious work comes first. Nothing below is in the campaign yet.
+  - **Cause:** the U-ROK and PRC only see these ships on the map if NATO is friendly or allied to them. In a test with copies of a played save, they stayed hidden when NATO was neutral, or hostile without being at war. The map's Combat and Supply filters were both on, and the saves already marked the ships as spotted.
+  - **Cargo ships and tankers:** keep them on the NATO team, and make NATO friendly with every side, both ways (`tea`, value 2). They should then always show when the Supply filter is on.
+  - **Fishing fleet (idea, not tested):** leave the trawlers on the NATO team too, and remove their map icon in the database. In `Falcon4_UCD.xml`, change `UnitIcon` from 10106 to 0 for entries 657 and 658. In the old Falcon source code, a unit with icon 0 gets no map icon, for any side. BMS may differ. Only our trawlers use these two entries, but the file is shared, so agree it with Woody first.
+  - **Effect:** no side would ever see the trawlers on the 2D map, not even the NATO observer squadron or aircraft right next to them. They would still be there in 3D.
+  - **How to test:** close BMS, change the two icons, and load the save `Neutral test A friendly`. The cargo ships should show and the trawlers shouldn't.
+  - **Why not a separate team:** the PRC landing fleet needs both spare teams, U-DPRK and CIS, for its ship counts. Trawlers on either one would spoil the count.
 - [x] Add engineer battalions near airfields, for both sides. Placed, but not run in BMS yet.
 - [ ] Check the combat engineer and supply battalions, for both sides.
 - [x] Update the objectives, for both sides. Written, but not run in BMS yet.
@@ -879,11 +519,4 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
   | Fuxin Airbase | 20 | 24 |
 
   The other PRC bases in use have more spots than aircraft. The ROK and Japanese bases haven't been checked.
-- [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 aircraft in `Save4.cam`, but in a save made at the start, BMS had cut them to the shared database's 18 (16 for the J-11B). The Japanese F-2A squadron dropped from 24 to 18 too. Keeping 24 means changing the database, which needs Woody's agreement.
-- [x] Check that all 26 PRC squadrons show on the campaign selection screen. Confirmed in BMS. The save's squadron list still had markings from the squadrons they were copied from, and 19 of them were marked inactive. The list now matches the squadrons.
-- [ ] Carry the pilot nationality fix over to the other campaigns. The ROK tanker squadron and the Japanese E-2C squadron were set up with pilots from the US list. This is fixed in both Emerald campaigns, but the same squadrons still need it here:
-
-  | Campaign | Files | Squadron | Pilots should be |
-  |---|---|---|---|
-  | Scarlet Yalu 2016 and '92 | `Save0`, `Save1` | 261st KC-135R | ROK |
-  | Sapphire Nakdong 2016 and '92 | `Save2`, `Save3` | 601st E-2C | Japanese |
+- [ ] Decide what to do about PRC squadron strength. The 20 fighter and attack regiments have 24 a
