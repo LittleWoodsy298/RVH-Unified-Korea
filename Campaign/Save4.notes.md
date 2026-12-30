@@ -250,13 +250,13 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Speed:** the PRC groups move at about 54 km/h in BMS, and the cargo ships have the same unit speed. That's fast for a cargo ship, but changing it means changing the shared database.
 - **Lanes** come from a marked-up live traffic map, not from published routes. Positions and stops have random offsets.
 - **Clearance:** routes stay at least 2 km from land.
-- **Unit count:** the save now has 912 units, with the fishing fleet and the temporary observer squadron. That's more than the 763 in default Korea's largest campaign, so watch how the campaign runs.
+- **Unit count:** the save now has 912 units, with the fishing fleet and the temporary observer squadron. That's more than the 763 in default Korea's largest campaign, but in a test it ran well (2026-12-30, before the fleet was spread out).
 - **Lane width:** the ships bound for the west edge, the northwest and Jeju start at random points along lanes about 50 km wide or more, so that they don't form one line. The 8 waiting off Weihai still start there.
 - **Northwest lane:** its stops are north of the Liaoning group's patrol box.
 
 ### Chinese fishing fleet
 
-249 single boats (object ids 7871 to 8120, except 8100) cover the Yellow Sea from its western edge to about 160 km east of the map edge, in one continuous area from Dalian to the south edge of the map. 51 of them fill what used to be a gap between Dalian and Weihai. Some of those start on or near the PRC warships' route past Dalian. **Not run in BMS yet.**
+249 single boats (object ids 7871 to 8120, except 8100) cover the Yellow Sea from its western edge to about 205 km east of the map edge, near the maritime border, in one continuous area from Dalian to the south edge of the map. 51 of them fill what used to be a gap between Dalian and Weihai. Some of those start on or near the PRC warships' route past Dalian. **Not run in BMS yet.**
 
 - **Placeholders:** BMS has no fishing boats. Two thirds are small trawlers with the Romeo submarine's model, and one third are large trawlers with the Seawolf's.
 - **They aren't submarines:** each trawler is a copy of the stock cargo ship with another model, so it stays on the surface and has no weapons. Trawlers have fewer hit points than the cargo ship (40 and 70, against 100) and a third of its speed.
