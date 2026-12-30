@@ -352,7 +352,7 @@ The Chuncheon helicopter bases have no medium-range cover now, and most of the 2
 
 ## ROK ground forces
 
-212 battalions are placed in `Save4.cam` as of 30 December 2026. 162 of them are active from the start: 152 in 65 brigades, and 10 on their own. The other 50 are inactive and wait for a trigger or a set time: 13 of the 7th Corps, and 37 held back on 30 December (see "ROK units held back"). Another 64 reserve battalions are planned but not placed. **None of this has been run in BMS yet.** Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
+212 battalions are placed in `Save4.cam` as of 30 December 2026. 152 of them are active from the start: 142 in 62 brigades, and 10 on their own. The other 60 are inactive: 13 of the 7th Corps and 37 held back wait for a trigger, and 10 arrive at Pyongyang after 24 hours (see "ROK units held back"). Another 64 reserve battalions are planned but not placed. **None of this has been run in BMS yet.** Every battalion has its own 1 km square. 65 of the positions were set by hand in Mission Commander, so don't rebuild them from a script. After moving units there, check where they landed: once, a moved brigade ended up scattered, partly at sea.
 
 | # | Force | Task at the start |
 |---|---|---|
@@ -374,7 +374,7 @@ The Chuncheon helicopter bases have no medium-range cover now, and most of the 2
 
 How it is set up:
 
-- **Routes:** 56 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column. The longest takes a foot battalion about 25 hours.
+- **Routes:** 47 battalions have a road route with a waypoint about every 3 km. Each stops short of the one ahead, so a brigade ends in column. The longest takes a foot battalion about 25 hours.
 - **Orders:** every brigade has a town or city as its objective. Brigades whose objective is within about 40 km of the PRC have defend orders, and the rest have reserve orders. Artillery near an artillery site has support orders. The 30th Mechanized Division is kept in reserve.
 - **Why both:** in the older FreeFalcon source, BMS gives brigades new orders soon after the start and deletes their stored routes. Orders and objectives last longer.
 - **Brigades:** each brigade is recorded at the position of its central battalion.
@@ -409,8 +409,19 @@ Made inactive on 30 December 2026, so that the ROK doesn't outweigh the PRC as m
 | 1st Armored Brigade | All 4 battalions | None | Same positions near Gaecheon |
 | 2nd Artillery Brigade | All 3 battalions | None | Wonsan: 506,581; 501,586; 499,575 |
 
+A second group arrives at Pyongyang by itself after 24 hours. Until then the ROK has 5,811 active vehicles, and 6,206 after.
+
+| Unit | Arrives | Position |
+|---|---|---|
+| 91st Mechanized Brigade | All 3 battalions | 363,570; 365,572; 358,566 |
+| 71st Infantry Brigade | 1 battalion. The other holds Pyongyang from the start. | 362,565 |
+| 1st Artillery Brigade, K9 | All 4 battalions | 368,567; 367,560; 362,559; 364,553 |
+| 130th Artillery Brigade (30th Division) | Both battalions | 351,564; 350,557 |
+
+They have no routes, so BMS decides where they go. The 72nd stays active, because it blocks the Kangso road from the landing.
+
 - **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
-- **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389).
+- **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st is split in the same way (id 8390).
 - **Arrivals:** in the old FreeFalcon source, a battalion only arrives if its own side holds the nearest objective within 25 km. The 1st Armored Brigade should come back before the PRC reaches Gaecheon.
 
 - **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5403 and `Falcon4_UCD.xml` 656. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
@@ -424,6 +435,7 @@ To check in game:
 - [ ] Brigades and divisions show up near their battalions.
 - [ ] The 7th Corps reserves and the held-back units don't appear or fight.
 - [ ] The token battalions show in the south, each under its own brigade.
+- [ ] The second group arrives around Pyongyang after 24 hours, and not before.
 
 ## PRC ground forces in the north
 
