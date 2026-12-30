@@ -29491,7 +29491,7 @@
         <CtIdx>5387</CtIdx>
         <Strength>111</Strength>
         <DamageType>5</DamageType>
-        <Range>34.0</Range>
+        <Range>50.0</Range>
         <Flags>0</Flags>
         <Name>CSA-12 Missile</Name>
         <Hit_NoMove>0</Hit_NoMove>
@@ -29513,6 +29513,70 @@
         <RadarIdx>0</RadarIdx>
         <SimWeaponDataIdx>45</SimWeaponDataIdx>
         <MaxAlt>60</MaxAlt>
+        <MinAlt>0</MinAlt>
+        <BulletTTL>6</BulletTTL>
+        <BulletVelocity>0</BulletVelocity>
+        <BulletDispersion>0</BulletDispersion>
+        <BulletRoundsPerSec>0</BulletRoundsPerSec>
+    </WCD>
+    <WCD Num="912">
+        <CtIdx>5388</CtIdx>
+        <Strength>69</Strength>
+        <DamageType>5</DamageType>
+        <Range>9.0</Range>
+        <Flags>0</Flags>
+        <Name>CSA-4 Missile</Name>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>15</Hit_LowAir>
+        <Hit_Air>15</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <FireRate>2</FireRate>
+        <Rariety>99</Rariety>
+        <Guidance>68</Guidance>
+        <Collective>0</Collective>
+        <Rackgroup>0</Rackgroup>
+        <Weight>200</Weight>
+        <Drag>0</Drag>
+        <BlastRadius>64</BlastRadius>
+        <RadarIdx>0</RadarIdx>
+        <SimWeaponDataIdx>54</SimWeaponDataIdx>
+        <MaxAlt>17</MaxAlt>
+        <MinAlt>0</MinAlt>
+        <BulletTTL>3</BulletTTL>
+        <BulletVelocity>0</BulletVelocity>
+        <BulletDispersion>0</BulletDispersion>
+        <BulletRoundsPerSec>0</BulletRoundsPerSec>
+    </WCD>
+    <WCD Num="913">
+        <CtIdx>5392</CtIdx>
+        <Strength>119</Strength>
+        <DamageType>5</DamageType>
+        <Range>30.0</Range>
+        <Flags>8</Flags>
+        <Name>CSA-1 Missile</Name>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>9</Hit_LowAir>
+        <Hit_Air>9</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <FireRate>1</FireRate>
+        <Rariety>99</Rariety>
+        <Guidance>68</Guidance>
+        <Collective>0</Collective>
+        <Rackgroup>0</Rackgroup>
+        <Weight>5042</Weight>
+        <Drag>0</Drag>
+        <BlastRadius>222</BlastRadius>
+        <RadarIdx>0</RadarIdx>
+        <SimWeaponDataIdx>43</SimWeaponDataIdx>
+        <MaxAlt>73</MaxAlt>
         <MinAlt>0</MinAlt>
         <BulletTTL>6</BulletTTL>
         <BulletVelocity>0</BulletVelocity>

@@ -53,6 +53,162 @@
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
+// MID-CAMPAIGN EVENTS
+// Events 1 to 5 switch on and off as places change hands. No two of them set the
+// same team and place, so any of them can be on together. 6 and 7 run once.
+//////////////////////////////////////////////////////////////////////////////
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #1 the PRC holds Pyongyang: U-ROK fights to retake it and guards Seoul
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 5 AND 2122
+	#IF_NOT_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 2 2122 100
+		#SET_PAK_PRIORITY 2 3228 50
+		#SET_PAK_PRIORITY 3 2122 100
+		#SET_PAK_PRIORITY 3 3228 50
+		#SET_PAK_PRIORITY 5 2122 85
+		#SET_PAK_PRIORITY 5 3228 50
+		#DO_EVENT 1
+		#DO_MONOLOG Pyongyang lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 2 2122 95
+		#SET_PAK_PRIORITY 2 3228 30
+		#SET_PAK_PRIORITY 3 2122 95
+		#SET_PAK_PRIORITY 3 3228 30
+		#SET_PAK_PRIORITY 5 2122 100
+		#SET_PAK_PRIORITY 5 3228 40
+		#RESET_EVENT 1
+		#DO_MONOLOG Pyongyang no longer held by the PRC
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #2 the PRC holds Hamhung: U-ROK fights to retake it and guards Wonsan
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 5 AND 1840
+	#IF_NOT_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 2 1840 100
+		#SET_PAK_PRIORITY 2 1850 95
+		#SET_PAK_PRIORITY 3 1840 100
+		#SET_PAK_PRIORITY 3 1850 95
+		#SET_PAK_PRIORITY 5 1840 85
+		#SET_PAK_PRIORITY 5 1850 90
+		#DO_EVENT 2
+		#DO_MONOLOG Hamhung lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 2 1840 95
+		#SET_PAK_PRIORITY 2 1850 80
+		#SET_PAK_PRIORITY 3 1840 95
+		#SET_PAK_PRIORITY 3 1850 80
+		#SET_PAK_PRIORITY 5 1840 95
+		#SET_PAK_PRIORITY 5 1850 70
+		#RESET_EVENT 2
+		#DO_MONOLOG Hamhung no longer held by the PRC
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #3 either city is lost: U-ROK puts the drive north on hold
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 5 OR 2122 1840
+	#IF_NOT_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 2 1834 50
+		#SET_PAK_PRIORITY 2 1382 70
+		#SET_PAK_PRIORITY 2 518 60
+		#SET_PAK_PRIORITY 2 1218 40
+		#SET_PAK_PRIORITY 3 1834 50
+		#SET_PAK_PRIORITY 3 1382 70
+		#SET_PAK_PRIORITY 3 518 60
+		#SET_PAK_PRIORITY 3 1218 40
+		#DO_EVENT 3
+		#DO_MONOLOG U-ROK puts the drive north on hold
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 2 1834 100
+		#SET_PAK_PRIORITY 2 1382 85
+		#SET_PAK_PRIORITY 2 518 80
+		#SET_PAK_PRIORITY 2 1218 70
+		#SET_PAK_PRIORITY 3 1834 100
+		#SET_PAK_PRIORITY 3 1382 85
+		#SET_PAK_PRIORITY 3 518 80
+		#SET_PAK_PRIORITY 3 1218 70
+		#RESET_EVENT 3
+		#DO_MONOLOG U-ROK resumes the drive north
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #4 U-ROK holds Sunch'on (1382): the PRC fights to stop the breakout
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 2 AND 1382
+	#IF_NOT_EVENT_PLAYED 4
+		#SET_PAK_PRIORITY 5 1382 100
+		#SET_PAK_PRIORITY 5 1218 85
+		#DO_EVENT 4
+		#DO_MONOLOG U-ROK has broken out to Sunch'on
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 4
+		#SET_PAK_PRIORITY 5 1382 85
+		#SET_PAK_PRIORITY 5 1218 70
+		#RESET_EVENT 4
+		#DO_MONOLOG Sunch'on no longer held by U-ROK
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #5 U-ROK holds Sinuiju (1210): the PRC fights to retake the crossing
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 2 AND 1210
+	#IF_NOT_EVENT_PLAYED 5
+		#SET_PAK_PRIORITY 5 1834 100
+		#DO_EVENT 5
+		#DO_MONOLOG U-ROK holds Sinuiju
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 5
+		#SET_PAK_PRIORITY 5 1834 80
+		#RESET_EVENT 5
+		#DO_MONOLOG Sinuiju no longer held by U-ROK
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #6 day 5 or later: U-ROK holds both cities, so the PRC attack loses steam
+// Runs once.
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 6
+	#IF_CAMPAIGN_DAY >= 5
+		#IF_CONTROLLED 2 AND 2122 1840
+			#SHIFT_INITIATIVE 5 2 10
+			#DO_EVENT 6
+			#DO_MONOLOG The PRC attack is losing steam
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #7 day 8: the last PRC brigade is in, and U-ROK counterattacks.
+// No extra initiative if U-ROK is already attacking. Runs once.
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 7
+	#IF_CAMPAIGN_DAY >= 8
+		#IF_ON_OFFENSIVE 2
+		#ELSE
+			#SHIFT_INITIATIVE 5 2 20
+		#ENDIF
+		#DO_EVENT 7
+		#DO_MONOLOG U-ROK counteroffensive
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
 // Event #17 win / Event #14 loss, decided when day 15 begins
 //////////////////////////////////////////////////////////////////////////////
 #IF_CAMPAIGN_DAY >= 15

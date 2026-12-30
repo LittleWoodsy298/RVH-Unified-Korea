@@ -186,7 +186,7 @@ The carrier air wing's 24 fighters and 12 helicopters come from a [published fig
 
 Nine task forces support the landing at the mouth of the Taedong, whose first objective is Nampo's port. A first test in BMS put a few ships on land, and the stops have moved twice since. The river mouth position now works in BMS. **The newest patrol areas and the starts off Sagi-ri and Kwail haven't been run yet.**
 
-The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5388 to 5393, `Falcon4_UCD.xml` 648 to 653). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
+The ship mixes are six new unit types in the shared database (`Falcon4_CT.xml` 5397 to 5402, `Falcon4_UCD.xml` 650 to 655). They only add to the end of each file. `Save4.cam` needs them, so always share the save and these two files together.
 
 | No. | Group | Route |
 |---|---|---|
@@ -263,7 +263,7 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Team:** NATO, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
 - **Maritime border:** 21 boats were moved by hand in Mission Commander to keep them on the PRC side, and boats near the border only roam west of it. The scripts use an estimated border, worked out from where the boats were left.
 - **Movement:** each boat wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
-- **Database:** new entries at the end of three shared files. `Falcon4_CT.xml` 5395 to 5398, `Falcon4_VCD.xml` 472 and 473, and `Falcon4_UCD.xml` 655 and 656. `Save4.cam` needs them, so always share the save and these three files together.
+- **Database:** new entries at the end of three shared files. `Falcon4_CT.xml` 5404 to 5407, `Falcon4_VCD.xml` 477 and 478, and `Falcon4_UCD.xml` 657 and 658. `Save4.cam` needs them, so always share the save and these three files together.
 
 ### To check in game
 
@@ -387,7 +387,7 @@ How it is set up:
 
 They use the same inactive marking as default Korea's timed reinforcements. BMS counts up through the campaign and releases units when the count reaches their number, which in default Korea is 2 to 72. These have 9999, so they won't arrive on their own. The game program contains a trigger command named `#ACTIVATE_UNITS`, but no trigger file here uses it and no manual describes it, so how to call it is still unknown.
 
-- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5394 and `Falcon4_UCD.xml` 654. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5403 and `Falcon4_UCD.xml` 656. It has 33 M113, 3 K263, 3 M106, 3 HMMWV TOW and 3 HEMTT, and is a copy of no. 239 without its M48A5 tanks. `Save4.cam` needs it, so always share the save and both files together.
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
 
 To check in game:

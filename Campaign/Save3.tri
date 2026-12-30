@@ -58,6 +58,136 @@
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
+// MID-CAMPAIGN EVENTS
+// Events 1 to 4 switch on and off as places change hands. No two of them set the
+// same team and place, so any of them can be on together. 5 and 6 run once.
+// They all test what U-DPRK (6) holds, because US ground may count as U-ROK (2).
+//////////////////////////////////////////////////////////////////////////////
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #1 Daegu is taken: the allies turn to Busan, U-DPRK tries to retake it
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 6 AND 1862
+	#IF_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 1 1862 100
+		#SET_PAK_PRIORITY 2 1862 100
+		#SET_PAK_PRIORITY 3 1862 100
+		#SET_PAK_PRIORITY 6 1862 90
+		#RESET_EVENT 1
+		#DO_MONOLOG Daegu back in U-DPRK hands
+	#ENDIF
+#ELSE
+	#IF_NOT_EVENT_PLAYED 1
+		#SET_PAK_PRIORITY 1 1862 85
+		#SET_PAK_PRIORITY 2 1862 85
+		#SET_PAK_PRIORITY 3 1862 85
+		#SET_PAK_PRIORITY 6 1862 100
+		#DO_EVENT 1
+		#DO_MONOLOG Daegu taken
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #2 Busan is taken: the allies turn to Daegu, U-DPRK tries to retake it
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 6 AND 1334
+	#IF_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 1 1334 95
+		#SET_PAK_PRIORITY 2 1334 95
+		#SET_PAK_PRIORITY 3 1334 95
+		#SET_PAK_PRIORITY 6 1334 90
+		#RESET_EVENT 2
+		#DO_MONOLOG Busan back in U-DPRK hands
+	#ENDIF
+#ELSE
+	#IF_NOT_EVENT_PLAYED 2
+		#SET_PAK_PRIORITY 1 1334 85
+		#SET_PAK_PRIORITY 2 1334 85
+		#SET_PAK_PRIORITY 3 1334 85
+		#SET_PAK_PRIORITY 6 1334 100
+		#DO_EVENT 2
+		#DO_MONOLOG Busan taken
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #3 the west beachhead is lost: the allies fight to retake it, and U-DPRK
+// turns to the cities and Pohang
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 6 AND 413 1304 287 1300
+	#IF_NOT_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 1 1302 100
+		#SET_PAK_PRIORITY 2 1302 100
+		#SET_PAK_PRIORITY 3 1302 100
+		#SET_PAK_PRIORITY 6 1302 70
+		#DO_EVENT 3
+		#DO_MONOLOG West beachhead lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 3
+		#SET_PAK_PRIORITY 1 1302 90
+		#SET_PAK_PRIORITY 2 1302 90
+		#SET_PAK_PRIORITY 3 1302 90
+		#SET_PAK_PRIORITY 6 1302 100
+		#RESET_EVENT 3
+		#DO_MONOLOG Allies back on the west beachhead
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #4 the Pohang beachhead is lost: the allies fight to retake it, and U-DPRK
+// turns to the cities and the west
+//////////////////////////////////////////////////////////////////////////////
+#IF_CONTROLLED 6 AND 3096 2468 1912
+	#IF_NOT_EVENT_PLAYED 4
+		#SET_PAK_PRIORITY 1 1912 100
+		#SET_PAK_PRIORITY 2 1912 100
+		#SET_PAK_PRIORITY 3 1912 100
+		#SET_PAK_PRIORITY 6 1912 70
+		#DO_EVENT 4
+		#DO_MONOLOG Pohang beachhead lost
+	#ENDIF
+#ELSE
+	#IF_EVENT_PLAYED 4
+		#SET_PAK_PRIORITY 1 1912 90
+		#SET_PAK_PRIORITY 2 1912 90
+		#SET_PAK_PRIORITY 3 1912 90
+		#SET_PAK_PRIORITY 6 1912 100
+		#RESET_EVENT 4
+		#DO_MONOLOG Allies back on the Pohang beachhead
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #5 the first of the two cities falls: U-DPRK counterattacks. Runs once.
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 5
+	#IF_CONTROLLED 6 AND 1862 1334
+	#ELSE
+		#SHIFT_INITIATIVE 2 6 10
+		#DO_EVENT 5
+		#DO_MONOLOG U-DPRK counterattack
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Event #6 day 8: every US landing is in. If U-DPRK still holds both cities and
+// the allies have stalled, they get the initiative back. Runs once.
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 6
+	#IF_CAMPAIGN_DAY >= 8
+		#IF_CONTROLLED 6 AND 1862 1334
+			#IF_ON_OFFENSIVE 2
+			#ELSE
+				#SHIFT_INITIATIVE 6 2 20
+			#ENDIF
+		#ENDIF
+		#DO_EVENT 6
+		#DO_MONOLOG US landings complete
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
 // Event #17 win: U-DPRK holds neither Daegu nor Busan. Written this way because
 // US ground may count as U-ROK (2), so it works for the US, U-ROK or Japan.
 //////////////////////////////////////////////////////////////////////////////
