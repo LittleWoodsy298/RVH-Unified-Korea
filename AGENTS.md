@@ -2,7 +2,7 @@
 
 You are helping someone who is building campaigns for this theater alongside Woody, who started it. This file explains the project, what's yours to change and how we work. `README.md` covers installation. Your own user's instructions come first; use this file for everything they haven't covered.
 
-Current as of 29 December 2026. Check the files before relying on any detail here, because the campaigns change often.
+Current as of 30 December 2026. Check the files before relying on any detail here, because the campaigns change often.
 
 ## What this is
 
@@ -10,8 +10,8 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 | Files | Campaign | Story | State |
 |---|---|---|---|
-| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (322 and 323 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-7 the SA-8). 2016 has our own PLA battalions: 3 HQ-9, 6 HQ-12, 6 HQ-16, 5 HQ-6A and 6 HQ-17, with 4 SA-2, 5 SA-8 and 3 SA-10 kept. Triggers written. |
-| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (185 and 182), including Japanese air defences, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
+| `Save0`, `Save1` | Scarlet Yalu 2016, '92 | 'Rolling Fire' left Korea unified under the ROK. The PRC has pushed into the North, and only Japan still backs Korea. | ROK and JASDF squadrons and air defences, the PRC air force and air defences, and both armies, placed (323 and 324 units). Japan is on the U-ROK team, at war with the PRC. The front runs just north of Pyongyang and Hamhung. Part of the ROK fighter and helicopter force is forward deployed at Hwangju, Koksan, Kalma, Onchon, Sangwon and Okpyongni. PLA units use some Soviet stand-ins (HQ-2 is the SA-2, HQ-7 the SA-8). 2016 has our own PLA battalions: 3 HQ-9, 6 HQ-12, 6 HQ-16, 5 HQ-6A and 6 HQ-17, with 4 SA-2, 5 SA-8 and 3 SA-10 kept. Triggers written. |
+| `Save2`, `Save3` | Sapphire Nakdong 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (194 and 190), with squadrons at Hiroshima, Iwami and Tsushima as well as Iwakuni and Yamaguchi-Ube. DPRK combat squadrons start about 16% under strength, for losses in taking the South. Bullseye is at Daegu. This includes Japanese air defences, with a Hawk at each of the three extra bases, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
 | `Save4`, `Save5` | **Emerald Taeryong 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
 ## What's yours, and what's shared
@@ -133,14 +133,33 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **Tankers:** the ROKAF F-15K, F-16s and F-4s refuel from a boom, so they need a KC-135R or KC-10. The KC-130 only has drogues. F-5s can't refuel in the air.
 - **AWACS:** the database has the E-3, E-2C and A-50, but not the ROKAF's E-737. We use the E-3 in its place.
 - **Not in the database:** FA-50, E-737, CN-235 and A330 MRTT.
-- **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
-- **HQ-6A:** ours, 2016 only (its missile was accepted in 2001). Vehicles 5367 (launcher), 5368 (radar) and 5369 (LD-2000 gun truck), battalion 5370, models 4500 to 4502, texture 8842. It has the Skyguard's stats, with four missiles per launcher, and the GDF-005's gun.
+- **HQ-17:** we added this one ourselves (vehicle 5365, battalion 5366, model 4499, texture 8840). It has the SA-15's stats, with its own copies of the SA-15's radar and missiles, and its battalion copies the SA-15's, support trucks included. It entered service around 2013, so keep it out of '92.
+- **HQ-6A:** ours, 2016 only (its missile was accepted in 2001). Vehicles 5367 (launcher), 5368 (radar) and 5369 (LD-2000 gun truck), battalion 5370, models 4500 to 4502, texture 8842. It has the Skyguard's stats, with four missiles per launcher. The LD-2000 has the M-1992's setup: the 30 mm gun (weapon 507, shared with the SA-19) and its own copy of the Gun Dish radar. Its vehicle flags changed with it, to match the stock guns that carry their own radar.
 - **HQ-16:** ours, 2016 only (in service from 2011). Vehicles 5371 (launcher), 5372 (guidance radar) and 5373 (search radar), battalion 5374, models 4503 to 4505, texture 8841. It has the SA-17's missiles (30 km) and guidance radar and the Snow Drift search radar, on the SA-10's launcher setup.
-- **HQ-9:** ours, 2016 only. Vehicles 5375 (`HQ-9 (CH-SA-9)` launcher), 5376 (`HT-233` guidance radar), 5377 (`Type 305B` search radar) and 5378 (`Type 120` low-altitude radar), battalion 5379, models 4506 to 4509, texture 8843. It has the SA-20A's missiles (150 km), radars and command vehicle, with six launchers instead of four. It shows the SA-20A's symbols on the RWR.
-- **HQ-12:** ours, 2016 only. Vehicles 5380 (`HQ-12 (CH-SA-12)` launcher) and 5381 (`H-200` guidance radar with its towed trailer), battalion 5382, models 4510 and 4511, texture 8844. It has the SA-4's missiles (34 km, short of the real 50 km) and guidance radar, six launchers with two missiles each, and shares the HQ-9's `Type 305B` search radar and command vehicle. It shows the SA-4's guidance symbol on the RWR. The missiles on the rails are part of the model, so they stay after firing.
-- **Names:** the HQ-17 is `HQ-17 (CH-SA-15)`. the HQ-6A's launcher is really the HQ-64, so it's `HQ-64 (CH-SA-6)`. The HQ-16's is `HQ-16 (CH-SA-16)` and its search radar is `IBIS-150`. We found no designation for the HQ-6A's radar or the HQ-16's guidance radar, so they stay `HQ-6A RDR` and `HQ-16 RDR`. The CH-SA numbers are widely used but unconfirmed.
+- **HQ-9:** ours, 2016 only. Vehicles 5375 (launcher), 5376 (HT-233 guidance radar), 5377 (Type 305B search radar) and 5378 (Type 120 low-altitude radar), battalion 5379, models 4506 to 4509, texture 8843. It has the SA-20A's missiles (150 km), radars and command vehicle, with six launchers instead of four.
+- **HQ-12:** ours, 2016 only. Vehicles 5380 (launcher) and 5381 (H-200 guidance radar with its towed trailer), battalion 5382, models 4510 and 4511, texture 8844. It started as the SA-4 and keeps its range (34 km, short of the real 50 km), but has SA-6 style performance: 13 G missiles, targets down to 82 ft, a 2.7 nm minimum range, and three targets at once with two missiles each. It has six launchers with two missiles each, and shares the HQ-9's Type 305B search radar and command vehicle. The missiles on the rails are part of the model, so they stay after firing.
+- **HQ-17s as close protection:** each HQ-9, HQ-12 and HQ-16 battalion includes two HQ-17s, in the last vehicle slot with no element flags, the way the stock SA-2 battalion carries its ZSU-23-4s. Changing a battalion's vehicles in `Falcon4_UCD.xml` isn't enough: battalions already in a save keep their own vehicle count (int32 at `0x23`, two bits per slot), so update that too.
+- **Names:** in game, the HQ systems use NATO designations first, like the stock SAMs: `CSA-6 (HQ-64)`, `CSA-9 (HQ-9)`, `CSA-12 (HQ-12)`, `CSA-15 (HQ-17)` and `CSA-16 (HQ-16)`. The HQ-6A's launcher is really the HQ-64. Missiles are named `CSA-9 Missile` and so on. We found no usable NATO names for the radars, so they're named by system and job: FCR (fire control), TAR (target search) or EWR (early warning). The LD-2000 keeps its Chinese name.
 - **Threat rings** for the 2D map are in `Campaign/Ppt.ini` (code, radius in feet, name). Ours use the NATO designations, like the stock ones: `C6` (HQ-6A, 7 nm, the Skyguard's), `C9` (HQ-9, 80.5 nm, the SA-20's), `C12` (HQ-12, 18.4 nm, its launcher's 34 km; the SA-4's own ring is 32 nm), `C15` (HQ-17, 6.5 nm, the SA-15's) and `C16` (HQ-16, 16 nm, its launcher's 30 km; the SA-17's own ring is 24 nm). Missions save the code and radius with each ring, so changing this file doesn't update rings already placed. If a system gets its own missile, update its ring too.
-- **RWR symbols:** the HQ-6A and HQ-16 share the Skyguard's and SA-17's radars, so they show the same symbols as those (P. and 17) and should use their HARM codes (695, and 217 or 417). We tried giving them their own entries in `Falcon4_RCD.xml`, and BMS crashed when an HQ-16 was placed in the TE editor. A new radar number seems to need a matching entry in BMS's radar data as well, so don't add one to that file alone.
+- **Own missiles and radars:** each HQ system has its own, so debriefs and ACMI recordings don't show stock names. They perform exactly like the stock ones they were copied from, and changing a stock one doesn't change ours. Missiles (`Falcon4_WCD.xml`): 907 `CSA-15 Missile` (from the SA-15), 908 `CSA-6 Missile` (Skyguard Aspide), 909 `CSA-16 Missile` (SA-17), 910 `CSA-9 Missile` (SA-20), 911 `CSA-12 Missile` (SA-4), with entities 5383 to 5387 in `Falcon4_CT.xml`. The CSA-12 is the exception to "exactly like the stock ones". Its missile flies on its own file, `Sim/Misdata/CSA-12.dat`, through entry 397 in `Falcon4_SWD.xml` and index 229 in `Sim/Misdata/MisTypes.lst`. To give another missile its own file, add all three and point `MoverDefinitionData` in its `Falcon4_CT.xml` record at the new entry. Radars are in the next table.
+
+| Radar (`Falcon4_RCD.xml`) | Name | Real radar | `.dat` file | RWR | ALIC code (label) |
+|---|---|---|---|---|---|
+| 130 | `CSA-15 FCR` | on the HQ-17 | `HQ-17_RDR` | 15 | 615 (15) |
+| 131 | `CSA-6 FCR` | HQ-6A radar | `HQ-6A_RDR` | 66 | 206 (6T) |
+| 132 | `CSA-16 FCR` | HQ-16 guidance | `HQ-16_RDR` | 16 | 217 (17T) |
+| 133 | `CSA-16 TAR` | IBIS-150 | `IBIS-150` | S | 417 (17A) |
+| 134 | `CSA-9 FCR` | HT-233 | `HT-233` | 99 | 220 (20T) |
+| 135 | `CSA-9/12 EWR` | Type 305B | `Type_305B` | S | 410 (10A) |
+| 136 | `CSA-9 TAR` | Type 120 | `Type_120` | S | 410 (10A) |
+| 137 | `CSA-12 FCR` | H-200 | `H-200` | 12 | 211 (11T), the nearest label to 12 |
+| 138 | `LD-2000 FCR` | on the LD-2000 | `LD-2000` | A | none, shows as unknown (like the ZSU-23-4) |
+
+- **RWR symbols** come from the `Rwrsymbol` lines in each radar's `.dat` file. From 100 up, BMS draws the number minus 100 (116 shows 16). 17 is S. In the ALR-93 override line, a negative number does the same (-116 shows 16) and a positive one is a letter code (83 is S). Only a number or a single letter can be drawn, so C6 and C9 aren't possible without custom fonts for every jet. We use 66 and 99 instead, so the CSA-6 can't be mistaken for an SA-6.
+- **HARM and HTS codes** can't be added. BMS has a fixed list of ALIC codes and labels, and appears to pick one from the radar's `RwrSymbol` in `Falcon4_RCD.xml`, not from the `.dat` file. For example, 11 gives 206, 117 gives 217, 156 gives 220 and 9 gives 204 (the SA-4). Numbers outside the list show as unknown. We worked this out from BMS 4.38.2, so check it again after a BMS update. The HQ-6A moved off the Skyguard's 695 because the ROK has Skyguards in Scarlet Yalu.
+- **Avoid codes 420 and 620.** BMS doesn't turn them back into the number it started from, so HARMs may not guide on them. That would affect the stock SA-20's search radars as well. Our CSA-9 search radars used them at first and now share 410 with the stock SA-10's Big Bird. The CSA-9's guidance radar stays on 220 on purpose, so it isn't mixed up with the SA-10 (210).
+- **Adding a radar** takes three things: a record in `Falcon4_RCD.xml`, a `.dat` file in `Sim/Radar`, and that file's name in `Sim/Radar/RadTypes.lst` at the same position, with the count on the first line raised. An earlier try added only the record, and BMS crashed when an HQ-16 was placed in the TE editor. The missing list entry is the likely cause.
+- **`RadarVehicle`** in a battalion's `Falcon4_UCD.xml` record is the vehicle slot (counting from 0) of its guidance radar. The CSA-9 (battalion record 646) was copied from the stock SA-20 with 3, its command post, which has no radar. It's now 2, the `CSA-9 FCR`. The CSA-9 hadn't fired in any test recording before this, though most were flown out of its reach. After the change it fired in the first test that gave it a clear shot, at 79 and 76 nm against a jet at 20,000 ft. The stock SA-20 (record 618) still has 3 and is left alone on purpose.
 - **Battalions in the TE editor** are listed by side in `Campaign/TeUnits.lst` (side, subtype, specific). Side 1 is the PRC. A new battalion needs a line there.
 - **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
 - **First owner:** for occupied land, change the owner but leave "first owner" as it was.
@@ -155,6 +174,7 @@ Mission Commander is the normal way to place units and change ownership. Use scr
 - **Section headers:** `obj` is int16 count, int32 raw size, int32 packed size, data. `uni` is int32 size, int16 count, int32 raw size, data. `cmp` is int32 size, int32 raw size, data. BMS and our scripts end `cmp` and `uni` slightly differently, and BMS reads both.
 - **Objectives and units** both start with type (uint16 at `0x00`, repeated at `0x0A`), object id (int32 at `0x02`), X and Y (int16 at `0x0C` and `0x0E`), owner (byte at `0x1C`) and campaign id (uint16 at `0x1D`).
 - **Squadrons** are 1696 bytes each. Every squadron also needs a matching 196-byte row in the squadron table inside `cmp`, or the menu will be wrong. Ids must be unique across both units and objectives.
+- **Bullseye** (`cmp`, unpacked): X is an int16 at `0x79A` and Y at `0x79C`, in the same grid as the units.
 - **Relations** (`tea`): how team `a` regards team `b` is an int16 at `0x18 + 0x322*a + 2*b`. 1 is allied, 2 friendly, 3 neutral, 4 hostile, 5 war. Set both directions.
 
 The safest way to add a squadron is to copy a working one of the same type and change only what has to differ.
@@ -162,7 +182,9 @@ The safest way to add a squadron is to copy a working one of the same type and c
 ## Not yet tested in game
 
 - The Sapphire Nakdong beachheads and all the campaign triggers.
-- The newest Scarlet Yalu changes: tankers, and the F-4D and F-5 basing.
+- The newest Scarlet Yalu changes: tankers, the F-4D and F-5 basing, and the forward-deployed ROK squadrons.
+- Sapphire Nakdong's bullseye at Daegu, its squadrons at Hiroshima, Iwami and Tsushima, and whether BMS refills the reduced DPRK squadrons.
+- The HQ systems' NATO names, their RWR symbols on each type of RWR, and HARM and HTS shots with codes 217, 206, 420 and 620.
 - Whether BMS schedules tanker and AWACS flights for these squadrons by itself.
 
 If you learn something the hard way, add it here so that the next agent doesn't have to.

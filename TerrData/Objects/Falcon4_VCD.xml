@@ -35588,7 +35588,7 @@
         <CtIdx>5365</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>HQ-17 (CH-SA-15)</Name>
+        <Name>CSA-15 (HQ-17)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35600,7 +35600,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>65</MaxSpeed>
-        <RadarIdx>52</RadarIdx>
+        <RadarIdx>130</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>3</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -35638,8 +35638,8 @@
         <Det_Air>30.0</Det_Air>
         <Det_Naval>7.0</Det_Naval>
         <Det_Rail>5.0</Det_Rail>
-        <WpnOrHpIdx_0>413</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>413</WpnOrHpIdx_1>
+        <WpnOrHpIdx_0>907</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>907</WpnOrHpIdx_1>
         <WpnCount_0>4</WpnCount_0>
         <WpnCount_1>4</WpnCount_1>
         <Dam_None>0</Dam_None>
@@ -35658,7 +35658,7 @@
         <CtIdx>5367</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1214464</Flags>
-        <Name>HQ-64 (CH-SA-6)</Name>
+        <Name>CSA-6 (HQ-64)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35708,10 +35708,10 @@
         <Det_Air>5.0</Det_Air>
         <Det_Naval>4.0</Det_Naval>
         <Det_Rail>3.0</Det_Rail>
-        <WpnOrHpIdx_0>218</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>218</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>218</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>218</WpnOrHpIdx_3>
+        <WpnOrHpIdx_0>908</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>908</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>908</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>908</WpnOrHpIdx_3>
         <WpnCount_0>1</WpnCount_0>
         <WpnCount_1>1</WpnCount_1>
         <WpnCount_2>1</WpnCount_2>
@@ -35732,7 +35732,7 @@
         <CtIdx>5368</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>HQ-6A RDR</Name>
+        <Name>CSA-6 FCR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35744,7 +35744,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>35</RadarIdx>
+        <RadarIdx>131</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -35797,7 +35797,7 @@
     <VCD Num="462">
         <CtIdx>5369</CtIdx>
         <HitPoints>100</HitPoints>
-        <Flags>1214464</Flags>
+        <Flags>133120</Flags>
         <Name>LD-2000</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
@@ -35810,7 +35810,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>45</MaxSpeed>
-        <RadarIdx>0</RadarIdx>
+        <RadarIdx>138</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>3</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -35820,38 +35820,38 @@
         <Hit_Foot>0</Hit_Foot>
         <Hit_Wheeled>0</Hit_Wheeled>
         <Hit_Tracked>0</Hit_Tracked>
-        <Hit_LowAir>8</Hit_LowAir>
-        <Hit_Air>2</Hit_Air>
+        <Hit_LowAir>20</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
         <Hit_Naval>0</Hit_Naval>
         <Hit_Rail>0</Hit_Rail>
         <Str_NoMove>0</Str_NoMove>
         <Str_Foot>0</Str_Foot>
         <Str_Wheeled>0</Str_Wheeled>
         <Str_Tracked>0</Str_Tracked>
-        <Str_LowAir>20</Str_LowAir>
-        <Str_Air>5</Str_Air>
+        <Str_LowAir>60</Str_LowAir>
+        <Str_Air>0</Str_Air>
         <Str_Naval>0</Str_Naval>
         <Str_Rail>0</Str_Rail>
         <Rng_NoMove>0</Rng_NoMove>
         <Rng_Foot>0</Rng_Foot>
         <Rng_Wheeled>0</Rng_Wheeled>
         <Rng_Tracked>0</Rng_Tracked>
-        <Rng_LowAir>3</Rng_LowAir>
-        <Rng_Air>3</Rng_Air>
+        <Rng_LowAir>4</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
         <Rng_Naval>0</Rng_Naval>
         <Rng_Rail>0</Rng_Rail>
         <Det_NoMove>36.0</Det_NoMove>
         <Det_Foot>2.0</Det_Foot>
         <Det_Wheeled>5.0</Det_Wheeled>
         <Det_Tracked>4.0</Det_Tracked>
-        <Det_LowAir>5.0</Det_LowAir>
-        <Det_Air>9.0</Det_Air>
+        <Det_LowAir>15.0</Det_LowAir>
+        <Det_Air>19.0</Det_Air>
         <Det_Naval>7.0</Det_Naval>
         <Det_Rail>5.0</Det_Rail>
-        <WpnOrHpIdx_0>516</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>516</WpnOrHpIdx_1>
-        <WpnCount_0>60</WpnCount_0>
-        <WpnCount_1>60</WpnCount_1>
+        <WpnOrHpIdx_0>507</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>507</WpnOrHpIdx_1>
+        <WpnCount_0>100</WpnCount_0>
+        <WpnCount_1>100</WpnCount_1>
         <Dam_None>0</Dam_None>
         <Dam_Penetration>70</Dam_Penetration>
         <Dam_HighExplosive>141</Dam_HighExplosive>
@@ -35868,7 +35868,7 @@
         <CtIdx>5371</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1181696</Flags>
-        <Name>HQ-16 (CH-SA-16)</Name>
+        <Name>CSA-16 (HQ-16)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35918,9 +35918,9 @@
         <Det_Air>5.0</Det_Air>
         <Det_Naval>4.0</Det_Naval>
         <Det_Rail>3.0</Det_Rail>
-        <WpnOrHpIdx_0>415</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>415</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>415</WpnOrHpIdx_2>
+        <WpnOrHpIdx_0>909</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>909</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>909</WpnOrHpIdx_2>
         <WpnOrHpIdx_3>0</WpnOrHpIdx_3>
         <WpnCount_0>2</WpnCount_0>
         <WpnCount_1>2</WpnCount_1>
@@ -35942,7 +35942,7 @@
         <CtIdx>5372</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>149504</Flags>
-        <Name>HQ-16 RDR</Name>
+        <Name>CSA-16 FCR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -35954,7 +35954,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>98</RadarIdx>
+        <RadarIdx>132</RadarIdx>
         <NumberOfCrew>6</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -36008,7 +36008,7 @@
         <CtIdx>5373</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>IBIS-150</Name>
+        <Name>CSA-16 TAR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36020,7 +36020,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>119</RadarIdx>
+        <RadarIdx>133</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -36074,7 +36074,7 @@
         <CtIdx>5375</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1181696</Flags>
-        <Name>HQ-9 (CH-SA-9)</Name>
+        <Name>CSA-9 (HQ-9)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36124,10 +36124,10 @@
         <Det_Air>5.0</Det_Air>
         <Det_Naval>4.0</Det_Naval>
         <Det_Rail>3.0</Det_Rail>
-        <WpnOrHpIdx_0>857</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>857</WpnOrHpIdx_1>
-        <WpnOrHpIdx_2>857</WpnOrHpIdx_2>
-        <WpnOrHpIdx_3>857</WpnOrHpIdx_3>
+        <WpnOrHpIdx_0>910</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>910</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>910</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>910</WpnOrHpIdx_3>
         <WpnCount_0>1</WpnCount_0>
         <WpnCount_1>1</WpnCount_1>
         <WpnCount_2>1</WpnCount_2>
@@ -36148,7 +36148,7 @@
         <CtIdx>5376</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>HT-233</Name>
+        <Name>CSA-9 FCR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36160,7 +36160,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>127</RadarIdx>
+        <RadarIdx>134</RadarIdx>
         <NumberOfCrew>6</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -36214,7 +36214,7 @@
         <CtIdx>5377</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>149504</Flags>
-        <Name>Type 305B</Name>
+        <Name>CSA-9/12 EWR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36226,7 +36226,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>128</RadarIdx>
+        <RadarIdx>135</RadarIdx>
         <NumberOfCrew>4</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -36280,7 +36280,7 @@
         <CtIdx>5378</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>Type 120</Name>
+        <Name>CSA-9 TAR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36292,7 +36292,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>126</RadarIdx>
+        <RadarIdx>136</RadarIdx>
         <NumberOfCrew>4</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>
@@ -36346,7 +36346,7 @@
         <CtIdx>5380</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1181696</Flags>
-        <Name>HQ-12 (CH-SA-12)</Name>
+        <Name>CSA-12 (HQ-12)</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36368,8 +36368,8 @@
         <Hit_Foot>0</Hit_Foot>
         <Hit_Wheeled>0</Hit_Wheeled>
         <Hit_Tracked>0</Hit_Tracked>
-        <Hit_LowAir>12</Hit_LowAir>
-        <Hit_Air>12</Hit_Air>
+        <Hit_LowAir>15</Hit_LowAir>
+        <Hit_Air>15</Hit_Air>
         <Hit_Naval>0</Hit_Naval>
         <Hit_Rail>0</Hit_Rail>
         <Str_NoMove>0</Str_NoMove>
@@ -36396,8 +36396,8 @@
         <Det_Air>9.0</Det_Air>
         <Det_Naval>7.0</Det_Naval>
         <Det_Rail>5.0</Det_Rail>
-        <WpnOrHpIdx_0>419</WpnOrHpIdx_0>
-        <WpnOrHpIdx_1>419</WpnOrHpIdx_1>
+        <WpnOrHpIdx_0>911</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>911</WpnOrHpIdx_1>
         <WpnCount_0>2</WpnCount_0>
         <WpnCount_1>2</WpnCount_1>
         <Dam_None>100</Dam_None>
@@ -36416,7 +36416,7 @@
         <CtIdx>5381</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1198080</Flags>
-        <Name>H-200</Name>
+        <Name>CSA-12 FCR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36428,7 +36428,7 @@
         <MinAlt>0</MinAlt>
         <CruiseAlt>200</CruiseAlt>
         <MaxSpeed>60</MaxSpeed>
-        <RadarIdx>41</RadarIdx>
+        <RadarIdx>137</RadarIdx>
         <NumberOfCrew>3</NumberOfCrew>
         <RackFlags>0</RackFlags>
         <VisibleFlags>0</VisibleFlags>

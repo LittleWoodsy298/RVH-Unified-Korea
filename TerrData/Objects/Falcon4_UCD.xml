@@ -53531,6 +53531,7 @@
         <ElementCount_4>1</ElementCount_4>
         <ElementCount_5>2</ElementCount_5>
         <ElementCount_6>1</ElementCount_6>
+        <ElementCount_7>2</ElementCount_7>
         <VehicleCtIdx_0>5371</VehicleCtIdx_0>
         <VehicleCtIdx_1>5371</VehicleCtIdx_1>
         <VehicleCtIdx_2>5372</VehicleCtIdx_2>
@@ -53538,6 +53539,7 @@
         <VehicleCtIdx_4>741</VehicleCtIdx_4>
         <VehicleCtIdx_5>707</VehicleCtIdx_5>
         <VehicleCtIdx_6>708</VehicleCtIdx_6>
+        <VehicleCtIdx_7>5365</VehicleCtIdx_7>
         <ElementFlags_2>1</ElementFlags_2>
         <ElementFlags_3>8</ElementFlags_3>
         <ElementFlags_4>48</ElementFlags_4>
@@ -53611,6 +53613,7 @@
         <ElementCount_5>3</ElementCount_5>
         <ElementCount_6>1</ElementCount_6>
         <ElementCount_7>1</ElementCount_7>
+        <ElementCount_8>2</ElementCount_8>
         <VehicleCtIdx_0>5375</VehicleCtIdx_0>
         <VehicleCtIdx_1>5375</VehicleCtIdx_1>
         <VehicleCtIdx_2>5376</VehicleCtIdx_2>
@@ -53619,6 +53622,7 @@
         <VehicleCtIdx_5>707</VehicleCtIdx_5>
         <VehicleCtIdx_6>5377</VehicleCtIdx_6>
         <VehicleCtIdx_7>5378</VehicleCtIdx_7>
+        <VehicleCtIdx_8>5365</VehicleCtIdx_8>
         <ElementFlags_2>19</ElementFlags_2>
         <ElementFlags_3>48</ElementFlags_3>
         <ElementFlags_4>64</ElementFlags_4>
@@ -53679,7 +53683,7 @@
         <Dam_Chemical>36</Dam_Chemical>
         <Dam_Nuclear>57</Dam_Nuclear>
         <Dam_Other>0</Dam_Other>
-        <RadarVehicle>3</RadarVehicle>
+        <RadarVehicle>2</RadarVehicle>
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10019</UnitIcon>
     </UCD>
@@ -53692,6 +53696,7 @@
         <ElementCount_4>3</ElementCount_4>
         <ElementCount_5>1</ElementCount_5>
         <ElementCount_6>1</ElementCount_6>
+        <ElementCount_7>2</ElementCount_7>
         <VehicleCtIdx_0>5380</VehicleCtIdx_0>
         <VehicleCtIdx_1>5380</VehicleCtIdx_1>
         <VehicleCtIdx_2>5380</VehicleCtIdx_2>
@@ -53699,6 +53704,7 @@
         <VehicleCtIdx_4>707</VehicleCtIdx_4>
         <VehicleCtIdx_5>5239</VehicleCtIdx_5>
         <VehicleCtIdx_6>5377</VehicleCtIdx_6>
+        <VehicleCtIdx_7>5365</VehicleCtIdx_7>
         <ElementFlags_3>1</ElementFlags_3>
         <ElementFlags_5>48</ElementFlags_5>
         <ElementFlags_6>8</ElementFlags_6>
@@ -53717,8 +53723,8 @@
         <Hit_Foot>30</Hit_Foot>
         <Hit_Wheeled>10</Hit_Wheeled>
         <Hit_Tracked>10</Hit_Tracked>
-        <Hit_LowAir>12</Hit_LowAir>
-        <Hit_Air>12</Hit_Air>
+        <Hit_LowAir>15</Hit_LowAir>
+        <Hit_Air>15</Hit_Air>
         <Hit_Naval>0</Hit_Naval>
         <Hit_Rail>10</Hit_Rail>
         <Str_NoMove>26</Str_NoMove>

@@ -2470,4 +2470,175 @@
         <ChaffChance>10.0</ChaffChance>
         <Flags>1</Flags>
     </RCD>
+    <RCD Num="130">
+        <Name>CSA-15 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>20</RwrSymbol>
+        <RadarDatIdx>130</RadarDatIdx>
+        <HighAltLethality>0.45</HighAltLethality>
+        <LowAltLethality>0.75</LowAltLethality>
+        <DetectionRange>16.0</DetectionRange>
+        <BeamWidth>3.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.300</LookDownPenalty>
+        <JammingPenalty>0.800</JammingPenalty>
+        <NotchPenalty>0.650</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>20.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="131">
+        <Name>CSA-6 FCR</Name>
+        <RwrSound>200</RwrSound>
+        <RwrSymbol>11</RwrSymbol>
+        <RadarDatIdx>131</RadarDatIdx>
+        <HighAltLethality>0.40</HighAltLethality>
+        <LowAltLethality>0.30</LowAltLethality>
+        <DetectionRange>15.0</DetectionRange>
+        <BeamWidth>1.1</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.350</JammingPenalty>
+        <NotchPenalty>0.900</NotchPenalty>
+        <NotchSpeed>23.7</NotchSpeed>
+        <ChaffChance>25.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="132">
+        <Name>CSA-16 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>117</RwrSymbol>
+        <RadarDatIdx>132</RadarDatIdx>
+        <HighAltLethality>0.68</HighAltLethality>
+        <LowAltLethality>0.58</LowAltLethality>
+        <DetectionRange>43.0</DetectionRange>
+        <BeamWidth>6.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>75.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.700</JammingPenalty>
+        <NotchPenalty>0.600</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>1.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="133">
+        <Name>CSA-16 TAR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>68</RwrSymbol>
+        <RadarDatIdx>133</RadarDatIdx>
+        <HighAltLethality>0.17</HighAltLethality>
+        <LowAltLethality>0.17</LowAltLethality>
+        <DetectionRange>86.0</DetectionRange>
+        <BeamWidth>1.8</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>60.0</SweepRate>
+        <CoastTime>8.0</CoastTime>
+        <LookDownPenalty>0.600</LookDownPenalty>
+        <JammingPenalty>0.600</JammingPenalty>
+        <NotchPenalty>0.600</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>5.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="134">
+        <Name>CSA-9 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>156</RwrSymbol>
+        <RadarDatIdx>134</RadarDatIdx>
+        <HighAltLethality>0.95</HighAltLethality>
+        <LowAltLethality>0.35</LowAltLethality>
+        <DetectionRange>200.0</DetectionRange>
+        <BeamWidth>1.2</BeamWidth>
+        <ScanWidth>120.0</ScanWidth>
+        <SweepRate>60.0</SweepRate>
+        <CoastTime>5.0</CoastTime>
+        <LookDownPenalty>0.400</LookDownPenalty>
+        <JammingPenalty>0.500</JammingPenalty>
+        <NotchPenalty>0.300</NotchPenalty>
+        <NotchSpeed>60.0</NotchSpeed>
+        <ChaffChance>10.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="135">
+        <Name>CSA-9/12 EWR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>88</RwrSymbol>
+        <RadarDatIdx>135</RadarDatIdx>
+        <HighAltLethality>0.90</HighAltLethality>
+        <LowAltLethality>0.40</LowAltLethality>
+        <DetectionRange>400.3</DetectionRange>
+        <BeamWidth>2.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>15.0</SweepRate>
+        <CoastTime>15.0</CoastTime>
+        <LookDownPenalty>0.400</LookDownPenalty>
+        <JammingPenalty>0.400</JammingPenalty>
+        <NotchPenalty>0.200</NotchPenalty>
+        <NotchSpeed>80.0</NotchSpeed>
+        <ChaffChance>15.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="136">
+        <Name>CSA-9 TAR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>88</RwrSymbol>
+        <RadarDatIdx>136</RadarDatIdx>
+        <HighAltLethality>0.10</HighAltLethality>
+        <LowAltLethality>0.05</LowAltLethality>
+        <DetectionRange>19.8</DetectionRange>
+        <BeamWidth>3.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>10.0</SweepRate>
+        <CoastTime>10.0</CoastTime>
+        <LookDownPenalty>0.200</LookDownPenalty>
+        <JammingPenalty>0.700</JammingPenalty>
+        <NotchPenalty>0.100</NotchPenalty>
+        <NotchSpeed>30.0</NotchSpeed>
+        <ChaffChance>20.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="137">
+        <Name>CSA-12 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>111</RwrSymbol>
+        <RadarDatIdx>137</RadarDatIdx>
+        <HighAltLethality>0.76</HighAltLethality>
+        <LowAltLethality>0.56</LowAltLethality>
+        <DetectionRange>48.6</DetectionRange>
+        <BeamWidth>20.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>90.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.150</JammingPenalty>
+        <NotchPenalty>0.280</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>26.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="138">
+        <Name>LD-2000 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>22</RwrSymbol>
+        <RadarDatIdx>138</RadarDatIdx>
+        <HighAltLethality>0.35</HighAltLethality>
+        <LowAltLethality>0.55</LowAltLethality>
+        <DetectionRange>10.0</DetectionRange>
+        <BeamWidth>2.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.550</JammingPenalty>
+        <NotchPenalty>0.900</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>30.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
 </RCDRecords>

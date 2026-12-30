@@ -209,4 +209,12 @@ all_flights {
     ew_channel: 86
     team: 2
   }
+  flights {
+    flight_number: 1231
+    stn_number: 2406
+    f2f_channel: 86
+    mission_channel: 26
+    ew_channel: -1
+    team: 2
+  }
 }

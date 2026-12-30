@@ -510,7 +510,6 @@
 /Sim/Misdata/MICA_EM.dat
 /Sim/Misdata/MICA_IR.dat
 /Sim/Misdata/Mistral.dat
-/Sim/Misdata/MisTypes.lst
 /Sim/Misdata/MM38.dat
 /Sim/Misdata/Nike.dat
 /Sim/Misdata/Patriot.dat
@@ -697,7 +696,6 @@
 /Sim/Radar/Pat_Hand.dat
 /Sim/Radar/PNA-D_Rubin.dat
 /Sim/Radar/PS_37.dat
-/Sim/Radar/RadTypes.lst
 /Sim/Radar/RBE2.dat
 /Sim/Radar/RDI.dat
 /Sim/Radar/RDY.dat
@@ -839,9 +837,7 @@
 /TerrData/Objects/Falcon4_ICD.xml
 /TerrData/Objects/Falcon4_RKT.xml
 /TerrData/Objects/Falcon4_RWD.xml
-/TerrData/Objects/Falcon4_SWD.xml
 /TerrData/Objects/Falcon4_VSD.xml
-/TerrData/Objects/Falcon4_WCD.xml
 /TerrData/Objects/PaletteBank.dat
 /TerrData/Objects/Rack.dat
 /TerrData/Objects/Models/Shared_Airbase_Materials/Signs_Emissive.dds
