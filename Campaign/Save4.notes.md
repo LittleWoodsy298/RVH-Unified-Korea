@@ -786,6 +786,7 @@ Attack helicopter squadrons are on the to-do list, with no number or base chosen
 - [ ] Check the squadron waves in BMS: the 6 ROK and 12 PRC squadrons arrive on time and can fly, and the four new PRC squadrons at Taoxian and Liaoyang fly from the start.
 - [ ] Check the numbers of the new PRC squadrons marked with a star.
 - [ ] Add the PRC amphibious forces.
+- [ ] Slightly rework the timing of the amphibious operation. Which timings, and by how much, is still to be decided.
 - [ ] Write the reinforcement triggers, for both sides: the PRC 65th Group Army (24 battalions) and the ROK reserves, including the 7th Corps and the units held back.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, which the reinforcement triggers need. Then place the other 64 ROK reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
