@@ -448,6 +448,11 @@ To check in game:
 
 ## To do
 
+- [ ] Add local PRC air defenses for the Yalu bridges.
+- [ ] Add attack helicopter squadrons to the PRC, as required.
+- [ ] Add engineer battalions near airfields, for both sides.
+- [ ] Check the combat engineer and supply battalions, for both sides.
+- [ ] Update the objectives, for both sides.
 - [ ] Work out how to call `#ACTIVATE_UNITS`, then write the reserve triggers and place the other 64 reserve battalions.
 - [ ] Look into parking at Yingkou, and at any other airbase with a limited number of spots. If aircraft jam in game, move a squadron. By a count of the parking points in the database, the tight PRC bases are:
 
