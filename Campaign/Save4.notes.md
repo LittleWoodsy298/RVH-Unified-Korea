@@ -504,7 +504,7 @@ The 65th's reserves are placed so that they use three highways:
 How it is set up:
 
 - **Attack orders:** the 116th, 202nd, 40th, 119th, 47th and 68th have capture orders. 16 of their battalions have a road route with a waypoint about every 3 km. Battalions of these brigades without a route hold their positions, mostly as flank guards.
-- **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up.
+- **Everyone else** has reserve orders and an objective close by, with no route, so BMS decides when they move up. Eight of them later got fixed orders. See "Campaign objectives".
 - **Reserves:** marked inactive with arrival number 9999, like the ROK 7th Corps, so they won't arrive on their own. The trigger still has to be written. The suggestion is to release them when Chongju falls.
 - **Order numbers** (1 capture, 0 reserve, 6 defend) come from the older FreeFalcon source and haven't been confirmed in BMS 4.38.
 - **Unit numbers:** the 1st, 39th, 40th and 64th Armored, 47th and 49th Infantry, 114th, 120th and 188th Mech and all the 65th's brigades are stand-ins or couldn't be confirmed as 2016 brigades of these armies. The engineers' numbers are placeholders.
@@ -588,7 +588,7 @@ What changed in `Save4.cam`. **Not run in BMS yet.**
 | 13th Mechanized | Sukch'on (350,615) |
 | 14th Artillery | P'yong-ni (345,619) |
 
-BMS still picks its orders, so it may be sent elsewhere. In a rough model of the first orders, that happened in about 1 run in 20 from here, and in about 3 in 4 from its old positions near Gaecheon with Sinhwa-ri still a target. It isn't marked as scripted, because in the old source a scripted reserve would fall back as the front got close.
+In the fourth playtest, BMS sent it to the landing. It now has a scripted order to defend Anju, so BMS shouldn't move it elsewhere. The 30th Mechanized Division's third brigade has Sinanju instead of Anju, so that the two don't share a town.
 
 **Third playtest, 30 December 2026, saved at 08:23 on day 1.** It had the first set of changes in this section, but not the 1st Armored Brigade, the off-road towns or the 34 towns above. The PRC stayed on its full offensive, and most of its brigades attacked along the coast. The towns left in the northeast still drew brigades away:
 
@@ -626,8 +626,27 @@ What the playtests show about these orders:
 
 - **BMS changes most of them within hours.** By 02:54 on day 1 of the second playtest, nearly every PRC brigade had a new target. Reserve orders never hold a brigade in place.
 - **Defend and capture orders last longest at the front.** In the north, defend orders mostly survived for towns within about three objective links of enemy land, unless two brigades shared the town. The orders for Sonch'on, Kwaksan and Chongju, further back, were all replaced. Sonch'on and Chongju are still too far back, so expect the 116th, 28th, 29th and 30th to get new targets.
-- **Scripted orders lasted.** All five brigades at the landing still had their original orders at 08:23 in the third playtest. The rest aren't scripted: in the old source, a scripted defender whose town falls becomes a reserve and keeps falling back, and a scripted attacker stops at its first town.
-- **An attack doubles up.** In a full offensive, BMS also sent PRC brigades to airbases, factories and villages around a town, such as Taechon Airbase, Onchon Airbase and Kilsang-ni near Panghyon. It did this for 11 PRC brigades by 08:23 in the third playtest. Four went to the northeast. Three of those places belonged to a town that was still a target then. All those towns now have priority 0.
+- **Scripted orders lasted.** All five brigades at the landing still had their original orders at 08:23 in the third playtest. They still had them at 11:19 in the fourth, even for towns the ROK already held and the front had left behind. The old source says BMS would replace those orders, so BMS 4.38.2 seems to differ.
+- **An attack spills over.** In a full offensive, BMS gives each town near the front to one PRC brigade. Brigades left over get any other ROK objective near the front: airbases, factories, villages and bridges, even at priority 0. In the fourth playtest, eight follow-on brigades went northeast or into the hills this way.
+
+**Fixed orders for the PRC's follow-on brigades.** Those eight now have scripted orders to capture a town on the way to Pyongyang, like the brigades at the landing. **Not run in BMS yet.** They won't pick a new target after that, so the other PRC brigades have to carry the attack on to Pyongyang.
+
+| Brigade | Target |
+|---|---|
+| 40th Armored | T'aech'on |
+| 3rd Armored | Chongju |
+| 64th Armored | Pakchon |
+| 118th Motorized | Yongbyon |
+| 6th Armored | Anju |
+| 191st Mechanized | Gaecheon |
+| 112th Mechanized | Sukch'on |
+| 113th Mechanized | Sunch'on |
+
+**Why not placeholder brigades?** Karsten suggested one-battalion brigades in a far corner, each holding one of the leftover towns. From the old source and the playtests, they wouldn't work here:
+
+- A brigade only keeps a defend order while its side holds the town. The landing towns start under the PRC, so the placeholders would lose their orders in the first hours, before the towns are retaken.
+- For an attacker, fewer free towns means more brigades left over, so more would go northeast.
+- A placeholder that loses its town becomes a normal brigade, and could be sent anywhere it can reach by road.
 - **Retaken landing towns drew brigades south.** In the fourth playtest, saved at 11:19 on day 1, seven ROK brigades had been sent to retaken landing towns: the 30th and 71st Infantry, 72nd Infantry, 90th Mechanized, 1st Armored, the 30th Mechanized Division's third brigade and the 2nd Infantry. Those towns had priority 16. Four towns near the front with priority 15 drew no ROK brigades, so the 13 landing towns are now at 15 as well. **Not run in BMS yet.** Kwail can still draw one brigade.
 
 To check in game:
@@ -638,7 +657,8 @@ To check in game:
 - [ ] The PRC 202nd attacks Pansa-ri, the 119th Panghyon and the 40th Armored T'aech'on.
 - [ ] The five brigades still attack the landing, now that their target towns have priority 15.
 - [ ] After Onch'on and Samch'on are retaken, no brigades leave the northern line for them.
-- [ ] The 1st Armored Brigade stays behind Anju, and defends the town when the PRC gets close.
+- [ ] The 1st Armored Brigade moves up to Anju and defends it.
+- [ ] The eight PRC brigades with fixed orders drive down the coast and inland roads, and none go northeast.
 - [ ] No brigades run northeast along the Yalu, apart from up to one PRC brigade each at Manp'o and Hyesan.
 - [ ] The PRC attacks toward Kwaksan, T'aech'on and Anju.
 - [ ] The five brigades attack the landing and stay there. They won't go on to the next town by themselves.
