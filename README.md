@@ -24,8 +24,6 @@ New files show up by themselves. Autosaves are always left out.
 
 ## Threat guide: PRC air defences
 
-Laid out like the charts in `BMS-Threat-Guide.pdf`. Used in Yalu Fire 2016. The CSA-1 (HQ-2) and CSA-4 (HQ-7) are also in Yalu Fire '92.
-
 | SAM | RWR SA / FC | HARM SA / FC | ALIC SA / FC | SA / EWR | Tracking | Min Rng / Alt | Typical Engagement | Max Range / Alt | ECM | CM |
 |---|---|---|---|---|---|---|---|---|---|---|
 | CSA-1 | S / **2** | 2A / 2T | 402 / 202 | CSA-1 TAR | CSA-1 FCR | 2.7nm / 964ft | 16nm / 73,000ft | 38nm / 198,000ft | 12nm | Med |
