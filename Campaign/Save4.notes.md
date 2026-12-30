@@ -1,5 +1,13 @@
 # Emerald Taeryong 2016: open notes
 
+**Campaign names:** the campaigns were renamed on 30 December 2026. This page still uses the old names, so read Emerald Taeryong as Taegeukgi Spirit, and so on:
+
+| Files | Old name | New name |
+|---|---|---|
+| `Save0`, `Save1` | Scarlet Yalu | Yalu Fire |
+| `Save2`, `Save3` | Sapphire Nakdong | Iron Dagger |
+| `Save4`, `Save5` | Emerald Taeryong | Taegeukgi Spirit |
+
 BMS doesn't use this file. It records the PRC air and naval forces in `Save4.cam`, how they differ from their source, how the naval forces move, and what still needs work.
 
 ## To revisit: PRC air units

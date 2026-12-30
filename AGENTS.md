@@ -14,6 +14,14 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 | `Save2`, `Save3` | Iron Dagger 2016, '92 | Korea is unified under the DPRK. The US and Japan counter-invade from the sea. | US beachheads at Pohang and Geoje/Tongyeong. US, JASDF and DPRK units placed (238 and 235, counting the later landings), with squadrons at Hiroshima, Iwami and Tsushima as well as Iwakuni and Yamaguchi-Ube. DPRK combat squadrons start about 16% under strength, for losses in taking the South. The DPRK squadrons based in the South fly from the start, and those in the North join at +12, +24 and +48 hours. All US and Japanese squadrons start active, on purpose, except the two US Army helicopter squadrons below. A carrier group (stock CVN-70) sits off Pohang at 790,250 with all its squadrons active from the start. The 2016 air wing is based on CVW-2: VFA-34 (F/A-18C), VFA-2 (F/A-18F), VFA-192 and VFA-137 (F/A-18E), VAQ-136 (EA-18G) and VAW-113 (E-2C). The '92 one is based on CVW-5: VFA-195 and VFA-192 (F/A-18C), VF-154 and VF-21 (F-14A), VA-115 (A-6E), VAQ-136 (EA-6B) and VAW-115 (E-2C), with no weapons from after '92. Some of the stock escorts are newer than '92. The Harriers are on the Wasp at 745,220. Eight more US brigades land at +6 hours (both beaches), then one at +24, +48, +72, +96, +120 and +144, taking turns between the west beach and Pohang. They have no light infantry, because it can't be seen through a targeting pod. Iwakuni also has EA-6Bs and F-15Es: VMAQ-3 and the 391st FS in 2016, VMAQ-4 and the 90th FS in '92. US Army AH-64s and UH-60Ls (1-227th and 2-227th AVN) join at Pohang airbase at +24 hours. The DPRK has 12 Mi-24s at Gumi highway strip, with a made-up regiment number. Bullseye is at Daegu. This includes Japanese air defences, with a Hawk at each of the three extra bases, and a thinly spread DPRK army and air defence network. 2016 also has mobile SA-8s and SA-6s and one KN-06, all three on purpose for gameplay; '92 has mobile ZSU-23-4 batteries instead. Triggers written. |
 | `Save4`, `Save5` | **Taegeukgi Spirit 2016, '92** | Korea reunited peacefully under the ROK. Rising tensions have prompted a PRC invasion. | **Yours.** Ownership, relations, banners and a one-line description are done. No units, blank triggers. |
 
+**Old and new names:** the campaigns were renamed on 30 December 2026. Branch names, older commits and some notes still use the old names.
+
+| Files | Old name | New name |
+|---|---|---|
+| `Save0`, `Save1` | Scarlet Yalu | Yalu Fire |
+| `Save2`, `Save3` | Sapphire Nakdong | Iron Dagger |
+| `Save4`, `Save5` | Emerald Taeryong | Taegeukgi Spirit |
+
 ## What's yours, and what's shared
 
 **Yours to change, in the `emerald-taeryong` branch:** `Save4.*`, `Save5.*`, `MissionData_04.xml` and `MissionData_05.xml`, all in `Campaign`.
