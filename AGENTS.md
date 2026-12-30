@@ -181,7 +181,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **`RadarVehicle`** in a battalion's `Falcon4_UCD.xml` record is the vehicle slot (counting from 0) of its guidance radar. The CSA-9 (battalion record 646) was copied from the stock SA-20 with 3, its command post, which has no radar. It's now 2, the `CSA-9 FCR`. The CSA-9 hadn't fired in any test recording before this, though most were flown out of its reach. After the change it fired in the first test that gave it a clear shot, at 79 and 76 nm against a jet at 20,000 ft. The stock SA-20 (record 618) still has 3 and is left alone on purpose.
 - **Battalions in the TE editor** are listed by side in `Campaign/TeUnits.lst` (side, subtype, specific). Side 1 is the PRC. A new battalion needs a line there.
 - **Airbases** are several objectives stacked in the same spot. When a base changes hands, change every part of it.
-- **Delayed units:** a unit arrives later if it has the inactive flag (`0x20000` in the int32 at `0x27`) and a delay in hours (uint16 at `0x46`). A squadron needs the same flag in its menu row (int32 at `108`). A brigade and all of its battalions need the same flag and delay. In the old open-source Falcon code, a unit only arrives if its own team holds the nearest objective, so a landing should wait while its beach is in enemy hands. BMS may differ. Never delay a campaign's default squadron (object id at `0x83E` in `cmp`), and keep at least one squadron of each fighter and attack type active from the start.
+- **Delayed units:** a unit arrives later if it has the inactive flag (`0x20000` in the int32 at `0x27`) and a delay in hours (uint16 at `0x46`). A squadron needs the same flag in its menu row (int32 at `108`). A brigade and all of its battalions need the same flag and delay. In the old open-source Falcon code, a unit only arrives if its own team holds the nearest objective, so a landing should wait while its beach is in enemy hands. BMS may differ. In a `Save4` playtest, ground units set to 24 hours and squadrons set to 12 and 24 hours all arrived on time. Never delay a campaign's default squadron (object id at `0x83E` in `cmp`), and keep at least one squadron of each fighter and attack type active from the start.
 - **Squadrons sharing a base** need the same position in their menu rows (floats at `0` and `4` in `cmp`). A squadron placed about 900 m from the others made Jungwon show up twice in the campaign menu. When you add or move a squadron, copy the position from one already at that base.
 - **First owner:** for occupied land, change the owner but leave "first owner" as it was.
 - **Flight altitudes** come from `MissionData_0N.xml`, one per campaign. All six started with the same settings.
@@ -192,13 +192,15 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 
 **Why it matters:** in a Taegeukgi Spirit 2016 playtest on 30 December 2026, brigades on both sides ran northeast along the Yalu instead of fighting for Pyongyang. `Save0` to `Save3` and `Save5` have the same setup: all 857 towns and cities on the map are above 15.
 
-**How BMS picks targets.** This comes from the old open-source Falcon code. The playtest saves fit it, but BMS may differ.
+**How BMS picks targets.** This comes from the old open-source Falcon code and five playtests of `Save4`. BMS may differ in places we haven't seen.
 - Cities and towns are the main targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
 - BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
 - **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this, and scripted orders for deep targets don't either (below). Starting with fewer attackers and letting the rest arrive later might, but we haven't tried it.
 - Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
 - `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
 - A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
+- **A side that isn't on a full offensive** may send two brigades to the same town near the front: one to defend it and one to secure it.
+- **Initiative** decides whether a side goes on a full offensive. In the old code, BMS moves it every hour toward the balance of active ground vehicles, aircraft and losses, so starting values and `#SHIFT_INITIATIVE` fade within hours. The saves fit that. In `Save4`, we also set the PRC's ground action in `tea` to a full offensive until hour 25, and it held in three playtests. "How BMS sets initiative" in `Campaign/Save4.notes.md` has the numbers.
 
 **What to do**
 1. Decide where each side should fight, and list the towns near the front there.
@@ -214,15 +216,43 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 - **Starting orders don't last unless the town fits the order.** From the old code and three playtests: a defend or capture order needs a town within about three objective links of enemy land, and a reserve order needs one further back. Otherwise BMS replaces the order within hours. BMS gives reserves new orders whenever it needs a brigade, so a reserve order doesn't hold a brigade in place.
 - **Look for stranded towns.** A town behind enemy lines still counts as a target and pulls a brigade across the front. P'ihyon did this in `Save4`. Set it to 0, or put a unit there.
 - **Retaken towns become targets to defend.** In `Save4`, six ROK brigades were pulled away from the north and Pyongyang to retaken landing towns, five of them at priority 16. Towns at 15 near the front drew none, so we lowered the landing towns to 15. In the next playtest, only one extra battalion ended up there, instead of six brigades.
-- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it and mostly stayed. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades don't get a new target by themselves. BMS doesn't count their town as covered either, so it may send a second brigade there.
+- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it. A day later, three of the six were still there, and the other three had fallen back to a town further from the front. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades don't get a new target by themselves. BMS doesn't count their town as covered either, so it may send a second brigade there.
 - **Placeholder brigades can cover a city you can't lower.** This is for cities above 80 near the front that you don't want fought over. BMS may send each one a brigade to defend it and another to secure it, so it takes two: small, not scripted, placed far away, with orders 6 (defend) and 2 (secure) for that city. The city must belong to their side and be within about three objective links of the front (two for secure), or BMS replaces the orders. They don't help with towns that change hands, or with the spillover of an attack. `Save4` has four for Manp'o and Hyesan. In a 24-hour playtest they kept their orders, and no other brigade was sent to either city.
+- **A target doesn't have to be a town.** A scripted brigade took a port in `Save4`. Check the objective links first: a place next door on the map may only be reachable by a long way round.
+- **A brigade that loses its town gets a new one,** which can be far away. The longer the campaign runs, the less the starting orders matter, so shape the target list and not only the orders.
 - **Priority doesn't set routes.** Brigades take the cheapest links between objectives. Hills slow them down but don't stop them.
 - **Lowering other objectives, such as bridges and factories, doesn't stop brigades.** Air missions may ignore them once they're lowered.
 - **Played saves don't store priorities.** In the old code, BMS reads them from the campaign file instead, so a change should reach saves too. Orders already given are kept in the save, so start a new campaign for a clean test.
 
+**After a playtest, check the orders in the save.** Units in a played save have the same layout as in the campaign file. For each brigade, compare its order and target with the ones it started with, and look at who holds the target. That shows which town pulled a brigade away. An order is one byte (0 reserve, 1 capture, 2 secure, 6 defend, 7 support) at `0x4A` plus 18 bytes per waypoint, and the target's object id is an int32 three bytes after it. The waypoint count is a uint16 at `0x48`.
+
+**What this could mean for the other campaigns.** We read `Save0` to `Save3` and `Save5` but haven't changed them. These are things to check, not known problems.
+
+| Campaign | Check |
+|---|---|
+| All of them | All 857 towns are above 15, so any town near the front can draw a brigade, however remote. |
+| Yalu Fire | Each active brigade already has its own target, but all have reserve orders, so BMS will pick new ones early on. The front crosses the whole peninsula, so watch for brigades drawn into the mountains between the Pyongyang and Hamhung sides. |
+| Yalu Fire, later brigades | Brigades that arrive while every town near the front is taken may spill over into the hills. |
+| Iron Dagger | Towns the DPRK retakes near a beachhead can pull its brigades away from the other one. If both beachheads should be fought over, decide how many brigades each needs, and lower the towns around them that don't matter. |
+| Iron Dagger, garrisons | All brigades have reserve orders, so DPRK garrisons as far away as Gwangju, Seoul and Pyongyang can be sent to the beachheads. Reserve orders won't keep them home. |
+| Iron Dagger, landings | A landed brigade gets a new target soon after it arrives. A scripted order can hold it to a town close to its beach. |
+| Taegeukgi Spirit '92 | It has no ground units yet. Copy the priorities from `Save4` before placing them. |
+
 **Where it is stored:** in `obj`, one byte per objective. The byte at `0x2A` of the record gives a length, and the priority is at `0x2B` plus that length.
 
-**State:** used only in `Save4` so far. In the first playtest with it, fewer brigades ran northeast. With one town per brigade, most brigades kept to their sector. Landing towns at 15 stopped BMS from pulling brigades there. See the notes in `Campaign/Save4.notes.md`.
+**State:** used only in `Save4` so far.
+
+| Change | Result in playtests |
+|---|---|
+| Remote towns at 0 | Far fewer brigades ran northeast |
+| One town per brigade | Most brigades kept to their sector for the first hours |
+| Landing towns at 15 | One extra battalion went there, instead of six brigades |
+| Placeholder brigades | Worked for 24 hours |
+| Scripted orders for nearby targets | Worked |
+| Scripted orders for deep targets | Failed for seven of eight brigades |
+| Holding back part of the attackers | Not tried yet |
+
+Details are in `Campaign/Save4.notes.md`.
 
 ## Editing saves directly
 
