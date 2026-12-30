@@ -128,7 +128,6 @@
 /Campaign/PHeader.db
 /Campaign/Pilot.db
 /Campaign/Poor.fmap
-/Campaign/Ppt.ini
 /Campaign/RadioMap.dat
 /Campaign/Related.db
 /Campaign/Results.db
@@ -143,7 +142,6 @@
 /Campaign/TacEng.db
 /Campaign/Task.gbd
 /Campaign/TeNavalUnits.lst
-/Campaign/TeUnits.lst
 /Campaign/Threat.b
 /Campaign/Threats.b
 /Campaign/VoiceRange.dat
@@ -839,7 +837,6 @@
 /TerrData/Objects/Falcon4_DDP.xml
 /TerrData/Objects/Falcon4_FCD.xml
 /TerrData/Objects/Falcon4_ICD.xml
-/TerrData/Objects/Falcon4_RCD.xml
 /TerrData/Objects/Falcon4_RKT.xml
 /TerrData/Objects/Falcon4_RWD.xml
 /TerrData/Objects/Falcon4_SWD.xml
@@ -6492,3 +6489,5 @@
 /TerrData/Objects/TerrainRelatedData/TLD_05776.TPB
 /TerrData/Objects/TerrainRelatedData/TLD_05941.TPB
 /TerrData/Objects/TerrainRelatedData/TLD_06155.TPB
+Campaign/tmp.frc
+Campaign/tmp.his
