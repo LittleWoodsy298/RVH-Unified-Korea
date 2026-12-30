@@ -16,6 +16,25 @@ The five playtests so far used earlier versions. The newest changes haven't been
 - Orders are the starting ones. BMS changes most of them within hours, except the scripted ones.
 - "For the" in an aircraft list means a stand-in for a type BMS doesn't have.
 
+## Maps
+
+These maps were drawn on 29 and 30 December 2026, while the campaign was being built. They're the latest ones we have. The PRC's northern battalions still stand where maps 1 to 4 show them, apart from the 65th Group Army on map 1 and one engineer battalion on map 2. Where a map and the text differ, the text is right.
+
+| Map | Shows | Changed since |
+|---|---|---|
+| [`Save4.map-prc-1-main-effort.jpg`](Save4.map-prc-1-main-effort.jpg) | The 39th and 40th Group Armies and their two axes, to Anju and Yongbyon (section 6) | The 3rd and 64th Armored and 191st Mechanized now arrive after 12 hours, and the 6th Armored after 24. The 65th's battalions moved: see map 2. |
+| [`Save4.map-prc-2-depth-and-reserves.jpg`](Save4.map-prc-2-depth-and-reserves.jpg) | The highways back to Shenyang, Haicheng and Zhuanghe, with the 38th and 65th Group Armies (section 6) | The units in white arrive after 48 hours, not by trigger. The 6th Armored, 112th and 113th arrive after 24 hours. One engineer battalion moved to Dandong Langtou Airbase. |
+| [`Save4.map-prc-3-kanggye-tonghua.jpg`](Save4.map-prc-3-kanggye-tonghua.jpg) | The 161st Division at Kanggye and Tonghua (section 6) | No PRC positions |
+| [`Save4.map-prc-4-hyesan-border-screen.jpg`](Save4.map-prc-4-hyesan-border-screen.jpg) | The 162nd Division at Hyesan, and the border screen (section 6) | No PRC positions |
+| [`Save4.map-prc-5-planned-26th-54th.jpg`](Save4.map-prc-5-planned-26th-54th.jpg) | **Planned, not built:** drafted positions for the 26th and 54th Group Armies (section 6) | Still on hold |
+| [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 PRC air defense battalions on the border, and the ROK's (section 5) | The ROK moves marked "suggested" have been made |
+| [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 8) | 21 trawlers and 2 merchant ships have moved since |
+
+- **"Nothing here is in the campaign file yet":** maps 1, 3 and 4 still say this, but their units have been placed since. Only the two group armies on map 5 are still missing.
+- **Division numbers:** maps 1, 3 and 4 were drawn before some numbers changed. The 391st, 392nd, 401st, 402nd, 381st, 382nd, 651st and 652nd are now the 139th, 239th, 140th, 240th, 138th, 238th, 165th and 166th.
+- **ROK units:** the blue boxes show the ROK before its reserves were held back.
+- **No map yet:** the landing (section 7) and the naval groups (section 8).
+
 ## 1. Objectives
 
 The PRC has crossed the Yalu and landed on the west coast. It attacks, and gives little or no priority to defense.
@@ -278,6 +297,8 @@ Their aircraft and bases are in section 3.
 
 11 battalions support the ground forces along the northern border. They are on or beside roads and hold in place. The distance was to the nearest active ROK battalion when they were placed.
 
+![Air defenses in the north](Save4.map-air-defenses-north.jpg)
+
 | Axis | System | Grid | Near | Behind the front |
 |---|---|---|---|---|
 | Sinuiju | HQ-17 | 259,672 | Ch'aryon'gwan | 13 km |
@@ -312,6 +333,16 @@ Their aircraft and bases are in section 3.
 - **Bridges:** five more engineer battalions stand around Dandong, three north of the Yalu and two south of it, to repair them. One of them is on Dandong Langtou Airbase. In the BMS road network, both axes depend on the bridges around Dandong and one bridge northwest of Sakchu.
 
 ### Disposition at the start
+
+![Main effort from the northwest](Save4.map-prc-1-main-effort.jpg)
+
+![Depth and reserves](Save4.map-prc-2-depth-and-reserves.jpg)
+
+![Kanggye and Tonghua](Save4.map-prc-3-kanggye-tonghua.jpg)
+
+![Hyesan and the border screen](Save4.map-prc-4-hyesan-border-screen.jpg)
+
+See "Maps" for what has changed since these were drawn.
 
 Each brigade's position is that of its central battalion. "Scripted" means BMS shouldn't replace the order.
 
@@ -390,6 +421,8 @@ On hold. Positions for two more group armies are drafted. Some of their brigade 
 |---|---|---|---|---|---|
 | 26th Group Army | 8th and 26th Armored, 58th, 138th and 199th Mech, 77th Motorized, 26th SP Artillery | 28 | 917 | Xiuyan to Fengcheng | Start, or +48 hours |
 | 54th Group Army | 11th and 54th Armored, 160th, 127th and 161st Mech, 162nd Motorized, 54th SP Artillery | 28 | 917 | Around Kuandian | +12 hours, or +72 hours |
+
+![Planned: 26th and 54th Group Armies](Save4.map-prc-5-planned-26th-54th.jpg)
 
 The 8th, 11th, 58th, 138th and 199th are now also in the plan for the follow-on landings (section 7), so one of the two lists has to change before both are built.
 
@@ -508,6 +541,12 @@ Two fleets that always sail together: **fleet A** is the vanguard and main force
 - **Tight spot:** fleet A has only 6 hours to load 175 vehicles before wave 2.
 
 No other naval reinforcements are planned.
+
+### Neutral shipping
+
+170 neutral merchant ships sail off both coasts, and 249 neutral Chinese trawlers fish in the Yellow Sea. Neither side should attack them, so identify a ship before firing. Some trawlers are near the PRC warships' route past Dalian. The U-ROK and PRC don't see these ships on the 2D map yet. Details are under "Neutral commercial shipping" in `Save4.notes.md`.
+
+![Neutral shipping and the fishing fleet](Save4.map-neutral-shipping.jpg)
 
 ## 9. Still to decide
 

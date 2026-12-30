@@ -10,6 +10,20 @@ The Unified ROK (U-ROK) side of `Save4.cam`, with its Japanese allies. The PRC's
 - Vehicle totals come from the unit types in the database, and count each foot squad as one vehicle.
 - Orders are the starting ones. BMS changes most of them within hours, except the scripted ones.
 
+## Maps
+
+The west map was redrawn from `Save4.cam` on 30 December 2026. The others date from 29 December, while the campaign was being built, and the campaign changed afterwards. Where a map and the text differ, the text is right.
+
+| Map | Shows | Changed since |
+|---|---|---|
+| [`Save4.map-rok-1-ground-west.jpg`](Save4.map-rok-1-ground-west.jpg) | Ground units from the Yalu to Seoul, their routes and arrival times, and the targets of the counterattack on the landing (section 6) | Nothing, it's current |
+| [`Save4.map-rok-2-ground-northeast.jpg`](Save4.map-rok-2-ground-northeast.jpg) | Ground units and routes from Kanggye to the east coast (section 6) | The 15th Division and 2nd Artillery are held back, and the 2nd Artillery moved to Wonsan. The 23rd Infantry's route stops at Hahwa-kol, south of Kanggye. |
+| [`Save4.map-rok-3-ground-south.jpg`](Save4.map-rok-3-ground-south.jpg) | III Corps' garrisons in the south (section 6) | Use it only for III Corps, whose positions here haven't changed. Most of those units are held back, except the token battalions. Many units around Seoul and Cheonan have moved. |
+| [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 air defense moves north, and the PRC's air defenses facing them (section 5) | The moves marked "suggested" have been made. The gaps they left at Seongnam and Gimpo were filled again. |
+| [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 7) | 21 trawlers and 2 merchant ships have moved since |
+
+The task numbers on the northeast map belong to an older task list, so go by the unit names.
+
 ## 1. Objectives
 
 Korea reunited peacefully under the ROK. The PRC has crossed the Yalu and landed on the west coast.
@@ -230,6 +244,8 @@ Every aircraft type keeps at least one squadron active from the start: the 105th
 
 11 battalions moved north to cover the ground forces up to the Chinese border:
 
+![Air defenses in the north](Save4.map-air-defenses-north.jpg)
+
 | Type | From | To | Grid |
 |---|---|---|---|
 | KM-SAM | Dongducheon South | Parwon-ni | 354,658 |
@@ -301,6 +317,14 @@ The 1st Armored Brigade holds the roads south of Anju:
 | 14th Artillery | P'yong-ni (345,619) |
 
 ### Disposition at the start
+
+![ROK ground units, west](Save4.map-rok-1-ground-west.jpg)
+
+![ROK ground units, northeast](Save4.map-rok-2-ground-northeast.jpg)
+
+![ROK ground units, south](Save4.map-rok-3-ground-south.jpg)
+
+See "Maps" for what has changed since these were drawn.
 
 Each brigade's position is that of its central battalion. "Scripted" means BMS shouldn't replace the order.
 
@@ -447,6 +471,12 @@ Ground strength over time, without air defense battalions:
 ## 7. Sea
 
 There are no ROK naval forces to deploy, and no naval reinforcements are planned. The west coast depends on aircraft, on the brigades around the landing, and on the 7th Brigade at Yonan and Capital Corps against more landings.
+
+### Neutral shipping
+
+170 neutral merchant ships sail off both coasts, and 249 neutral Chinese trawlers fish in the Yellow Sea. Neither side should attack them, so identify a ship before firing. Some trawlers are near the PRC warships' route past Dalian. The U-ROK and PRC don't see these ships on the 2D map yet. Details are under "Neutral commercial shipping" in `Save4.notes.md`.
+
+![Neutral shipping and the fishing fleet](Save4.map-neutral-shipping.jpg)
 
 ## 8. Still to decide
 
