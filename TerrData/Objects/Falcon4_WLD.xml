@@ -16017,4 +16017,115 @@
     <WLD Num="684">
         <Name>F-16CJ 5R Empty</Name>
     </WLD>
+    <WLD Num="685">
+        <Name>JH-7A 1/11 Empty</Name>
+    </WLD>
+    <WLD Num="686">
+        <Name>JH-7A 2/10</Name>
+        <WpnIdx_0>376</WpnIdx_0>
+        <WpnIdx_1>822</WpnIdx_1>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+    </WLD>
+    <WLD Num="687">
+        <Name>JH-7A 3/9</Name>
+        <WpnIdx_0>44</WpnIdx_0>
+        <WpnIdx_1>806</WpnIdx_1>
+        <WpnIdx_2>816</WpnIdx_2>
+        <WpnIdx_3>818</WpnIdx_3>
+        <WpnIdx_4>822</WpnIdx_4>
+        <WpnIdx_5>826</WpnIdx_5>
+        <WpnIdx_6>70</WpnIdx_6>
+        <WpnIdx_7>208</WpnIdx_7>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>4</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+        <WpnCount_5>1</WpnCount_5>
+        <WpnCount_6>1</WpnCount_6>
+        <WpnCount_7>1</WpnCount_7>
+    </WLD>
+    <WLD Num="688">
+        <Name>JH-7A 4/8</Name>
+        <WpnIdx_0>44</WpnIdx_0>
+        <WpnIdx_1>806</WpnIdx_1>
+        <WpnIdx_2>816</WpnIdx_2>
+        <WpnIdx_3>818</WpnIdx_3>
+        <WpnIdx_4>822</WpnIdx_4>
+        <WpnIdx_5>826</WpnIdx_5>
+        <WpnIdx_6>70</WpnIdx_6>
+        <WpnIdx_7>208</WpnIdx_7>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>4</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+        <WpnCount_5>1</WpnCount_5>
+        <WpnCount_6>1</WpnCount_6>
+        <WpnCount_7>1</WpnCount_7>
+    </WLD>
+    <WLD Num="689">
+        <Name>JH-7A 5</Name>
+        <WpnIdx_0>814</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="690">
+        <Name>JH-7A 6</Name>
+        <WpnIdx_0>70</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="691">
+        <Name>J-10A 1/9</Name>
+        <WpnIdx_0>376</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="692">
+        <Name>J-10A 2/8</Name>
+        <WpnIdx_0>45</WpnIdx_0>
+        <WpnIdx_1>376</WpnIdx_1>
+        <WpnIdx_2>806</WpnIdx_2>
+        <WpnIdx_3>816</WpnIdx_3>
+        <WpnIdx_4>818</WpnIdx_4>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+    </WLD>
+    <WLD Num="693">
+        <Name>J-10A 3/7</Name>
+        <WpnIdx_0>915</WpnIdx_0>
+        <WpnIdx_1>45</WpnIdx_1>
+        <WpnIdx_2>806</WpnIdx_2>
+        <WpnIdx_3>816</WpnIdx_3>
+        <WpnIdx_4>818</WpnIdx_4>
+        <WpnIdx_5>822</WpnIdx_5>
+        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
+        <WpnCount_3>1</WpnCount_3>
+        <WpnCount_4>1</WpnCount_4>
+        <WpnCount_5>1</WpnCount_5>
+    </WLD>
+    <WLD Num="694">
+        <Name>J-10A 4/6</Name>
+        <WpnIdx_0>816</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="695">
+        <Name>J-10A 5</Name>
+        <WpnIdx_0>916</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="696">
+        <Name>J-10A 5L</Name>
+        <WpnIdx_0>815</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
+    <WLD Num="697">
+        <Name>J-10A 5R</Name>
+        <WpnIdx_0>814</WpnIdx_0>
+        <WpnCount_0>1</WpnCount_0>
+    </WLD>
 </WLDRecords>

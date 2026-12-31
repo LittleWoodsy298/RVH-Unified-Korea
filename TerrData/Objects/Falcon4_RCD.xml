@@ -2736,4 +2736,42 @@
         <ChaffChance>24.0</ChaffChance>
         <Flags>0</Flags>
     </RCD>
+    <RCD Num="144">
+        <Name>JL-10A</Name>
+        <RwrSound>162</RwrSound>
+        <RwrSymbol>51</RwrSymbol>
+        <RadarDatIdx>144</RadarDatIdx>
+        <HighAltLethality>0.60</HighAltLethality>
+        <LowAltLethality>0.60</LowAltLethality>
+        <DetectionRange>35.2</DetectionRange>
+        <BeamWidth>4.6</BeamWidth>
+        <ScanWidth>120.0</ScanWidth>
+        <SweepRate>60.0</SweepRate>
+        <CoastTime>4.0</CoastTime>
+        <LookDownPenalty>0.600</LookDownPenalty>
+        <JammingPenalty>0.480</JammingPenalty>
+        <NotchPenalty>0.450</NotchPenalty>
+        <NotchSpeed>90.5</NotchSpeed>
+        <ChaffChance>20.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="145">
+        <Name>Type 1473</Name>
+        <RwrSound>162</RwrSound>
+        <RwrSymbol>110</RwrSymbol>
+        <RadarDatIdx>145</RadarDatIdx>
+        <HighAltLethality>0.60</HighAltLethality>
+        <LowAltLethality>0.60</LowAltLethality>
+        <DetectionRange>35.2</DetectionRange>
+        <BeamWidth>4.6</BeamWidth>
+        <ScanWidth>120.0</ScanWidth>
+        <SweepRate>60.0</SweepRate>
+        <CoastTime>4.0</CoastTime>
+        <LookDownPenalty>0.600</LookDownPenalty>
+        <JammingPenalty>0.480</JammingPenalty>
+        <NotchPenalty>0.450</NotchPenalty>
+        <NotchSpeed>90.5</NotchSpeed>
+        <ChaffChance>20.0</ChaffChance>
+        <Flags>1</Flags>
+    </RCD>
 </RCDRecords>

@@ -143,15 +143,15 @@ The ship mixes are eight unit types of our own in the shared database. They only
 
 | Group (object id) | `Falcon4_CT.xml` | `Falcon4_UCD.xml` | Team |
 |---|---|---|---|
-| Liaoning group (7101) | 5414 | 658 | PRC |
-| Barrier west and centre (7102, 7103) | 5415 | 659 | PRC |
+| Liaoning group (7101) | 5428 | 663 | PRC |
+| Barrier west and centre (7102, 7103) | 5429 | 664 | PRC |
 | Barrier east and northern blocking force (7104, 7105) | 5408, Woody's Type 054A pair | 655 | PRC |
-| Vanguard (7106) and reserve (7109), landing ships | 5417 | 661 | Fleet A, fleet B |
-| Main force 1 (7107) and 2 (7108), landing ships | 5418 | 662 | Fleet A, fleet B |
-| Vanguard escorts (8460) | 5416 | 660 | PRC |
-| Main force 1 escorts (8461) | 5419 | 663 | PRC |
-| Main force 2 escorts (8462) | 5421 | 669 | PRC |
-| Reserve escorts (8463) | 5422 | 670 | PRC |
+| Vanguard (7106) and reserve (7109), landing ships | 5431 | 666 | Fleet A, fleet B |
+| Main force 1 (7107) and 2 (7108), landing ships | 5432 | 667 | Fleet A, fleet B |
+| Vanguard escorts (8460) | 5430 | 665 | PRC |
+| Main force 1 escorts (8461) | 5433 | 668 | PRC |
+| Main force 2 escorts (8462) | 5435 | 674 | PRC |
+| Reserve escorts (8463) | 5436 | 675 | PRC |
 
 Landing ships and escorts need separate types, because BMS refills a group to its full type when a campaign starts. The three-ship escort groups differ only in the name of their Sovremenny.
 
@@ -208,7 +208,7 @@ They belong to the NATO team, which is neutral to every side here. Default Korea
 - **Team:** NATO, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
 - **Maritime border:** 21 boats were moved by hand in Mission Commander to keep them on the PRC side, and boats near the border only roam west of it. The scripts use an estimated border, worked out from where the boats were left.
 - **Movement:** each boat wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
-- **Database:** two unit types of our own, one boat each: `Falcon4_CT.xml` 5423 (small) and 5424 (large), `Falcon4_UCD.xml` 665 and 666. Woody's own fishing boat groups are pairs, so they aren't used here.
+- **Database:** two unit types of our own, one boat each: `Falcon4_CT.xml` 5437 (small) and 5438 (large), `Falcon4_UCD.xml` 670 and 671. Woody's own fishing boat groups are pairs, so they aren't used here.
 
 ### To check in game
 
@@ -263,7 +263,7 @@ How it is set up:
 - **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
 - **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st (id 8390) and the brigades split around Seoul (ids 8391 to 8396) are set up in the same way.
 - **Arrivals:** in the old FreeFalcon source, a battalion only arrives if its own side holds the nearest objective within 25 km.
-- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5420 and `Falcon4_UCD.xml` 664. It started as a copy of no. 239 without its M48A5 tanks. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5434 and `Falcon4_UCD.xml` 669. It started as a copy of no. 239 without its M48A5 tanks. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
 - **K200 battalion, TOWs:** it has 33 M113, 3 K263, 3 M106, 6 HMMWV TOW and 3 HEMTT. Three TOWs were added after the fifth playtest, because the Dragons on the M113s reach 1 km and the TOWs 4 km. A first version (commit 506ed6b) added trucks instead of TOWs and cut three M113s. It was corrected later on 30 December 2026: `VehicleCtIdx_14` is 29 (M113) and `VehicleCtIdx_15` is 535 (HMMWV TOW). All 16 vehicle slots are full, so any further vehicle has to replace another. The vehicle counts in the save didn't change. **Not run in BMS yet.**
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
 
@@ -305,7 +305,7 @@ To check in game:
 The brigades, orders, landing hours and equipment are in the PRC plan. Placed on 30 December 2026. **Not run in BMS yet.** Object ids are 8405 to 8443 for the ground units and 8444 for the helicopter squadron.
 
 - **Later landings:** the +12 and +18 battalions appear south of Onch'on, the others near the river mouth.
-- **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5425, copied from the ZBD-86A), ZTD-05 (vehicle 5426, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5427 and 5428.
+- **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5439, copied from the ZBD-86A), ZTD-05 (vehicle 5440, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5441 and 5442.
 - **Fixed orders:** all 14 brigade records have them (`0x12A`), because the landing towns have priority 15 or less and BMS could send the brigades elsewhere. We don't know yet whether they work for brigades that arrive later.
 - **Helicopters:** 11 Mi-28s at Kwail Airbase, half the database's 22, standing in for the Z-10. The squadron number, 7, is a placeholder. **BMS will probably refill it to 22:** the Liaoning's Mi-8 squadron is set to 12 in this file, but had 21 about three hours into a playtest. Keeping it at 11 would need a separate squadron type in the database.
 - **Division numbers:** 101 for the 1st and 5th Amphibious and 124 for the 124th and 125th, standing for the two old amphibious divisions. 101 is used because the engineers around Dandong already have division 1. The Marines have none.
@@ -529,7 +529,7 @@ The units and their arrival times are in each side's plan. Vehicles are counted 
 - [ ] Show the cargo ships on the 2D map, and keep the fishing fleet off it. On hold: the amphibious work comes first. Nothing below is in the campaign yet.
   - **Cause:** the U-ROK and PRC only see these ships on the map if NATO is friendly or allied to them. In a test with copies of a played save, they stayed hidden when NATO was neutral, or hostile without being at war. The map's Combat and Supply filters were both on, and the saves already marked the ships as spotted.
   - **Cargo ships and tankers:** keep them on the NATO team, and make NATO friendly with every side, both ways (`tea`, value 2). They should then always show when the Supply filter is on.
-  - **Fishing fleet (idea, not tested):** leave the trawlers on the NATO team too, and remove their map icon in the database. In `Falcon4_UCD.xml`, change `UnitIcon` from 10106 to 0 for entries 665 and 666. In the old Falcon source code, a unit with icon 0 gets no map icon, for any side. BMS may differ. Only our trawlers use these two entries, but the file is shared, so agree it with Woody first.
+  - **Fishing fleet (idea, not tested):** leave the trawlers on the NATO team too, and remove their map icon in the database. In `Falcon4_UCD.xml`, change `UnitIcon` from 10106 to 0 for entries 670 and 671. In the old Falcon source code, a unit with icon 0 gets no map icon, for any side. BMS may differ. Only our trawlers use these two entries, but the file is shared, so agree it with Woody first.
   - **Effect:** no side would ever see the trawlers on the 2D map, not even the NATO observer squadron or aircraft right next to them. They would still be there in 3D.
   - **How to test:** close BMS, change the two icons, and load the save `Neutral test A friendly`. The cargo ships should show and the trawlers shouldn't.
   - **Why not a separate team:** the PRC landing fleet needs both spare teams, U-DPRK and CIS, for its ship counts. Trawlers on either one would spoil the count.

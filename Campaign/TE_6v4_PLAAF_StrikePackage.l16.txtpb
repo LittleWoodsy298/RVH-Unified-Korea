@@ -194,11 +194,35 @@ network {
 }
 all_flights {
   flights {
-    flight_number: 1190
-    stn_number: 2615
-    f2f_channel: 85
+    flight_number: 1222
+    stn_number: 1122
+    f2f_channel: 89
+    mission_channel: 29
+    ew_channel: -1
+    team: 5
+  }
+  flights {
+    flight_number: 1241
+    stn_number: 6352
+    f2f_channel: 26
+    mission_channel: 2
+    ew_channel: -1
+    team: 2
+  }
+  flights {
+    flight_number: 1243
+    stn_number: 1121
+    f2f_channel: 26
+    mission_channel: 2
+    ew_channel: -1
+    team: 2
+  }
+  flights {
+    flight_number: 1249
+    stn_number: 4523
+    f2f_channel: 86
     mission_channel: 125
     ew_channel: -1
-    team: 1
+    team: 2
   }
 }

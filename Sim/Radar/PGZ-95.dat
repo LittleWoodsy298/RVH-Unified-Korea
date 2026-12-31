@@ -62,8 +62,8 @@ PRIguide 280
 TrackWarning 1
 LaunchWarning 0
 
-AirFireRate 25000
-Maxmissilesintheair 1
+AirFireRate 3000
+Maxmissilesintheair 2
 
 Elevationbumpamounta 140
 Elevationbumpamountb 60
@@ -77,5 +77,5 @@ MaxNctrRange 0
 NctrDelta 0
 
 MinEngagementAlt 53
-MinEngagementRange 7898
+MinEngagementRange 2296
 RwrsymbolALR93Override 65
