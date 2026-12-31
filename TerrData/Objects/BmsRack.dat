@@ -3436,6 +3436,43 @@ definerack jh7a-pod
 	weapjettmodes NONE
 	addwid 814
 
+##### J-10A RACK DEFINITION ##################
+
+definerack j10a-pylon
+	rackct 5426
+	rackstations 1
+	rackjettmodes NONE
+	weapjettmodes EMERGENCY,SELECTIVE
+	addwid 208 806 816 818 822
+
+definerack j10a-aam
+	rackct 5426
+	rackstations 1
+	rackjettmodes NONE
+	weapjettmodes NONE
+	addwid 45 376
+
+definerack j10a-wing-tank
+	rackct 5424
+	rackstations 1
+	rackjettmodes NONE
+	weapjettmodes EMERGENCY,SELECTIVE
+	addwid 915
+
+definerack j10a-centre-tank
+	rackct 5425
+	rackstations 1
+	rackjettmodes NONE
+	weapjettmodes EMERGENCY,SELECTIVE
+	addwid 916
+
+definerack j10a-pod
+	rackct 5426
+	rackstations 1
+	rackjettmodes NONE
+	weapjettmodes NONE
+	addwid 814 815
+
 ###########################################
 ###########################################
 
@@ -8320,3 +8357,43 @@ definegroup JH-7A_centre
 	addpylon
 		pylonct 0
 			addrack jh7a-tank
+
+#### J-10A GROUP DEFINITION  #################
+
+definegroup J-10A_tip
+	addpylon
+		pylonct 0
+			addrack j10a-aam
+
+definegroup J-10A_mid
+	addpylon
+		pylonct 0
+			addrack j10a-aam
+			addrack j10a-pylon
+
+definegroup J-10A_inner
+	addpylon
+		pylonct 0
+			addrack j10a-wing-tank
+			addrack j10a-aam
+			addrack j10a-pylon
+
+definegroup J-10A_body
+	addpylon
+		pylonct 0
+			addrack j10a-pylon
+
+definegroup J-10A_centre
+	addpylon
+		pylonct 0
+			addrack j10a-centre-tank
+
+definegroup J-10A_podL
+	addpylon
+		pylonct 0
+			addrack j10a-pod
+
+definegroup J-10A_podR
+	addpylon
+		pylonct 0
+			addrack j10a-pod

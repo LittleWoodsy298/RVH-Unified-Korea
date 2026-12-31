@@ -5572,4 +5572,18 @@
         <WpnType>8</WpnType>
         <WpnDatIdx>229</WpnDatIdx>
     </SWD>
+    <SWD Num="398">
+        <Flags>0</Flags>
+        <Drag>0.200</Drag>
+        <Weight>1700.000</Weight>
+        <Area>1.300</Area>
+        <EjectX>0.000</EjectX>
+        <EjectY>0.000</EjectY>
+        <EjectZ>0.000</EjectZ>
+        <WpnName>TK1700</WpnName>
+        <WpnClass>5</WpnClass>
+        <Domain>0</Domain>
+        <WpnType>0</WpnType>
+        <WpnDatIdx>0</WpnDatIdx>
+    </SWD>
 </SWDRecords>
