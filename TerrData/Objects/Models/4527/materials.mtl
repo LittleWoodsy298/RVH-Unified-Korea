@@ -1,0 +1,41 @@
+{
+  "Materials": [
+    {
+      "Name": "J10A_CenterlineTank",
+      "Textures": [
+        {
+          "File": "4525/J10A_CenterlineTank_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "4525/J10A_CenterlineTank_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "4525/J10A_CenterlineTank_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ]
+    }
+  ]
+}

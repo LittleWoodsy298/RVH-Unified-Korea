@@ -1,0 +1,157 @@
+{
+  "Materials": [
+    {
+      "Name": "J10A",
+      "Textures": [
+        {
+          "File": "J10A_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "J10A_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "J10A_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ]
+    },
+    {
+      "Name": "J10A_Glass",
+      "Textures": [
+        {
+          "File": "J10A_Glass_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "J10A_Glass_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "J10A_Glass_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Glass"
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ]
+    },
+    {
+      "Name": "J10A_Burner",
+      "Flags": {
+        "Cull": "NONE",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "PixelShader": {
+        "GenMask": 1
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "emissionIntensity": 2.5
+          },
+          "Slot": 3,
+          "Layout": "PBR1",
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-AfterBurner"
+      },
+      "Textures": [
+        {
+          "File": "J10A_Burner_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "J10A_Burner_Albedo.dds",
+          "Slot": 3
+        }
+      ]
+    },
+    {
+      "Name": "J10A_Lights",
+      "Flags": {
+        "Cull": "NONE",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [
+        {
+          "Constants": {
+            "emissionIntensity": 2,
+            "emissionCallback": 0
+          },
+          "Slot": 3,
+          "Layout": "PBR1",
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "Pure-PBR-Emissive"
+      },
+      "Textures": [
+        {
+          "File": "J10A_Lights_Albedo.dds",
+          "Slot": 3
+        }
+      ]
+    }
+  ]
+}

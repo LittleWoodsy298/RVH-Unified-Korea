@@ -1,0 +1,16 @@
+Dimensions       = 44.0 -42.4 3.0 -15.6 15.6 -6.6 8.6
+TextureSets      = 1
+Switches         = 255
+Dofs             = 255
+AddSlot          = -25.20 -12.30 6.36
+AddSlot          = -22.90 -9.02 6.46
+AddSlot          = -19.46 -5.83 6.34
+AddSlot          = -21.92 -1.38 7.61
+AddSlot          = -18.57 0.00 7.45
+AddSlot          = -21.92 1.38 7.61
+AddSlot          = -19.46 5.83 6.34
+AddSlot          = -22.90 9.02 6.46
+AddSlot          = -25.20 12.30 6.36
+AddSlot          = -9.28 -1.64 7.24
+AddSlot          = -9.28 1.64 7.24
+AddLOD           = Model_0.bml 600000
