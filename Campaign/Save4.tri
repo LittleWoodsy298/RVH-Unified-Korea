@@ -9,7 +9,7 @@
 // The first day is day 1, so day 21 means 20 full days have passed.
 //////////////////////////////////////////////////////////////////////////////
 // Required. Raise this if you use event numbers above 21.
-#TOTAL_EVENTS 22
+#TOTAL_EVENTS 50
 
 #SET_TEMPO 150
 
@@ -182,6 +182,339 @@
 		#SET_PAK_PRIORITY 2 1834 90
 		#RESET_EVENT 3
 		#DO_MONOLOG The PRC is back on the west coast
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// PRC FOLLOW-ON LANDINGS (events 21 to 45, once each)
+// Each unit waits until its hour. It then lands as soon as its conditions are met,
+// so a landing held up by a lost port goes ahead if the PRC takes the port back.
+// - #IF_REINFORCEMENT 5 >= 30 means about 30 hours after the start.
+// - North shore: the PRC holds Ryonngnam Port (2060) and Chaeryong-ni (2292).
+// - South shore: the PRC holds Pipa-got (1410) and Okang-ch'on (1406).
+// - Air assault: the PRC holds Kwail Airbase (945).
+// - Ships: fleet A (vanguard, main force 1) is on team 6 and fleet B (main force 2,
+//   reserve) on team 4, with 13 landing ships each. #IF_FORCE_RATIO gives a team's
+//   share of both teams' ships in percent, here against NATO's 419 neutral ships.
+//   2.22 means 10 or more landing ships are left (75%), and 1.53 means 7 or more (50%).
+//   Work both out again if the number of NATO ships changes.
+// - The vanguard's and the reserve's loads need 75%, the main forces' loads 50%.
+//////////////////////////////////////////////////////////////////////////////
+
+// Event #21 Air assault, wave 1: one battalion, +28 hours
+#IF_NOT_EVENT_PLAYED 21
+	#IF_REINFORCEMENT 5 >= 28
+		#IF_CONTROLLED 5 AND 945
+			#ACTIVATE_UNITS 7205
+			#DO_EVENT 21
+			#DO_MONOLOG PRC landing: Air assault, wave 1: one battalion, +28 hours
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #22 138th Infantry: 3 infantry, south shore, +30 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 22
+	#IF_REINFORCEMENT 5 >= 30
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 6 7 >= 2.22
+				#ACTIVATE_UNITS 7207
+				#DO_EVENT 22
+				#DO_MONOLOG PRC landing: 138th Infantry: 3 infantry, south shore, +30 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #23 138th Infantry: towed guns, engineers, supply, south shore, +34 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 23
+	#IF_REINFORCEMENT 5 >= 34
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 6 7 >= 2.22
+				#ACTIVATE_UNITS 7211 7213 7214
+				#DO_EVENT 23
+				#DO_MONOLOG PRC landing: 138th Infantry: towed guns, engineers, supply, south shore, +34 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #24 8th Armored: tanks, north shore, +45 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 24
+	#IF_REINFORCEMENT 5 >= 45
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7215
+				#DO_EVENT 24
+				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +45 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #25 8th Armored: tanks, north shore, +48 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 25
+	#IF_REINFORCEMENT 5 >= 48
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7217
+				#DO_EVENT 25
+				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +48 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #26 8th Armored: mechanized infantry, north shore, +51 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 26
+	#IF_REINFORCEMENT 5 >= 51
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7219
+				#DO_EVENT 26
+				#DO_MONOLOG PRC landing: 8th Armored: mechanized infantry, north shore, +51 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #27 Air assault, wave 1: one battalion, +52 hours
+#IF_NOT_EVENT_PLAYED 27
+	#IF_REINFORCEMENT 5 >= 52
+		#IF_CONTROLLED 5 AND 945
+			#ACTIVATE_UNITS 7221
+			#DO_EVENT 27
+			#DO_MONOLOG PRC landing: Air assault, wave 1: one battalion, +52 hours
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #28 199th Motorized: motor rifle, south shore, +55 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 28
+	#IF_REINFORCEMENT 5 >= 55
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7223
+				#DO_EVENT 28
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +55 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #29 199th Motorized: motor rifle, south shore, +58 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 29
+	#IF_REINFORCEMENT 5 >= 58
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7225
+				#DO_EVENT 29
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +58 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #30 199th Motorized: motor rifle, south shore, +60 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 30
+	#IF_REINFORCEMENT 5 >= 60
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7227
+				#DO_EVENT 30
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +60 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #31 199th Motorized: towed guns, south shore, +66 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 31
+	#IF_REINFORCEMENT 5 >= 66
+		#IF_CONTROLLED 5 AND 1410 1406
+			#IF_FORCE_RATIO NAV 4 7 >= 2.22
+				#ACTIVATE_UNITS 7229
+				#DO_EVENT 31
+				#DO_MONOLOG PRC landing: 199th Motorized: towed guns, south shore, +66 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #32 8th Armored: self-propelled guns, north shore, +68 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 32
+	#IF_REINFORCEMENT 5 >= 68
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 2.22
+				#ACTIVATE_UNITS 7231
+				#DO_EVENT 32
+				#DO_MONOLOG PRC landing: 8th Armored: self-propelled guns, north shore, +68 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #33 Air assault, wave 2: one battalion, +69 hours
+#IF_NOT_EVENT_PLAYED 33
+	#IF_REINFORCEMENT 5 >= 69
+		#IF_CONTROLLED 5 AND 945
+			#ACTIVATE_UNITS 7233
+			#DO_EVENT 33
+			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +69 hours
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #34 8th Artillery: self-propelled guns, north shore, +71 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 34
+	#IF_REINFORCEMENT 5 >= 71
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 2.22
+				#ACTIVATE_UNITS 7235
+				#DO_EVENT 34
+				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +71 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #35 8th Artillery: self-propelled guns, north shore, +73 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 35
+	#IF_REINFORCEMENT 5 >= 73
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 2.22
+				#ACTIVATE_UNITS 7237
+				#DO_EVENT 35
+				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +73 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #36 8th Artillery: rockets, north shore, +75 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 36
+	#IF_REINFORCEMENT 5 >= 75
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 2.22
+				#ACTIVATE_UNITS 7239
+				#DO_EVENT 36
+				#DO_MONOLOG PRC landing: 8th Artillery: rockets, north shore, +75 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #37 11th Armored: tanks, north shore, +90 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 37
+	#IF_REINFORCEMENT 5 >= 90
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7241
+				#DO_EVENT 37
+				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +90 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #38 11th Armored: tanks, north shore, +93 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 38
+	#IF_REINFORCEMENT 5 >= 93
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7243
+				#DO_EVENT 38
+				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +93 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #39 11th Armored: mechanized infantry, north shore, +96 hours (fleet A)
+#IF_NOT_EVENT_PLAYED 39
+	#IF_REINFORCEMENT 5 >= 96
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 6 7 >= 1.53
+				#ACTIVATE_UNITS 7245
+				#DO_EVENT 39
+				#DO_MONOLOG PRC landing: 11th Armored: mechanized infantry, north shore, +96 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #40 Air assault, wave 2: one battalion, +97 hours
+#IF_NOT_EVENT_PLAYED 40
+	#IF_REINFORCEMENT 5 >= 97
+		#IF_CONTROLLED 5 AND 945
+			#ACTIVATE_UNITS 7247
+			#DO_EVENT 40
+			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +97 hours
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #41 58th Mechanized: mechanized infantry, north shore, +101 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 41
+	#IF_REINFORCEMENT 5 >= 101
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7249
+				#DO_EVENT 41
+				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +101 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #42 58th Mechanized: tanks, north shore, +104 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 42
+	#IF_REINFORCEMENT 5 >= 104
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7251
+				#DO_EVENT 42
+				#DO_MONOLOG PRC landing: 58th Mechanized: tanks, north shore, +104 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #43 58th Mechanized: self-propelled guns, north shore, +106 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 43
+	#IF_REINFORCEMENT 5 >= 106
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 1.53
+				#ACTIVATE_UNITS 7253
+				#DO_EVENT 43
+				#DO_MONOLOG PRC landing: 58th Mechanized: self-propelled guns, north shore, +106 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #44 58th Mechanized: mechanized infantry, north shore, +111 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 44
+	#IF_REINFORCEMENT 5 >= 111
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 2.22
+				#ACTIVATE_UNITS 7255
+				#DO_EVENT 44
+				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +111 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #45 11th Armored: self-propelled guns, north shore, +113 hours (fleet B)
+#IF_NOT_EVENT_PLAYED 45
+	#IF_REINFORCEMENT 5 >= 113
+		#IF_CONTROLLED 5 AND 2060 2292
+			#IF_FORCE_RATIO NAV 4 7 >= 2.22
+				#ACTIVATE_UNITS 7257
+				#DO_EVENT 45
+				#DO_MONOLOG PRC landing: 11th Armored: self-propelled guns, north shore, +113 hours
+			#ENDIF
+		#ENDIF
 	#ENDIF
 #ENDIF
 

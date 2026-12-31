@@ -18,7 +18,7 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 - **Story:** Korea reunited peacefully under the ROK. Rising tensions led to a PRC invasion across the Yalu, and the PRC has also landed on the west coast near Nampo.
 - **U-ROK:** hold Pyongyang and Seoul for 20 days, clear the landing, then push the PRC back to the Yalu.
 - **PRC:** take Pyongyang, down the coast through Anju and from the landing, and then Seoul.
-- **Others:** Japan and the US are allied with U-ROK, and CIS (Russia) is friendly with the PRC, but none of them is at war. The NATO team holds the neutral shipping.
+- **Others:** Japan and the US are allied with U-ROK, and CIS (Russia) is friendly with the PRC, but none of them is at war. The NATO team holds the neutral shipping. The CIS and U-DPRK teams hold the PRC's two landing fleets, so that triggers can count their ships. Those two are at war with U-ROK.
 - **'92:** has only ROK and Japanese squadrons, with blank triggers. It comes later.
 
 ## Where to find things
@@ -43,11 +43,11 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 ## Where it stands
 
-`Save4.cam` has 1,187 units: both armies, both air forces, their air defenses, nine PRC naval groups, the first PRC landing force, repair engineers and neutral shipping. The triggers and menu text are written.
+`Save4.cam` has 1,245 units: both armies, both air forces, their air defenses, nine PRC naval task forces, the first PRC landing force and two follow-on waves, repair engineers and neutral shipping. The triggers and menu text are written.
 
-There have been five playtests. In the last one, saved at 01:18 on day 2, the PRC overran the ROK north of Pyongyang. **Everything since then is untested in BMS:** the new reserve timings, the stronger K200 battalion, the PRC landing force, the Mi-28s and the repair engineers.
+There have been five playtests. In the last one, saved at 01:18 on day 2, the PRC overran the ROK north of Pyongyang. **Everything since then is untested in BMS:** the new reserve timings, the stronger K200 battalion, the PRC landing force, the follow-on landings, Woody's new ships and fishing boats, the Mi-28s and the repair engineers.
 
-**In progress: the follow-on landings.** Two more PRC waves are built in a copy, together with rules that stop landings when ports or ships are lost. They aren't in the campaign, and installing them needs your user's go-ahead. Other changes to the campaign wait until the amphibious work is done, unless your user says otherwise.
+**Installed on 30 December 2026:** `main` was merged, the PRC task forces and the fishing fleet got Woody's new ships, and the follow-on landings went in, with rules that stop them when ports or ships are lost. The next step is a playtest.
 
 ## Decisions already made
 
@@ -69,14 +69,13 @@ Don't reopen these unless your user asks.
 
   | File | Our entries | For |
   |---|---|---|
-  | `Falcon4_CT.xml` | 5397 to 5411 | Naval groups, K200 battalion, trawlers, landing force |
-  | `Falcon4_VCD.xml` | 477 to 480 | Trawlers, ZBD-05 and ZTD-05 |
-  | `Falcon4_UCD.xml` | 650 to 660 | The same units as in `Falcon4_CT.xml` |
+  | `Falcon4_CT.xml` | 5414 to 5428 | Naval groups, K200 battalion, fishing boats, landing force |
+  | `Falcon4_VCD.xml` | 485 and 486 | ZBD-05 and ZTD-05 |
+  | `Falcon4_UCD.xml` | 658 to 670 | The units in `Falcon4_CT.xml` |
 
-- **Don't merge `main` until your user says it's ready.** More ships are being added there first, and our numbers have to change in the same step. On 30 December 2026, `main` had 12 newer commits that use some of the same numbers for other units: `Falcon4_CT.xml` 5397 to 5404, `Falcon4_VCD.xml` 477 to 480 and `Falcon4_UCD.xml` 650 to 653. All three files conflict. `AGENTS.md` on `main` asks us to renumber ours, in the saves too, before merging. The copy with the follow-on landings adds more entries, so include it.
-- **After renumbering, old playtest saves crash on load.** Start a new campaign instead.
+- **Our numbers changed on 30 December 2026,** when `main` was merged, because Woody's new units use the old ones. New entries go at the end of each file. Before the next merge, check whether `main` has added entries with the same numbers.
+- **Playtest saves from before that merge may crash on load.** Start a new campaign instead.
 - **Shared files need Woody's agreement.** Tell your user when a change touches one.
-- **`AGENTS.md` on `main` is newer than the copy on this branch,** with new findings about the air defense systems and Woody's ground war setup. Read it with `git show origin/main:AGENTS.md` after a fetch.
 - **Commit, push or merge only when your user asks,** and leave out playtest saves (`Save-Day ...`, `Auto Save...`, `Neutral test ...`, `Landing test ...`).
 - **The repository is public.** No names, email addresses or folder paths from anyone's PC.
 - **Say what's untested,** and mark facts from memory as such. In the PRC plan, a star does that.
@@ -115,19 +114,15 @@ The full list is under "To do" in the notes. This is the short version, by what 
 **Needs a playtest**
 - Whether the ROK north holds longer with the new timings and TOWs.
 - Whether the PRC keeps attacking after hour 25, when its preset offensive ends.
+- Whether the follow-on landings arrive on time, and stop when ports or ships are lost.
 - Whether the landing force loads, arrives on time and holds, and whether six ROK brigades are enough against it.
 - Whether repair engineers stay on their bases and speed up repairs.
 
 **Needs Woody**
-- Renumbering our database entries and merging `main`.
 - Telling Woody about our entries, including the K200 battalion and the landing vehicles.
 - Hiding the trawlers' map icon.
 
-**Decided, waiting for the merge of `main`**
-- Switch the PRC task forces to the new ships from `main` (Type 052C, 054, 071 and 072), and the trawlers to the new large and small fishing boats. Ask your user for the mix in each group.
-- Then install the follow-on landings.
-
-**Can be built once the amphibious work is done**
+**Can be built now**
 - Air defenses for the Yalu bridges.
 - Cargo ships on the 2D map.
 - The 64 planned ROK reserve battalions, now that we know how to bring units in.
@@ -135,7 +130,6 @@ The full list is under "To do" in the notes. This is the short version, by what 
 
 **Before release**
 - Remove the neutral observer squadron at Hiroshima. The notes say how.
-- Restore `Save5.cam` and `Save5.tri` if they still hold the landing test. Uncommitted changes there are that test, so don't commit them.
 - Build the '92 version.
 
 ## Out of date elsewhere

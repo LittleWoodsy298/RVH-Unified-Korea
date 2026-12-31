@@ -216767,8 +216767,8 @@
         <Domain>4</Domain>
         <Class>6</Class>
         <Type>1</Type>
-        <SubType>1</SubType>
-        <Specific>5</Specific>
+        <SubType>5</SubType>
+        <Specific>7</Specific>
         <Owner>0</Owner>
         <Class_6>255</Class_6>
         <Class_7>255</Class_7>
@@ -216845,16 +216845,16 @@
         <CollisionType>0</CollisionType>
         <CollisionRadius>0.000</CollisionRadius>
         <Domain>4</Domain>
-        <Class>7</Class>
-        <Type>5</Type>
-        <SubType>1</SubType>
+        <Class>6</Class>
+        <Type>1</Type>
+        <SubType>5</SubType>
         <Specific>8</Specific>
         <Owner>0</Owner>
         <Class_6>255</Class_6>
         <Class_7>255</Class_7>
-        <UpdateRate>5000</UpdateRate>
-        <UpdateTolerance>5000</UpdateTolerance>
-        <FineUpdateRange>30380.000</FineUpdateRange>
+        <UpdateRate>60000</UpdateRate>
+        <UpdateTolerance>60000</UpdateTolerance>
+        <FineUpdateRange>486080.000</FineUpdateRange>
         <FineUpdateForceRange>0.000</FineUpdateForceRange>
         <FineUpdateMultiplier>1.000</FineUpdateMultiplier>
         <DamageSeed>0</DamageSeed>
@@ -216869,32 +216869,32 @@
         <Collidable>0</Collidable>
         <Global>0</Global>
         <Persistent>0</Persistent>
-        <GraphicsNormal>978</GraphicsNormal>
-        <GraphicsRepaired>978</GraphicsRepaired>
-        <GraphicsDamaged>978</GraphicsDamaged>
-        <GraphicsDestroyed>978</GraphicsDestroyed>
+        <GraphicsNormal>0</GraphicsNormal>
+        <GraphicsRepaired>0</GraphicsRepaired>
+        <GraphicsDamaged>0</GraphicsDamaged>
+        <GraphicsDestroyed>0</GraphicsDestroyed>
         <GraphicsLeftDestroyed>0</GraphicsLeftDestroyed>
         <GraphicsRightDestroyed>0</GraphicsRightDestroyed>
         <GraphicsBothDestroyed>0</GraphicsBothDestroyed>
-        <MoverDefinitionData>2</MoverDefinitionData>
-        <EntityType>5</EntityType>
-        <EntityIdx>485</EntityIdx>
+        <MoverDefinitionData>0</MoverDefinitionData>
+        <EntityType>4</EntityType>
+        <EntityIdx>669</EntityIdx>
     </CT>
     <CT Num="5422">
         <Id>60395</Id>
         <CollisionType>0</CollisionType>
         <CollisionRadius>0.000</CollisionRadius>
         <Domain>4</Domain>
-        <Class>7</Class>
-        <Type>5</Type>
-        <SubType>1</SubType>
+        <Class>6</Class>
+        <Type>1</Type>
+        <SubType>5</SubType>
         <Specific>9</Specific>
         <Owner>0</Owner>
         <Class_6>255</Class_6>
         <Class_7>255</Class_7>
-        <UpdateRate>5000</UpdateRate>
-        <UpdateTolerance>5000</UpdateTolerance>
-        <FineUpdateRange>30380.000</FineUpdateRange>
+        <UpdateRate>60000</UpdateRate>
+        <UpdateTolerance>60000</UpdateTolerance>
+        <FineUpdateRange>486080.000</FineUpdateRange>
         <FineUpdateForceRange>0.000</FineUpdateForceRange>
         <FineUpdateMultiplier>1.000</FineUpdateMultiplier>
         <DamageSeed>0</DamageSeed>
@@ -216909,16 +216909,16 @@
         <Collidable>0</Collidable>
         <Global>0</Global>
         <Persistent>0</Persistent>
-        <GraphicsNormal>1834</GraphicsNormal>
-        <GraphicsRepaired>1834</GraphicsRepaired>
-        <GraphicsDamaged>1834</GraphicsDamaged>
-        <GraphicsDestroyed>1834</GraphicsDestroyed>
+        <GraphicsNormal>0</GraphicsNormal>
+        <GraphicsRepaired>0</GraphicsRepaired>
+        <GraphicsDamaged>0</GraphicsDamaged>
+        <GraphicsDestroyed>0</GraphicsDestroyed>
         <GraphicsLeftDestroyed>0</GraphicsLeftDestroyed>
         <GraphicsRightDestroyed>0</GraphicsRightDestroyed>
         <GraphicsBothDestroyed>0</GraphicsBothDestroyed>
-        <MoverDefinitionData>2</MoverDefinitionData>
-        <EntityType>5</EntityType>
-        <EntityIdx>486</EntityIdx>
+        <MoverDefinitionData>0</MoverDefinitionData>
+        <EntityType>4</EntityType>
+        <EntityIdx>670</EntityIdx>
     </CT>
     <CT Num="5423">
         <Id>60395</Id>
@@ -217038,7 +217038,7 @@
         <GraphicsBothDestroyed>0</GraphicsBothDestroyed>
         <MoverDefinitionData>24</MoverDefinitionData>
         <EntityType>5</EntityType>
-        <EntityIdx>487</EntityIdx>
+        <EntityIdx>485</EntityIdx>
     </CT>
     <CT Num="5426">
         <Id>60395</Id>
@@ -217078,7 +217078,7 @@
         <GraphicsBothDestroyed>0</GraphicsBothDestroyed>
         <MoverDefinitionData>3</MoverDefinitionData>
         <EntityType>5</EntityType>
-        <EntityIdx>488</EntityIdx>
+        <EntityIdx>486</EntityIdx>
     </CT>
     <CT Num="5427">
         <Id>60395</Id>

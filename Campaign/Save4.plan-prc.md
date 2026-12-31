@@ -7,7 +7,7 @@ The PRC side of `Save4.cam`. The ROK's side is in `Save4.plan-rok.md`. How the c
 - **In the file:** in `Save4.cam`, and read from it on this date. This applies wherever nothing else is said.
 - **Planned:** agreed or proposed, but not in the campaign yet.
 
-The five playtests so far used earlier versions. The newest changes haven't been run in BMS: the arrival times, the landing force, the Mi-28s and the repair engineers.
+The five playtests so far used earlier versions. The newest changes haven't been run in BMS: the arrival times, the landing force, the follow-on landings, the new ships, the Mi-28s and the repair engineers.
 
 **How to read it**
 - Hours such as +24 count from the start of the campaign, day 1 at 01:00.
@@ -27,7 +27,7 @@ These maps were drawn on 29 and 30 December 2026, while the campaign was being b
 | [`Save4.map-prc-3-kanggye-tonghua.jpg`](Save4.map-prc-3-kanggye-tonghua.jpg) | The 161st Division at Kanggye and Tonghua (section 6) | No PRC positions |
 | [`Save4.map-prc-4-hyesan-border-screen.jpg`](Save4.map-prc-4-hyesan-border-screen.jpg) | The 162nd Division at Hyesan, and the border screen (section 6) | No PRC positions |
 | [`Save4.map-prc-5-planned-26th-54th.jpg`](Save4.map-prc-5-planned-26th-54th.jpg) | **Planned, not built:** drafted positions for the 26th and 54th Group Armies (section 6) | Still on hold |
-| [`Save4.map-prc-6-follow-on-landings.jpg`](Save4.map-prc-6-follow-on-landings.jpg) | **Planned, not in the campaign:** where the follow-on landings come ashore, with their hours (section 7) | New |
+| [`Save4.map-prc-6-follow-on-landings.jpg`](Save4.map-prc-6-follow-on-landings.jpg) | Where the follow-on landings come ashore, with their hours (section 7) | Now in the campaign. The map's legend still says it isn't. |
 | [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 PRC air defense battalions on the border, and the ROK's (section 5) | The ROK moves marked "suggested" have been made |
 | [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 8) | 21 trawlers and 2 merchant ships have moved since |
 
@@ -188,7 +188,7 @@ Landing force:
 | 5th Amphibious | 2, one landing later | 1 |
 | 124th Amphibious | 2, both landing later | 1 |
 | 125th Amphibious | 2, both landing later | 1 |
-| Support | 1 HQ-17, 2 HQ-7, 2 engineer and 2 supply battalions, with 79 vehicles | |
+| Support | 1 HQ-17, 2 HQ-7, 2 engineer and 2 supply battalions, with 71 vehicles | |
 
 The 1st and 5th, and the 124th and 125th, stand for the two old amphibious divisions.
 
@@ -210,21 +210,21 @@ The 1st and 5th, and the 124th and 125th, stand for the two old amphibious divis
 
 ### Sea
 
-9 task forces, 71 ships: 1 carrier, 21 destroyers, 21 frigates, 24 landing ships, 2 cargo ships and 2 ammunition ships.
+9 task forces, 56 ships: 1 carrier, 10 destroyers (6 Type 052C and 4 Sovremenny), 17 Type 054A frigates, 24 Type 072A and 2 Type 071 landing ships, and 2 supply ships.
 
 | No. | Group | Ships | Starts at |
 |---|---|---|---|
-| 1 | Liaoning group | Liaoning, 2 Sovremenny, 3 Jiangwei, 1 ammunition ship | 62,508 |
-| 2 | Barrier west | 2 Spruance, 1 Jiangwei | 112,442 |
-| 3 | Barrier centre | 2 Spruance, 1 Jiangwei | 180,453 |
-| 4 | Barrier east | 2 Spruance, 1 Jiangwei | 236,464 |
-| 5 | Northern blocking force | 3 Spruance, 1 Jiangwei | 286,578 |
-| 6 | Vanguard | 7 LST, 2 Spruance, 4 Jiangwei | 115,541 |
-| 7 | Main force 1 | 5 LST, 1 cargo ship, 1 ammunition ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 302,538, at the river mouth |
-| 8 | Main force 2 | 5 LST, 1 cargo ship, 1 Sovremenny, 2 Spruance, 3 Jiangwei | 275,494, off Sagi-ri |
-| 9 | Reserve | 7 LST, 2 Spruance, 4 Jiangwei | 280,507, off Kwail |
+| 1 | Liaoning group | Liaoning, 2 Type 052C, 3 Type 054A, 1 supply ship | 62,508 |
+| 2 | Barrier west | 2 Type 052C, 1 Type 054A | 112,442 |
+| 3 | Barrier centre | 2 Type 052C, 1 Type 054A | 180,453 |
+| 4 | Barrier east | 2 Type 054A | 236,464 |
+| 5 | Northern blocking force | 2 Type 054A | 286,578 |
+| 6 | Vanguard | 7 Type 072A; escorts 1 Sovremenny, 2 Type 054A | 115,541 |
+| 7 | Main force 1 | 5 Type 072A, 1 Type 071; escorts 1 Sovremenny, 2 Type 054A, 1 supply ship | 302,538, at the river mouth |
+| 8 | Main force 2 | 5 Type 072A, 1 Type 071; escorts 1 Sovremenny, 2 Type 054A | 275,494, off Sagi-ri |
+| 9 | Reserve | 7 Type 072A; escorts 1 Sovremenny, 2 Type 054A | 280,507, off Kwail |
 
-The Spruances stand in for Type 51 and 52 destroyers, and the Newport-class LSTs for Type 72 landing ships. The cargo ships stand in for the Type 71.
+The Type 052C, 054A, 071 and 072A are Woody's own models. China had four Sovremennys, so the barrier and blocking groups have none. The supply ships are the US Supply class. In groups 6 to 9, the landing ships and their escorts are separate units, so that BMS can count the landing ships (section 7).
 
 ## 4. Tables of organization and equipment
 
@@ -243,12 +243,12 @@ Battalions, combat equipment first:
 
 | Battalion | Contents |
 |---|---|
-| ZTZ-96A tank | 16 ZTZ-96A, 6 BMP-2, 4 BMP-3, 2 SA-19, 2 MDK-2M, 2 MT-55A |
-| T-90 tank, in the 3rd Armored | 20 T-90, 6 ZBD-86A, 2 ZSU-23-4, 2 command vehicles, 2 WZ-551 |
-| ZBD-86A mechanized | 38 ZBD-86A, 2 SA-15, 2 UAZ-469, 2 trucks |
-| BTR-80 motor rifle | 18 BTR-80, 6 T-80, 2 BRDM-2AT, 2 ZSU-23-4, 2 BMP-1KSh, 2 trucks |
-| Infantry | 18 rifle squads, 2 AT-3, 2 HN-5A, 2 SA-14, 4 120 mm mortar |
-| 2S19 self-propelled gun | 14 2S19, 2 SA-13, 2 ZSU-23-4, 2 BMP-1KSh, 4 trucks |
+| ZTZ-96A tank | 16 ZTZ-96A, 6 BMP-2, 4 BMP-3, 2 PGZ-95, 2 MDK-2M, 2 MT-55A |
+| T-90 tank, in the 3rd Armored | 20 T-90, 6 ZBD-86A, 2 PGZ-95, 2 command vehicles, 2 WZ-551 |
+| ZBD-86A mechanized | 38 ZBD-86A, 2 HQ-17, 2 UAZ-469, 2 trucks |
+| BTR-80 motor rifle | 18 BTR-80, 6 T-80, 2 BRDM-2AT, 2 PGZ-95, 2 BMP-1KSh, 2 trucks |
+| Infantry | 18 rifle squads, 2 AT-3, 4 HN-5A, 4 120 mm mortar |
+| 2S19 self-propelled gun | 14 2S19, 4 PGZ-95, 2 BMP-1KSh, 4 trucks |
 | D-30 towed gun | 18 D-30, 1 UAZ-469, 27 trucks |
 | BM-30 rocket | 6 BM-30, 1 ZU-23, 2 BTR-80, 2 command vehicles, 8 trucks |
 | Engineer | 6 MDK-2M, 3 BTR-80, 3 trucks |
@@ -266,7 +266,7 @@ Air defense battalions:
 | HQ-2 | 6 launchers, 2 radars, 2 ZU-23, 2 HN-5A squads |
 | SA-10 | 4 launchers, 2 radars, 3 ZPU-2 |
 | HQ-6A | 4 launchers, 1 radar, 2 LD-2000 |
-| HQ-7 | 6 launchers, 2 search radars |
+| HQ-7 | 3 launchers, 1 search radar |
 | HQ-17 | 4 launchers |
 | S-60 | 6 S-60, 1 61-K, 1 Fire Can radar, 1 ZPU-2, 2 SA-16 |
 
@@ -425,7 +425,7 @@ On hold. Positions for two more group armies are drafted. Some of their brigade 
 
 ![Planned: 26th and 54th Group Armies](Save4.map-prc-5-planned-26th-54th.jpg)
 
-The 8th, 11th, 58th, 138th and 199th are now also in the plan for the follow-on landings (section 7), so one of the two lists has to change before both are built.
+The 8th, 11th, 58th, 138th and 199th are now used by the follow-on landings (section 7), so this draft needs other numbers before it is built.
 
 ## 7. Ground: the landing
 
@@ -455,9 +455,9 @@ The campaign starts about 36 hours after the first landings. 13 combat battalion
 - **Later landings:** main force 2 brings the battalions at +6, +12 and +18, and the reserve those at +24 and +30.
 - **Support:** HQ-17 on the north shore, HQ-7 at Kwail Airbase and Songhwa, engineers near Ryonngnam Port and at Changyon, supply at Chaeryong-ni and Kwail.
 
-### Planned: follow-on landings
+### Follow-on landings, in the file
 
-This schedule was approved on 30 December 2026. It's built in a copy of the campaign, but isn't in the campaign yet. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
+Installed on 30 December 2026. **Not run in BMS yet.** The units are inactive until a trigger in `Save4.tri` brings them in at the hours below. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
 
 | Wave | Brigade | Shore | Task, not a fixed order | Ashore at (hours) |
 |---|---|---|---|---|
@@ -470,7 +470,7 @@ This schedule was approved on 30 December 2026. It's built in a copy of the camp
 
 **Air assault at Kwail Airbase,** as long as the PRC holds it: +28 and +52 in wave 1, +69 and +97 in wave 2.
 
-![Planned: follow-on landings](Save4.map-prc-6-follow-on-landings.jpg)
+![Follow-on landings](Save4.map-prc-6-follow-on-landings.jpg)
 
 - **Landing positions:** map 6 shows them. They're beside roads, and none shares a square with another unit at the start.
 - BMS will probably send these brigades toward Nampo and Pyongyang rather than along the perimeter, because the landing towns have low priority.
@@ -491,11 +491,11 @@ An idea for later. It isn't scheduled or built. Two more waves could follow the 
 - **Losses:** the ship rules count what is left of each fleet, so later waves are more likely to be cancelled.
 - **When to decide:** after waves 1 and 2 have been played, because the extra units also affect the balance of forces.
 
-### Planned: when landings stop
+### When landings stop, in the file
 
-These rules are agreed and built in the copy, but not in this campaign yet. They worked in a test in Taegeukgi Spirit '92, where the ships were removed by editing the save. Real sinkings still have to be tested.
+These rules worked in a test in Taegeukgi Spirit '92, where the ships were removed by editing the save. Real sinkings still have to be tested.
 
-What each landing depends on, as built in the copy:
+What each landing depends on:
 
 | Landing | The PRC must hold |
 |---|---|
@@ -508,7 +508,7 @@ What each landing depends on, as built in the copy:
 - **Below 50%, so 6 or fewer:** both of the fleet's loads are cancelled.
 - Units already ashore aren't affected.
 
-So that BMS can count the ships, each fleet's 13 landing ships move to one of the two spare teams: fleet A to U-DPRK and fleet B to CIS. Both teams get the PRC's color on the 2D map, and both are at war with U-ROK. The escorts stay with the PRC, in groups of their own. CIS holds 59 places around Vladivostok, next to Korea. In the copy they go to the neutral team, NATO, because they could open a second front.
+So that BMS can count the ships, each fleet's 13 landing ships belong to one of the two spare teams: fleet A to U-DPRK and fleet B to CIS. Both teams get the PRC's color on the 2D map, and both are at war with U-ROK. The escorts stay with the PRC, in groups of their own. In this campaign the two teams are named "PLA Fleet A" and "PLA Fleet B". CIS used to hold 59 places around Vladivostok, next to Korea. They now belong to the neutral team, NATO, because they could open a second front.
 
 ## 8. Sea
 
@@ -524,27 +524,7 @@ Nine task forces support the landing at the mouth of the Taedong. Its first obje
 
 ### Landing groups, in the file
 
-**These routes don't match the landing force yet.** They were written before it, and the planned schedule below replaces them.
-
-| No. | Group | Route |
-|---|---|---|
-| 6 | Vanguard | 3 trips, ends at Dalian about day 11 |
-| 7 | Main force 1 | 2 trips, ends at Dalian about day 15 |
-| 8 | Main force 2 | 2 trips, ends at Dalian about day 15 |
-| 9 | Reserve | 3 trips, ends at Dalian about day 14 |
-
-One group unloads at the river mouth at a time, and the others wait 10 to 20 km offshore. Each crossing takes 5 to 6 hours. Hours from the start:
-
-| Force | At the river mouth | At Dalian (leaves at) |
-|---|---|---|
-| Main 1 | 0-18, 157-174, 275-300 | 114, 270, then stays from about 353 |
-| Main 2 | 19-36 after waiting off Sagi-ri, 175-192, 325-348 | 114, 270, then stays from about 353 |
-| Reserve | 37-56 after waiting off Kwail, 119-138, 203-226, 301-324 | 114, 198, 282, then stays from about 329 |
-| Vanguard | 57-80, 139-156, 227-248 | 38, 122, 206, then stays from about 253 |
-
-### Landing groups, planned
-
-Two fleets that always sail together: **fleet A** is the vanguard and main force 1, and **fleet B** is main force 2 and the reserve. These are the sailing times in the '92 test. Hours from the start:
+Two fleets that always sail together: **fleet A** is the vanguard and main force 1, and **fleet B** is main force 2 and the reserve. The escorts sail with their landing ships on routes of their own, a few km to the side. Not run in this campaign yet. The '92 test used the same routes, and the wave 1 departures it covered ran on time, apart from the vanguard's (see below). It ended before the later trips. Hours from the start:
 
 | Wave | Fleet | Group | Loads at Dalian | Sails to Nampo | Unloads | Back to Dalian |
 |---|---|---|---|---|---|---|
@@ -561,9 +541,9 @@ Two fleets that always sail together: **fleet A** is the vanguard and main force
 | 2 | B | Main 2 | 74-91 | 91-97 | 97-106 | 113-119 |
 | 2 | B | Reserve | 74-91 | 91-97 | 107-113 | 113-119 |
 
-- **Berths at Dalian:** the vanguard gets a new one, at 34,577. In the '92 test it never left its old one at 30,577. Main force 2 and the reserve use 33,581 and 34,578. Both left on time in the same test.
+- **Berths at Dalian:** the vanguard has a new one, at 34,577. In the '92 test it never left its old one at 30,577. Main force 2 and the reserve use 33,581 and 34,578. Both left on time in the same test.
 - **Fleet B's arrival:** the plan asked for hour 62 at the latest. It arrives at 52, because main force 2 starts to unload then. The reserve waits offshore until 62.
-- **Lift per trip:** 70 vehicles each for the vanguard and the reserve, and 110 for each main force. An LST carries 10 and a cargo ship 60.
+- **Lift per trip:** 70 vehicles each for the vanguard and the reserve, and 110 for each main force. A Type 072A carries 10 and a Type 071 carries 60.
 - **Unloading:** about 12 vehicles an hour.
 - **Tight spot:** fleet A has only 6 hours to load 175 vehicles before wave 2.
 

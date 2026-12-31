@@ -2,7 +2,7 @@
 
 The Unified ROK (U-ROK) side of `Save4.cam`, with its Japanese allies. The PRC's side is in `Save4.plan-prc.md`. How the campaign was built, sources and checklists are in `Save4.notes.md`. BMS doesn't use this file.
 
-**Status, 30 December 2026.** Unless it says "planned", everything here is in the campaign file, read from it on this date. The five playtests so far used earlier versions. The newest changes haven't been run in BMS: the reserve timings, the PRC landing force and the repair engineers.
+**Status, 30 December 2026.** Unless it says "planned", everything here is in the campaign file, read from it on this date. The five playtests so far used earlier versions. The newest changes haven't been run in BMS: the reserve timings, the PRC landing force, its follow-on landings and the repair engineers.
 
 **How to read it**
 - Hours such as +24 count from the start of the campaign, day 1 at 01:00.
@@ -302,6 +302,7 @@ These six brigades have scripted capture orders, so that BMS doesn't send them e
 | 21st Mechanized | Sugyo-ri | South |
 
 - **Ports first:** Ryonngnam Port, 11 km west of Nampo, is the nearest port the PRC holds. In the BMS road network, it and Chaeryong-ni can only be reached directly from the Nampo side.
+- **What stops the follow-on landings:** the PRC lands two more waves between +28 and +113 hours. It needs both Ryonngnam Port and Chaeryong-ni for the north shore, both Pipa-got Submarine Base and Okang-ch'on for the south shore, and Kwail Airbase for its air assault battalions. Taking one place of a pair stops the landings there for as long as U-ROK holds it. Sinking landing ships cancels loads too. The hours and limits are in section 7 of the PRC plan.
 - **Then** the rest of the pocket and Kwail. Scripted brigades don't go on to a new target by themselves.
 - **Strength:** the ROK should be able to counterattack without crushing the landing on the first day. If six brigades aren't enough against the new landing force, give more of them scripted orders, or raise some landing towns from priority 15 to 16.
 
