@@ -4,4 +4,4 @@ Switches         = 0
 Dofs             = 0
 AddSlot          = -0.019 0.000 0.685
 AddLOD           = Model_0.bml 150
-AddLOD           = Model_1.bml 2000
+AddLOD           = Model_1.bml 20000

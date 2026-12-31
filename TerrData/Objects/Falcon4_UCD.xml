@@ -54755,8 +54755,8 @@
         <RoleScore_1>90</RoleScore_1>
         <RoleScore_3>50</RoleScore_3>
         <RoleScore_4>30</RoleScore_4>
-        <RoleScore_7>70</RoleScore_7>
-        <RoleScore_9>20</RoleScore_9>
+        <RoleScore_7>0</RoleScore_7>
+        <RoleScore_9>0</RoleScore_9>
         <RoleScore_10>0</RoleScore_10>
         <RoleScore_15>1</RoleScore_15>
         <MainRole>1</MainRole>
@@ -54805,7 +54805,7 @@
         <Dam_Other>0</Dam_Other>
         <RadarVehicle>0</RadarVehicle>
         <SquadronStoresIdx>118</SquadronStoresIdx>
-        <UnitIcon>10128</UnitIcon>
+        <UnitIcon>10141</UnitIcon>
     </UCD>
     <UCD Num="662">
         <CtIdx>5421</CtIdx>
@@ -54839,8 +54839,8 @@
         <RoleScore_1>90</RoleScore_1>
         <RoleScore_3>50</RoleScore_3>
         <RoleScore_4>30</RoleScore_4>
-        <RoleScore_7>70</RoleScore_7>
-        <RoleScore_9>20</RoleScore_9>
+        <RoleScore_7>0</RoleScore_7>
+        <RoleScore_9>0</RoleScore_9>
         <RoleScore_10>0</RoleScore_10>
         <RoleScore_15>1</RoleScore_15>
         <MainRole>1</MainRole>
@@ -54889,6 +54889,6 @@
         <Dam_Other>0</Dam_Other>
         <RadarVehicle>0</RadarVehicle>
         <SquadronStoresIdx>661</SquadronStoresIdx>
-        <UnitIcon>10128</UnitIcon>
+        <UnitIcon>10141</UnitIcon>
     </UCD>
 </UCDRecords>

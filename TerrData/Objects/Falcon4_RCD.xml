@@ -2758,8 +2758,8 @@
     <RCD Num="145">
         <Name>Type 1473</Name>
         <RwrSound>162</RwrSound>
-        <RwrSymbol>51</RwrSymbol>
-        <RadarDatIdx>1</RadarDatIdx>
+        <RwrSymbol>110</RwrSymbol>
+        <RadarDatIdx>145</RadarDatIdx>
         <HighAltLethality>0.60</HighAltLethality>
         <LowAltLethality>0.60</LowAltLethality>
         <DetectionRange>35.2</DetectionRange>

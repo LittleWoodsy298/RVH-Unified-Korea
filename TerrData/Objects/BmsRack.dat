@@ -3443,10 +3443,10 @@ definerack j10a-pylon
 	rackstations 1
 	rackjettmodes NONE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 208 806 816 818 822
+	addwid 806 816 818 822
 
 definerack j10a-aam
-	rackct 5426
+	rackct 5427
 	rackstations 1
 	rackjettmodes NONE
 	weapjettmodes NONE
