@@ -7306,7 +7306,7 @@
         <VehicleCtIdx_2>751</VehicleCtIdx_2>
         <VehicleCtIdx_3>5</VehicleCtIdx_3>
         <VehicleCtIdx_4>751</VehicleCtIdx_4>
-        <VehicleCtIdx_5>702</VehicleCtIdx_5>
+        <VehicleCtIdx_5>5411</VehicleCtIdx_5>
         <VehicleCtIdx_6>751</VehicleCtIdx_6>
         <VehicleCtIdx_7>707</VehicleCtIdx_7>
         <VehicleCtIdx_8>751</VehicleCtIdx_8>
@@ -7336,7 +7336,7 @@
         <Hit_Foot>40</Hit_Foot>
         <Hit_Wheeled>50</Hit_Wheeled>
         <Hit_Tracked>50</Hit_Tracked>
-        <Hit_LowAir>6</Hit_LowAir>
+        <Hit_LowAir>12</Hit_LowAir>
         <Hit_Air>0</Hit_Air>
         <Hit_Naval>10</Hit_Naval>
         <Hit_Rail>55</Hit_Rail>
@@ -7344,7 +7344,7 @@
         <Str_Foot>114</Str_Foot>
         <Str_Wheeled>56</Str_Wheeled>
         <Str_Tracked>56</Str_Tracked>
-        <Str_LowAir>60</Str_LowAir>
+        <Str_LowAir>65</Str_LowAir>
         <Str_Air>0</Str_Air>
         <Str_Naval>56</Str_Naval>
         <Str_Rail>56</Str_Rail>
@@ -7352,7 +7352,7 @@
         <Rng_Foot>3</Rng_Foot>
         <Rng_Wheeled>3</Rng_Wheeled>
         <Rng_Tracked>3</Rng_Tracked>
-        <Rng_LowAir>4</Rng_LowAir>
+        <Rng_LowAir>5</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>3</Rng_Naval>
         <Rng_Rail>3</Rng_Rail>
@@ -7481,7 +7481,7 @@
         <VehicleCtIdx_1>36</VehicleCtIdx_1>
         <VehicleCtIdx_2>792</VehicleCtIdx_2>
         <VehicleCtIdx_3>36</VehicleCtIdx_3>
-        <VehicleCtIdx_4>702</VehicleCtIdx_4>
+        <VehicleCtIdx_4>5411</VehicleCtIdx_4>
         <VehicleCtIdx_5>755</VehicleCtIdx_5>
         <VehicleCtIdx_6>741</VehicleCtIdx_6>
         <VehicleCtIdx_7>36</VehicleCtIdx_7>
@@ -7512,7 +7512,7 @@
         <Hit_Foot>30</Hit_Foot>
         <Hit_Wheeled>50</Hit_Wheeled>
         <Hit_Tracked>50</Hit_Tracked>
-        <Hit_LowAir>6</Hit_LowAir>
+        <Hit_LowAir>12</Hit_LowAir>
         <Hit_Air>0</Hit_Air>
         <Hit_Naval>5</Hit_Naval>
         <Hit_Rail>55</Hit_Rail>
@@ -7520,7 +7520,7 @@
         <Str_Foot>114</Str_Foot>
         <Str_Wheeled>56</Str_Wheeled>
         <Str_Tracked>56</Str_Tracked>
-        <Str_LowAir>60</Str_LowAir>
+        <Str_LowAir>65</Str_LowAir>
         <Str_Air>0</Str_Air>
         <Str_Naval>26</Str_Naval>
         <Str_Rail>56</Str_Rail>
@@ -7528,7 +7528,7 @@
         <Rng_Foot>3</Rng_Foot>
         <Rng_Wheeled>3</Rng_Wheeled>
         <Rng_Tracked>3</Rng_Tracked>
-        <Rng_LowAir>4</Rng_LowAir>
+        <Rng_LowAir>5</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>3</Rng_Naval>
         <Rng_Rail>3</Rng_Rail>
@@ -17162,9 +17162,9 @@
         <VehicleCtIdx_4>714</VehicleCtIdx_4>
         <VehicleCtIdx_5>714</VehicleCtIdx_5>
         <VehicleCtIdx_6>714</VehicleCtIdx_6>
-        <VehicleCtIdx_7>17</VehicleCtIdx_7>
+        <VehicleCtIdx_7>5411</VehicleCtIdx_7>
         <VehicleCtIdx_8>741</VehicleCtIdx_8>
-        <VehicleCtIdx_9>702</VehicleCtIdx_9>
+        <VehicleCtIdx_9>5411</VehicleCtIdx_9>
         <VehicleCtIdx_10>707</VehicleCtIdx_10>
         <VehicleCtIdx_11>708</VehicleCtIdx_11>
         <ElementFlags_8>48</ElementFlags_8>
@@ -17184,24 +17184,24 @@
         <Hit_Foot>30</Hit_Foot>
         <Hit_Wheeled>15</Hit_Wheeled>
         <Hit_Tracked>10</Hit_Tracked>
-        <Hit_LowAir>8</Hit_LowAir>
-        <Hit_Air>1</Hit_Air>
+        <Hit_LowAir>12</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
         <Hit_Naval>5</Hit_Naval>
         <Hit_Rail>20</Hit_Rail>
         <Str_NoMove>44</Str_NoMove>
         <Str_Foot>22</Str_Foot>
         <Str_Wheeled>31</Str_Wheeled>
         <Str_Tracked>31</Str_Tracked>
-        <Str_LowAir>60</Str_LowAir>
-        <Str_Air>5</Str_Air>
+        <Str_LowAir>65</Str_LowAir>
+        <Str_Air>0</Str_Air>
         <Str_Naval>26</Str_Naval>
         <Str_Rail>44</Str_Rail>
         <Rng_NoMove>18</Rng_NoMove>
         <Rng_Foot>18</Rng_Foot>
         <Rng_Wheeled>18</Rng_Wheeled>
         <Rng_Tracked>18</Rng_Tracked>
-        <Rng_LowAir>4</Rng_LowAir>
-        <Rng_Air>4</Rng_Air>
+        <Rng_LowAir>5</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
         <Rng_Naval>3</Rng_Naval>
         <Rng_Rail>18</Rng_Rail>
         <Det_NoMove>36.0</Det_NoMove>
@@ -18933,7 +18933,7 @@
         <VehicleCtIdx_7>1031</VehicleCtIdx_7>
         <VehicleCtIdx_8>567</VehicleCtIdx_8>
         <VehicleCtIdx_9>1031</VehicleCtIdx_9>
-        <VehicleCtIdx_10>678</VehicleCtIdx_10>
+        <VehicleCtIdx_10>720</VehicleCtIdx_10>
         <VehicleCtIdx_11>1031</VehicleCtIdx_11>
         <VehicleCtIdx_12>807</VehicleCtIdx_12>
         <VehicleCtIdx_13>1031</VehicleCtIdx_13>
@@ -18969,7 +18969,7 @@
         <Rng_Foot>5</Rng_Foot>
         <Rng_Wheeled>5</Rng_Wheeled>
         <Rng_Tracked>3</Rng_Tracked>
-        <Rng_LowAir>4</Rng_LowAir>
+        <Rng_LowAir>3</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>5</Rng_Naval>
         <Rng_Rail>5</Rng_Rail>
@@ -19015,7 +19015,7 @@
         <ElementCount_14>3</ElementCount_14>
         <ElementCount_15>2</ElementCount_15>
         <VehicleCtIdx_0>1031</VehicleCtIdx_0>
-        <VehicleCtIdx_1>679</VehicleCtIdx_1>
+        <VehicleCtIdx_1>720</VehicleCtIdx_1>
         <VehicleCtIdx_2>567</VehicleCtIdx_2>
         <VehicleCtIdx_3>1031</VehicleCtIdx_3>
         <VehicleCtIdx_4>1031</VehicleCtIdx_4>
@@ -19026,7 +19026,7 @@
         <VehicleCtIdx_9>1031</VehicleCtIdx_9>
         <VehicleCtIdx_10>1031</VehicleCtIdx_10>
         <VehicleCtIdx_11>1031</VehicleCtIdx_11>
-        <VehicleCtIdx_12>678</VehicleCtIdx_12>
+        <VehicleCtIdx_12>720</VehicleCtIdx_12>
         <VehicleCtIdx_13>811</VehicleCtIdx_13>
         <VehicleCtIdx_14>567</VehicleCtIdx_14>
         <VehicleCtIdx_15>1031</VehicleCtIdx_15>
@@ -19047,7 +19047,7 @@
         <Hit_Foot>30</Hit_Foot>
         <Hit_Wheeled>15</Hit_Wheeled>
         <Hit_Tracked>15</Hit_Tracked>
-        <Hit_LowAir>6</Hit_LowAir>
+        <Hit_LowAir>10</Hit_LowAir>
         <Hit_Air>0</Hit_Air>
         <Hit_Naval>0</Hit_Naval>
         <Hit_Rail>10</Hit_Rail>
@@ -19063,7 +19063,7 @@
         <Rng_Foot>5</Rng_Foot>
         <Rng_Wheeled>5</Rng_Wheeled>
         <Rng_Tracked>3</Rng_Tracked>
-        <Rng_LowAir>4</Rng_LowAir>
+        <Rng_LowAir>3</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>0</Rng_Naval>
         <Rng_Rail>1</Rng_Rail>
@@ -50926,7 +50926,7 @@
         <VehicleCtIdx_3>745</VehicleCtIdx_3>
         <VehicleCtIdx_4>5193</VehicleCtIdx_4>
         <VehicleCtIdx_5>747</VehicleCtIdx_5>
-        <VehicleCtIdx_6>757</VehicleCtIdx_6>
+        <VehicleCtIdx_6>5411</VehicleCtIdx_6>
         <VehicleCtIdx_7>745</VehicleCtIdx_7>
         <VehicleCtIdx_8>747</VehicleCtIdx_8>
         <VehicleCtIdx_9>5193</VehicleCtIdx_9>
@@ -50954,7 +50954,7 @@
         <Hit_Foot>30</Hit_Foot>
         <Hit_Wheeled>50</Hit_Wheeled>
         <Hit_Tracked>50</Hit_Tracked>
-        <Hit_LowAir>20</Hit_LowAir>
+        <Hit_LowAir>12</Hit_LowAir>
         <Hit_Air>0</Hit_Air>
         <Hit_Naval>0</Hit_Naval>
         <Hit_Rail>55</Hit_Rail>
@@ -50962,7 +50962,7 @@
         <Str_Foot>114</Str_Foot>
         <Str_Wheeled>56</Str_Wheeled>
         <Str_Tracked>56</Str_Tracked>
-        <Str_LowAir>70</Str_LowAir>
+        <Str_LowAir>65</Str_LowAir>
         <Str_Air>0</Str_Air>
         <Str_Naval>0</Str_Naval>
         <Str_Rail>56</Str_Rail>
@@ -50970,7 +50970,7 @@
         <Rng_Foot>3</Rng_Foot>
         <Rng_Wheeled>3</Rng_Wheeled>
         <Rng_Tracked>3</Rng_Tracked>
-        <Rng_LowAir>16</Rng_LowAir>
+        <Rng_LowAir>5</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>0</Rng_Naval>
         <Rng_Rail>3</Rng_Rail>
@@ -54303,5 +54303,163 @@
         <RadarVehicle>0</RadarVehicle>
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10103</UnitIcon>
+    </UCD>
+    <UCD Num="656">
+        <CtIdx>5412</CtIdx>
+        <ElementCount_0>2</ElementCount_0>
+        <ElementCount_1>1</ElementCount_1>
+        <ElementCount_2>2</ElementCount_2>
+        <ElementCount_3>1</ElementCount_3>
+        <ElementCount_4>1</ElementCount_4>
+        <ElementCount_5>2</ElementCount_5>
+        <ElementCount_6>1</ElementCount_6>
+        <ElementCount_7>1</ElementCount_7>
+        <ElementCount_8>2</ElementCount_8>
+        <VehicleCtIdx_0>569</VehicleCtIdx_0>
+        <VehicleCtIdx_1>681</VehicleCtIdx_1>
+        <VehicleCtIdx_2>569</VehicleCtIdx_2>
+        <VehicleCtIdx_3>2188</VehicleCtIdx_3>
+        <VehicleCtIdx_4>35</VehicleCtIdx_4>
+        <VehicleCtIdx_5>569</VehicleCtIdx_5>
+        <VehicleCtIdx_6>688</VehicleCtIdx_6>
+        <VehicleCtIdx_7>835</VehicleCtIdx_7>
+        <VehicleCtIdx_8>5410</VehicleCtIdx_8>
+        <ElementFlags_3>1</ElementFlags_3>
+        <Flags>12</Flags>
+        <Name>AAA</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>35</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>10</RoleScore_0>
+        <RoleScore_5>40</RoleScore_5>
+        <MainRole>5</MainRole>
+        <Hit_NoMove>15</Hit_NoMove>
+        <Hit_Foot>20</Hit_Foot>
+        <Hit_Wheeled>15</Hit_Wheeled>
+        <Hit_Tracked>10</Hit_Tracked>
+        <Hit_LowAir>8</Hit_LowAir>
+        <Hit_Air>2</Hit_Air>
+        <Hit_Naval>10</Hit_Naval>
+        <Hit_Rail>10</Hit_Rail>
+        <Str_NoMove>20</Str_NoMove>
+        <Str_Foot>30</Str_Foot>
+        <Str_Wheeled>15</Str_Wheeled>
+        <Str_Tracked>1</Str_Tracked>
+        <Str_LowAir>30</Str_LowAir>
+        <Str_Air>10</Str_Air>
+        <Str_Naval>20</Str_Naval>
+        <Str_Rail>20</Str_Rail>
+        <Rng_NoMove>2</Rng_NoMove>
+        <Rng_Foot>2</Rng_Foot>
+        <Rng_Wheeled>2</Rng_Wheeled>
+        <Rng_Tracked>2</Rng_Tracked>
+        <Rng_LowAir>5</Rng_LowAir>
+        <Rng_Air>6</Rng_Air>
+        <Rng_Naval>2</Rng_Naval>
+        <Rng_Rail>2</Rng_Rail>
+        <Det_NoMove>38.0</Det_NoMove>
+        <Det_Foot>2.0</Det_Foot>
+        <Det_Wheeled>6.0</Det_Wheeled>
+        <Det_Tracked>4.0</Det_Tracked>
+        <Det_LowAir>37.0</Det_LowAir>
+        <Det_Air>46.0</Det_Air>
+        <Det_Naval>8.0</Det_Naval>
+        <Det_Rail>6.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>66</Dam_Penetration>
+        <Dam_HighExplosive>65</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>36</Dam_Incendairy>
+        <Dam_Proximity>36</Dam_Proximity>
+        <Dam_Kinetic>50</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>62</Dam_Chemical>
+        <Dam_Nuclear>66</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>3</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10019</UnitIcon>
+    </UCD>
+    <UCD Num="657">
+        <CtIdx>5413</CtIdx>
+        <ElementCount_0>2</ElementCount_0>
+        <ElementCount_1>1</ElementCount_1>
+        <ElementCount_2>2</ElementCount_2>
+        <ElementCount_3>1</ElementCount_3>
+        <ElementCount_4>1</ElementCount_4>
+        <ElementCount_5>2</ElementCount_5>
+        <ElementCount_6>1</ElementCount_6>
+        <ElementCount_7>1</ElementCount_7>
+        <ElementCount_8>2</ElementCount_8>
+        <VehicleCtIdx_0>569</VehicleCtIdx_0>
+        <VehicleCtIdx_1>681</VehicleCtIdx_1>
+        <VehicleCtIdx_2>569</VehicleCtIdx_2>
+        <VehicleCtIdx_3>2188</VehicleCtIdx_3>
+        <VehicleCtIdx_4>35</VehicleCtIdx_4>
+        <VehicleCtIdx_5>569</VehicleCtIdx_5>
+        <VehicleCtIdx_6>688</VehicleCtIdx_6>
+        <VehicleCtIdx_7>835</VehicleCtIdx_7>
+        <VehicleCtIdx_8>720</VehicleCtIdx_8>
+        <ElementFlags_3>1</ElementFlags_3>
+        <Flags>12</Flags>
+        <Name>AAA</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>35</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>10</RoleScore_0>
+        <RoleScore_5>40</RoleScore_5>
+        <MainRole>5</MainRole>
+        <Hit_NoMove>15</Hit_NoMove>
+        <Hit_Foot>20</Hit_Foot>
+        <Hit_Wheeled>15</Hit_Wheeled>
+        <Hit_Tracked>10</Hit_Tracked>
+        <Hit_LowAir>10</Hit_LowAir>
+        <Hit_Air>2</Hit_Air>
+        <Hit_Naval>10</Hit_Naval>
+        <Hit_Rail>10</Hit_Rail>
+        <Str_NoMove>20</Str_NoMove>
+        <Str_Foot>30</Str_Foot>
+        <Str_Wheeled>15</Str_Wheeled>
+        <Str_Tracked>1</Str_Tracked>
+        <Str_LowAir>30</Str_LowAir>
+        <Str_Air>10</Str_Air>
+        <Str_Naval>20</Str_Naval>
+        <Str_Rail>20</Str_Rail>
+        <Rng_NoMove>2</Rng_NoMove>
+        <Rng_Foot>2</Rng_Foot>
+        <Rng_Wheeled>2</Rng_Wheeled>
+        <Rng_Tracked>2</Rng_Tracked>
+        <Rng_LowAir>5</Rng_LowAir>
+        <Rng_Air>6</Rng_Air>
+        <Rng_Naval>2</Rng_Naval>
+        <Rng_Rail>2</Rng_Rail>
+        <Det_NoMove>38.0</Det_NoMove>
+        <Det_Foot>2.0</Det_Foot>
+        <Det_Wheeled>6.0</Det_Wheeled>
+        <Det_Tracked>4.0</Det_Tracked>
+        <Det_LowAir>37.0</Det_LowAir>
+        <Det_Air>46.0</Det_Air>
+        <Det_Naval>8.0</Det_Naval>
+        <Det_Rail>6.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>66</Dam_Penetration>
+        <Dam_HighExplosive>65</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>36</Dam_Incendairy>
+        <Dam_Proximity>36</Dam_Proximity>
+        <Dam_Kinetic>50</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>62</Dam_Chemical>
+        <Dam_Nuclear>66</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>3</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10019</UnitIcon>
     </UCD>
 </UCDRecords>

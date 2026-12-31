@@ -36008,7 +36008,7 @@
         <CtIdx>5373</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>CSA-16 TAR</Name>
+        <Name>CSA-16 EWR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36280,7 +36280,7 @@
         <CtIdx>5378</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>CSA-9 TAR</Name>
+        <Name>CSA-9 EWR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36556,7 +36556,7 @@
         <CtIdx>5390</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>133120</Flags>
-        <Name>CSA-4 TAR</Name>
+        <Name>CSA-4 EWR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -36756,7 +36756,7 @@
         <CtIdx>5395</CtIdx>
         <HitPoints>100</HitPoints>
         <Flags>1198080</Flags>
-        <Name>CSA-1 TAR</Name>
+        <Name>CSA-1 EWR</Name>
         <NCTR> </NCTR>
         <RadarCs>1.000000</RadarCs>
         <MaxWeight>0</MaxWeight>
@@ -37255,5 +37255,149 @@
         <Dam_Chemical>0</Dam_Chemical>
         <Dam_Nuclear>22</Dam_Nuclear>
         <Dam_Other>22</Dam_Other>
+    </VCD>
+    <VCD Num="483">
+        <CtIdx>5410</CtIdx>
+        <HitPoints>100</HitPoints>
+        <Flags>131072</Flags>
+        <Name>FN-6 Squad</Name>
+        <NCTR> </NCTR>
+        <RadarCs>1.000000</RadarCs>
+        <MaxWeight>0</MaxWeight>
+        <EmptyWeight>0</EmptyWeight>
+        <FuelWeight>0</FuelWeight>
+        <FuelRate>0</FuelRate>
+        <EngineSound>18</EngineSound>
+        <MaxAlt>800</MaxAlt>
+        <MinAlt>0</MinAlt>
+        <CruiseAlt>200</CruiseAlt>
+        <MaxSpeed>5</MaxSpeed>
+        <RadarIdx>0</RadarIdx>
+        <NumberOfCrew>5</NumberOfCrew>
+        <RackFlags>0</RackFlags>
+        <VisibleFlags>0</VisibleFlags>
+        <CallsignIdx>102</CallsignIdx>
+        <CallsignSlots>58</CallsignSlots>
+        <Hit_NoMove>30</Hit_NoMove>
+        <Hit_Foot>30</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>8</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>26</Str_NoMove>
+        <Str_Foot>21</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>30</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>1</Rng_NoMove>
+        <Rng_Foot>1</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>5</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>38.0</Det_NoMove>
+        <Det_Foot>2.0</Det_Foot>
+        <Det_Wheeled>6.0</Det_Wheeled>
+        <Det_Tracked>4.0</Det_Tracked>
+        <Det_LowAir>6.0</Det_LowAir>
+        <Det_Air>10.0</Det_Air>
+        <Det_Naval>8.0</Det_Naval>
+        <Det_Rail>6.0</Det_Rail>
+        <WpnOrHpIdx_0>914</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>527</WpnOrHpIdx_1>
+        <WpnCount_0>8</WpnCount_0>
+        <WpnCount_1>48</WpnCount_1>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>125</Dam_Penetration>
+        <Dam_HighExplosive>227</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>255</Dam_Incendairy>
+        <Dam_Proximity>125</Dam_Proximity>
+        <Dam_Kinetic>227</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>0</Dam_Chemical>
+        <Dam_Nuclear>227</Dam_Nuclear>
+        <Dam_Other>227</Dam_Other>
+    </VCD>
+    <VCD Num="484">
+        <CtIdx>5411</CtIdx>
+        <HitPoints>100</HitPoints>
+        <Flags>133120</Flags>
+        <Name>PGZ-95</Name>
+        <NCTR> </NCTR>
+        <RadarCs>1.000000</RadarCs>
+        <MaxWeight>0</MaxWeight>
+        <EmptyWeight>0</EmptyWeight>
+        <FuelWeight>0</FuelWeight>
+        <FuelRate>0</FuelRate>
+        <EngineSound>17</EngineSound>
+        <MaxAlt>800</MaxAlt>
+        <MinAlt>0</MinAlt>
+        <CruiseAlt>200</CruiseAlt>
+        <MaxSpeed>53</MaxSpeed>
+        <RadarIdx>143</RadarIdx>
+        <NumberOfCrew>3</NumberOfCrew>
+        <RackFlags>60</RackFlags>
+        <VisibleFlags>0</VisibleFlags>
+        <CallsignIdx>102</CallsignIdx>
+        <CallsignSlots>58</CallsignSlots>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>12</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>65</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>5</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>38.0</Det_NoMove>
+        <Det_Foot>2.0</Det_Foot>
+        <Det_Wheeled>6.0</Det_Wheeled>
+        <Det_Tracked>4.0</Det_Tracked>
+        <Det_LowAir>14.0</Det_LowAir>
+        <Det_Air>18.0</Det_Air>
+        <Det_Naval>8.0</Det_Naval>
+        <Det_Rail>6.0</Det_Rail>
+        <WpnOrHpIdx_0>914</WpnOrHpIdx_0>
+        <WpnOrHpIdx_1>914</WpnOrHpIdx_1>
+        <WpnOrHpIdx_2>496</WpnOrHpIdx_2>
+        <WpnOrHpIdx_3>496</WpnOrHpIdx_3>
+        <WpnCount_0>2</WpnCount_0>
+        <WpnCount_1>2</WpnCount_1>
+        <WpnCount_2>100</WpnCount_2>
+        <WpnCount_3>100</WpnCount_3>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>105</Dam_Penetration>
+        <Dam_HighExplosive>79</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>1</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>79</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>0</Dam_Chemical>
+        <Dam_Nuclear>105</Dam_Nuclear>
+        <Dam_Other>105</Dam_Other>
     </VCD>
 </VCDRecords>
