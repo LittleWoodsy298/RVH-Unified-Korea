@@ -1,0 +1,31 @@
+{
+  "Materials": [
+    {
+      "Name": "4517-Type072A",
+      "Textures": [
+        {
+          "File": "Type072A_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "Type072A_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "Type072A_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      }
+    }
+  ]
+}

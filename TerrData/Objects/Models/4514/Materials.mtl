@@ -1,0 +1,31 @@
+{
+  "Materials": [
+    {
+      "Name": "4514-FishingBoat150ft",
+      "Textures": [
+        {
+          "File": "FishingBoat150ft_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "FishingBoat150ft_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "FishingBoat150ft_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      }
+    }
+  ]
+}

@@ -2492,7 +2492,7 @@
     <RCD Num="131">
         <Name>CSA-6 FCR</Name>
         <RwrSound>200</RwrSound>
-        <RwrSymbol>11</RwrSymbol>
+        <RwrSymbol>5</RwrSymbol>
         <RadarDatIdx>131</RadarDatIdx>
         <HighAltLethality>0.40</HighAltLethality>
         <LowAltLethality>0.30</LowAltLethality>
@@ -2511,7 +2511,7 @@
     <RCD Num="132">
         <Name>CSA-16 FCR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>117</RwrSymbol>
+        <RwrSymbol>5</RwrSymbol>
         <RadarDatIdx>132</RadarDatIdx>
         <HighAltLethality>0.68</HighAltLethality>
         <LowAltLethality>0.58</LowAltLethality>
@@ -2528,9 +2528,9 @@
         <Flags>0</Flags>
     </RCD>
     <RCD Num="133">
-        <Name>CSA-16 TAR</Name>
+        <Name>CSA-16 EWR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>68</RwrSymbol>
+        <RwrSymbol>155</RwrSymbol>
         <RadarDatIdx>133</RadarDatIdx>
         <HighAltLethality>0.17</HighAltLethality>
         <LowAltLethality>0.17</LowAltLethality>
@@ -2585,7 +2585,7 @@
         <Flags>0</Flags>
     </RCD>
     <RCD Num="136">
-        <Name>CSA-9 TAR</Name>
+        <Name>CSA-9 EWR</Name>
         <RwrSound>0</RwrSound>
         <RwrSymbol>17</RwrSymbol>
         <RadarDatIdx>136</RadarDatIdx>
@@ -2606,7 +2606,7 @@
     <RCD Num="137">
         <Name>CSA-12 FCR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>111</RwrSymbol>
+        <RwrSymbol>5</RwrSymbol>
         <RadarDatIdx>137</RadarDatIdx>
         <HighAltLethality>0.76</HighAltLethality>
         <LowAltLethality>0.56</LowAltLethality>
@@ -2644,7 +2644,7 @@
     <RCD Num="139">
         <Name>CSA-4 FCR</Name>
         <RwrSound>212</RwrSound>
-        <RwrSymbol>9</RwrSymbol>
+        <RwrSymbol>5</RwrSymbol>
         <RadarDatIdx>139</RadarDatIdx>
         <HighAltLethality>0.25</HighAltLethality>
         <LowAltLethality>0.55</LowAltLethality>
@@ -2661,9 +2661,9 @@
         <Flags>0</Flags>
     </RCD>
     <RCD Num="140">
-        <Name>CSA-4 TAR</Name>
+        <Name>CSA-4 EWR</Name>
         <RwrSound>212</RwrSound>
-        <RwrSymbol>76</RwrSymbol>
+        <RwrSymbol>155</RwrSymbol>
         <RadarDatIdx>140</RadarDatIdx>
         <HighAltLethality>0.25</HighAltLethality>
         <LowAltLethality>0.55</LowAltLethality>
@@ -2682,7 +2682,7 @@
     <RCD Num="141">
         <Name>CSA-1 FCR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>7</RwrSymbol>
+        <RwrSymbol>5</RwrSymbol>
         <RadarDatIdx>141</RadarDatIdx>
         <HighAltLethality>0.58</HighAltLethality>
         <LowAltLethality>0.60</LowAltLethality>
@@ -2699,9 +2699,9 @@
         <Flags>0</Flags>
     </RCD>
     <RCD Num="142">
-        <Name>CSA-1 TAR</Name>
+        <Name>CSA-1 EWR</Name>
         <RwrSound>0</RwrSound>
-        <RwrSymbol>52</RwrSymbol>
+        <RwrSymbol>155</RwrSymbol>
         <RadarDatIdx>142</RadarDatIdx>
         <HighAltLethality>0.12</HighAltLethality>
         <LowAltLethality>0.12</LowAltLethality>
@@ -2715,6 +2715,25 @@
         <NotchPenalty>0.400</NotchPenalty>
         <NotchSpeed>20.0</NotchSpeed>
         <ChaffChance>50.0</ChaffChance>
+        <Flags>0</Flags>
+    </RCD>
+    <RCD Num="143">
+        <Name>PGZ-95 FCR</Name>
+        <RwrSound>0</RwrSound>
+        <RwrSymbol>16</RwrSymbol>
+        <RadarDatIdx>143</RadarDatIdx>
+        <HighAltLethality>0.25</HighAltLethality>
+        <LowAltLethality>0.65</LowAltLethality>
+        <DetectionRange>9.7</DetectionRange>
+        <BeamWidth>6.0</BeamWidth>
+        <ScanWidth>360.0</ScanWidth>
+        <SweepRate>360.0</SweepRate>
+        <CoastTime>3.0</CoastTime>
+        <LookDownPenalty>0.100</LookDownPenalty>
+        <JammingPenalty>0.700</JammingPenalty>
+        <NotchPenalty>0.900</NotchPenalty>
+        <NotchSpeed>40.0</NotchSpeed>
+        <ChaffChance>24.0</ChaffChance>
         <Flags>0</Flags>
     </RCD>
 </RCDRecords>

@@ -74,6 +74,6 @@ MaxRangeDiffSam 0.0
 MaxNctrRange 0
 NctrDelta 0
 
-MinEngagementAlt 656
+MinEngagementAlt 82
 MinEngagementRange 1640
 RwrsymbolALR93Override -104
