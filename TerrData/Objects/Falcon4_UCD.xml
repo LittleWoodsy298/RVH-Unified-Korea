@@ -55504,7 +55504,7 @@
         <Dam_Other>0</Dam_Other>
         <RadarVehicle>255</RadarVehicle>
         <SquadronStoresIdx>0</SquadronStoresIdx>
-        <UnitIcon>10106</UnitIcon>
+        <UnitIcon>0</UnitIcon>
     </UCD>
     <UCD Num="671">
         <CtIdx>5438</CtIdx>
@@ -55567,7 +55567,7 @@
         <Dam_Other>0</Dam_Other>
         <RadarVehicle>255</RadarVehicle>
         <SquadronStoresIdx>0</SquadronStoresIdx>
-        <UnitIcon>10106</UnitIcon>
+        <UnitIcon>0</UnitIcon>
     </UCD>
     <UCD Num="672">
         <CtIdx>5441</CtIdx>
@@ -55670,6 +55670,9 @@
         <ElementCount_9>3</ElementCount_9>
         <ElementCount_10>3</ElementCount_10>
         <ElementCount_11>3</ElementCount_11>
+        <ElementCount_12>3</ElementCount_12>
+        <ElementCount_13>3</ElementCount_13>
+        <ElementCount_14>3</ElementCount_14>
         <VehicleCtIdx_0>1031</VehicleCtIdx_0>
         <VehicleCtIdx_1>1031</VehicleCtIdx_1>
         <VehicleCtIdx_2>1031</VehicleCtIdx_2>
@@ -55682,6 +55685,9 @@
         <VehicleCtIdx_9>567</VehicleCtIdx_9>
         <VehicleCtIdx_10>720</VehicleCtIdx_10>
         <VehicleCtIdx_11>811</VehicleCtIdx_11>
+        <VehicleCtIdx_12>680</VehicleCtIdx_12>
+        <VehicleCtIdx_13>680</VehicleCtIdx_13>
+        <VehicleCtIdx_14>567</VehicleCtIdx_14>
         <Description>PLA air assault battalion, on foot</Description>
         <Flags>15</Flags>
         <Name>Air Assault</Name>
@@ -55697,8 +55703,8 @@
         <MainRole>4</MainRole>
         <Hit_NoMove>30</Hit_NoMove>
         <Hit_Foot>30</Hit_Foot>
-        <Hit_Wheeled>15</Hit_Wheeled>
-        <Hit_Tracked>15</Hit_Tracked>
+        <Hit_Wheeled>25</Hit_Wheeled>
+        <Hit_Tracked>25</Hit_Tracked>
         <Hit_LowAir>10</Hit_LowAir>
         <Hit_Air>0</Hit_Air>
         <Hit_Naval>10</Hit_Naval>
@@ -55714,7 +55720,7 @@
         <Rng_NoMove>5</Rng_NoMove>
         <Rng_Foot>5</Rng_Foot>
         <Rng_Wheeled>5</Rng_Wheeled>
-        <Rng_Tracked>3</Rng_Tracked>
+        <Rng_Tracked>4</Rng_Tracked>
         <Rng_LowAir>4</Rng_LowAir>
         <Rng_Air>0</Rng_Air>
         <Rng_Naval>5</Rng_Naval>

@@ -121,7 +121,7 @@ If forces, orders, timings or goals change, update the plans. If you learn how B
 
 - U-ROK owns the whole peninsula, including Osan and Gunsan. The PRC owns its side of the Yalu, so the two share a land border.
 - U-ROK and the PRC are at war, both ways. The US and Japan are allied with U-ROK. They are hostile to the PRC but **not at war with it**, so decide whether they fight.
-- CIS (Russia) is friendly with the PRC and hostile to U-ROK, but not at war. In 2016, the CIS and U-DPRK teams are used for the PRC's two landing fleets instead, and are at war with U-ROK.
+- CIS (Russia) is friendly with the PRC and hostile to U-ROK, but not at war. In 2016, the CIS and U-DPRK teams are used for the PRC's two landing fleets instead, and are at war with U-ROK. The NATO team is the neutral side in 2016, called "Neutral": it owns the former Russian territory and the neutral ships, and is friendly to everyone.
 - `Save4.tri` ends the 2016 campaign after 20 days at the latest. `Save5.tri` has no end conditions, so '92 would run forever.
 
 **A sensible order for '92**
@@ -153,7 +153,7 @@ Plain text. `Save0.tri` (hold cities until a deadline) and `Save2.tri` (seize ci
 | Pyongyang | 2122 | | Busan | 1334 |
 | Hamhung | 1840 | | Gwangju | 1960 |
 
-**Team numbers:** 1 US, 2 U-ROK, 3 Japan, 4 CIS, 5 PRC, 6 U-DPRK, 7 NATO.
+**Team numbers:** 1 US, 2 U-ROK, 3 Japan, 4 CIS, 5 PRC, 6 U-DPRK, 7 NATO (shown as "Neutral" in all six campaigns, because none of them will use NATO).
 
 ## Ground war in Yalu Fire and Iron Dagger
 
@@ -252,7 +252,7 @@ Set up in `Save0` to `Save3` on 30 December 2026, using what the Taegeukgi Spiri
 - **Starting orders don't last unless the town fits the order.** From the old code and three playtests: a defend or capture order needs a town within about three objective links of enemy land, and a reserve order needs one further back. Otherwise BMS replaces the order within hours. BMS gives reserves new orders whenever it needs a brigade, so a reserve order doesn't hold a brigade in place.
 - **Look for stranded towns.** A town behind enemy lines still counts as a target and pulls a brigade across the front. P'ihyon did this in `Save4`. Set it to 0, or put a unit there.
 - **Retaken towns become targets to defend.** In `Save4`, six ROK brigades were pulled away from the north and Pyongyang to retaken landing towns, five of them at priority 16. Towns at 15 near the front drew none, so we lowered the landing towns to 15. In the next playtest, only one extra battalion ended up there, instead of six brigades.
-- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it. A day later, three of the six were still there, and the other three had fallen back to a town further from the front. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades don't get a new target by themselves. BMS doesn't count their town as covered either, so it may send a second brigade there.
+- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it. A day later, three of the six were still there, and the other three had fallen back to a town further from the front. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades mostly don't get a new target by themselves. But in a later playtest, one that had taken its town got a defend order for a town well behind the front, with the flag still set. BMS doesn't count their town as covered either, so it may send a second brigade there.
 - **Placeholder brigades can cover a city you can't lower.** This is for cities above 80 near the front that you don't want fought over. BMS may send each one a brigade to defend it and another to secure it, so it takes two: small, not scripted, placed far away, with orders 6 (defend) and 2 (secure) for that city. The city must belong to their side and be within about three objective links of the front (two for secure), or BMS replaces the orders. They don't help with towns that change hands, or with the spillover of an attack. `Save4` has four for Manp'o and Hyesan. In a 24-hour playtest they kept their orders, and no other brigade was sent to either city.
 - **A target doesn't have to be a town.** A scripted brigade took a port in `Save4`. Check the objective links first: a place next door on the map may only be reachable by a long way round.
 - **A brigade that loses its town gets a new one,** which can be far away. The longer the campaign runs, the less the starting orders matter, so shape the target list and not only the orders.
@@ -282,7 +282,7 @@ Set up in `Save0` to `Save3` on 30 December 2026, using what the Taegeukgi Spiri
 |---|---|
 | Remote towns at 0 | Far fewer brigades ran northeast |
 | One town per brigade | Most brigades kept to their sector for the first hours |
-| Landing towns at 15 | One extra battalion went there, instead of six brigades |
+| Landing towns at 15 | One extra battalion went there, instead of six brigades. But the PRC never retook two lost towns that its landings depended on, so those two are now at 40, with garrisons (not playtested yet). |
 | Placeholder brigades | Worked for 24 hours |
 | Scripted orders for nearby targets | Worked |
 | Scripted orders for deep targets | Failed for seven of eight brigades |
