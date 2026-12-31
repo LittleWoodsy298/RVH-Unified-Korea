@@ -2744,4 +2744,19 @@
         <InfiniteAA>0</InfiniteAA>
         <InfiniteGun>0</InfiniteGun>
     </SSD>
+    <SSD Num="117">
+        <WpnStores_44>60</WpnStores_44>
+        <WpnStores_70>200</WpnStores_70>
+        <WpnStores_208>60</WpnStores_208>
+        <WpnStores_376>160</WpnStores_376>
+        <WpnStores_806>80</WpnStores_806>
+        <WpnStores_814>40</WpnStores_814>
+        <WpnStores_816>200</WpnStores_816>
+        <WpnStores_818>160</WpnStores_818>
+        <WpnStores_822>100</WpnStores_822>
+        <WpnStores_826>100</WpnStores_826>
+        <InfiniteAG>0</InfiniteAG>
+        <InfiniteAA>0</InfiniteAA>
+        <InfiniteGun>0</InfiniteGun>
+    </SSD>
 </SSDRecords>
