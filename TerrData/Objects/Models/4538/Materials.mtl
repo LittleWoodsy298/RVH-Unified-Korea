@@ -1,0 +1,31 @@
+{
+  "Materials": [
+    {
+      "Name": "4538-Car2Silver",
+      "Textures": [
+        {
+          "File": "Car2Silver_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "4533/Car2_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "4533/Car2_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      }
+    }
+  ]
+}
