@@ -19,7 +19,7 @@ The west map was redrawn from `Save4.cam` on 30 December 2026. The others date f
 | [`Save4.map-rok-1-ground-west.jpg`](Save4.map-rok-1-ground-west.jpg) | Ground units from the Yalu to Seoul, their routes and arrival times, and the targets of the counterattack on the landing (section 6) | The 5th Armored, 2nd Infantry, 10th, 16th and 21st Mechanized, 70th Infantry and 5th Artillery Brigades have moved and have new orders |
 | [`Save4.map-rok-2-ground-northeast.jpg`](Save4.map-rok-2-ground-northeast.jpg) | Ground units and routes from Kanggye to the east coast (section 6) | The 15th Division and 2nd Artillery are held back, and the 2nd Artillery moved to Wonsan. The 23rd Infantry's route stops at Hahwa-kol, south of Kanggye. |
 | [`Save4.map-rok-3-ground-south.jpg`](Save4.map-rok-3-ground-south.jpg) | III Corps' garrisons in the south (section 6) | Use it only for III Corps, whose positions here haven't changed. Most of those units are held back, except the token battalions. Many units around Seoul and Cheonan have moved. |
-| [`Save4.map-rok-4-navy.jpg`](Save4.map-rok-4-navy.jpg) | The South Korean navy's patrol areas, and the PRC's warships at the start (section 7) | Nothing. Drawn on 31 December 2026. |
+| [`Save4.map-rok-4-navy.jpg`](Save4.map-rok-4-navy.jpg) | The South Korean navy's patrol areas, and the PRC's warships at the start (section 7) | D1 to D3 and F1 to F4 have moved since. Section 7 has their positions. |
 | [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 air defense moves north, and the PRC's air defenses facing them (section 5) | The moves marked "suggested" have been made. The gaps they left at Seongnam and Gimpo were filled again. |
 | [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 7) | Many merchant ships and trawlers have moved since |
 
@@ -78,6 +78,7 @@ These change during the campaign, and change back if the place changes hands aga
 - **SEAD strikes** can be planned sooner and closer together than BMS's default.
 - **Tempo:** attack missions repeat about half as often as before.
 - **Fighter cover and close air support** don't follow these priorities. A player can change that on the PAK map, for example by raising Haeju, Seosan and Kusong, and has to do it again after each load.
+- **Caution:** since 31 December 2026, the ROK accepts less risk on sweeps, strikes and ground attack, and repeats sweeps, airfield attacks, deep strikes and ground support less often. That includes the attack helicopters. Its first job in the air is to stop PRC close air support, not to provide its own. Not run in BMS yet.
 
 Initiative starts at U-ROK 10, PRC 90. BMS recalculates it every hour from the balance of forces.
 
@@ -95,25 +96,31 @@ U-ROK starts on the defensive until 01:00 on day 2. After that, BMS decides from
 
 ### Air
 
-36 ROK squadrons. 16 are active at the start and 20 arrive later. 15 are fighter squadrons with 360 aircraft, 168 of them at the start.
+42 ROK squadrons. 15 are active at the start and 27 arrive later. 21 are fighter squadrons with 504 aircraft, 144 of them at the start. Six of those fly jets on loan from the US and Japan.
 
 | Squadron | Aircraft | Number | Base | Arrives |
 |---|---|---|---|---|
-| 102nd | F-15K | 24 | Kalma | +50 hours |
+| 102nd | F-15K | 24 | Kalma | +32 hours |
 | 122nd | F-15K | 24 | Osan AB | Start |
-| 120th | F-16C Block 52 | 24 | Pukchang-up | Start |
+| 120th | F-16C Block 52 | 24 | Kalma | +44 hours |
 | 155th | F-16C Block 52 | 24 | Sunchon | Start |
 | 157th | F-16C Block 52 | 24 | Seosan AB | +20 hours |
-| 159th | F-16C Block 52 | 24 | Jungwon AB | +110 hours |
-| 111th | F-16C Block 52 | 24 | Gwangju AB | +170 hours |
+| 159th | F-16C Block 52 | 24 | Jungwon AB | +10 hours |
+| 111th | F-16C Block 52 | 24 | Gwangju AB | +72 hours |
 | 161st | F-16C Block 32 | 24 | Wonju AB | Start |
 | 162nd | F-16C Block 32 | 24 | Kalma | Start |
 | 153rd | F-4E | 24 | Cheongju | Start |
-| 152nd | F-4E | 24 | Cheongju | +80 hours |
-| 156th | F-4E | 24 | Cheongju | +200 hours |
+| 152nd | F-4E | 24 | Cheongju | +56 hours |
+| 156th | F-4E | 24 | Cheongju | +108 hours |
 | 105th | F-5E | 24 | Gangneung AB | Start |
-| 101st | F-5E | 24 | Suwon AB | +140 hours |
-| 201st | F-5E | 24 | Suwon AB | +230 hours |
+| 101st | F-5E | 24 | Suwon AB | +90 hours |
+| 201st | F-5E | 24 | Suwon AB | +126 hours |
+| 121st* | F-16C Block 30, on loan from the US | 24 | Seosan AB | +156 hours, or earlier for losses |
+| 112th* | F-4EJ, on loan from Japan | 24 | Gangneung AB | +192 hours, or earlier for losses |
+| 123rd* | F-16C Block 30, on loan from the US | 24 | Seosan AB | +228 hours, or earlier for losses |
+| 205th* | F-4EJ, on loan from Japan | 24 | Gangneung AB | +264 hours, or earlier for losses |
+| 202nd* | F-16C Block 30, on loan from the US | 24 | Jungwon AB | +300 hours, or earlier for losses |
+| 115th* | F-4EJ, on loan from Japan | 24 | Cheongju | +336 hours, or earlier for losses |
 | 261st | KC-135R | 4 | Seoul AB | Start |
 | 271st | E-3 | 4 | Seoul AB | Start |
 | 251st | C-130H | 16 | Cheongju | +36 hours |
@@ -138,6 +145,7 @@ U-ROK starts on the defensive until 01:00 on day 2. After that, BMS decides from
 
 - **E-3:** stands in for the ROKAF's E-737.
 - **161st:** the campaign's preselected squadron, so it can't be delayed.
+- **Loaned jets*:** the US and Japan send older jets without joining the war, and ROK pilots fly them. The loans are fiction. The squadron numbers are real ROKAF ones that this campaign didn't use yet, but we only saw them in search summaries of unit lists, not in the lists themselves. In reality these squadrons fly other types, such as the KF-16, F-5 and trainers. The bases of the 202nd and 115th are our choice.
 
 Three Japanese squadrons are based in Japan. Japan is allied with U-ROK, but not at war with the PRC, so it doesn't fight for now.
 
@@ -175,11 +183,14 @@ The number before each battalion type is how many the brigade has. Section 4 lis
 | Capital | 17th Division | 100th Infantry: 2 infantry, 1 M1A1; 101st Infantry: 2 infantry; 102nd Infantry: 2 infantry; 507th Infantry: 2 infantry; Division Artillery: 2 K-55A1 | 11 | 452 |
 |  | Corps troops | Capital Artillery: 2 K-55A1; 700th Commando: 2 commando; Separate battalions: 1 engineer | 5 | 131 |
 | 7th | Capital Mechanized Division | 1st Mechanized: 1 M1A1, 2 M2A3; Cavalry: 1 M1A1, 2 M2A3; 26th Mechanized: 2 M1A1, 1 M2A3; Division Artillery: 2 K-55A1 | 11 | 473 |
+|  | 11th Mechanized Division | 9th Mechanized: 1 M1A1, 2 K200; 13th Mechanized: 1 M1A1, 2 K200; 20th Mechanized: 1 M1A1, 2 K200; Division Artillery: 2 K-55A1, 1 M270 | 12 | 509 |
+|  | 20th Mechanized Division | 60th Mechanized: 2 K2, 1 M2A3; 61st Mechanized: 1 M1A1, 2 M2A3; 62nd Mechanized: 1 M1A1, 2 K200; Division Artillery: 2 K-55A1 | 11 | 479 |
+|  | 26th Mechanized Division | 73rd Mechanized: 1 M1A1, 2 K200; 75th Mechanized: 2 M1A1, 1 K200; 76th Mechanized: 1 M1A1, 2 K200; Division Artillery: 2 K-55A1 | 11 | 488 |
 |  | Corps troops | Air Assault: 2 air assault; 7th Artillery: 2 K-55A1, 1 M270; Separate battalions: 1 engineer, 2 Chun-ma | 8 | 152 |
 | Repair engineers | On air bases | 7 engineer | 7 | 105 |
-| **Total** | | | 219 | 8,344 |
+| **Total** | | | 253 | 9,820 |
 
-The numbers of the 91st, 92nd, 10th and 21st Mechanized Brigades couldn't be confirmed. The Capital Mechanized Division has no number in real life. BMS shows it as the 100th.
+The numbers of the 91st, 92nd, 10th and 21st Mechanized Brigades couldn't be confirmed, nor the 11th Division's 20th. The Capital Mechanized Division has no number in real life. BMS shows it as the 100th.
 
 ### Air defense
 
@@ -249,7 +260,7 @@ With all of Korea under the ROK, nine squadrons have moved north or closer to th
 | 102nd, F-15K | Daegu | Kalma | Covers the northeast and center |
 | 162nd, F-16C Block 32 | Gangneung | Kalma | Covers the northeast and center |
 | 155th, F-16C Block 52 | Jungwon | Sunchon | Covers the northwest |
-| 120th, F-16C Block 52 | Seosan | Pukchang | Covers the northwest |
+| 120th, F-16C Block 52 | Seosan | Kalma | Reserve for the northeast and center. It was at Pukchang from the start until 31 December 2026. |
 | 122nd, F-15K | Daegu | Osan | Covers the northwest from further back |
 | 261st, KC-135R | Gimhae | Seoul AB (Seongnam) | Tanker for the center |
 | 271st, E-3 | Gimhae | Seoul AB (Seongnam) | AWACS for the center |
@@ -266,46 +277,60 @@ With all of Korea under the ROK, nine squadrons have moved north or closer to th
 
 | Arrives | Fighters | Helicopters and support |
 |---|---|---|
+| +10 hours | 159th, F-16C Block 52, Jungwon | |
 | +12 hours | | 633rd, UH-60L |
 | +20 hours | 157th, F-16C Block 52, Seosan | |
+| +32 hours | 102nd, F-15K, Kalma | |
 | +36 hours | | 501st, MD-500; 251st, C-130H |
+| +44 hours | 120th, F-16C Block 52, Kalma | |
 | +48 hours | | 233rd, UH-60L |
-| +50 hours | 102nd, F-15K, Kalma | |
+| +56 hours | 152nd, F-4E, Cheongju | |
 | +60 hours | | 631st, UH-1H; 503rd, MD-500 |
-| +72 hours | | 257th, UH-60L; 258th, C-130H |
-| +80 hours | 152nd, F-4E, Cheongju | |
+| +72 hours | 111th, F-16C Block 52, Gwangju | 257th, UH-60L; 258th, C-130H |
 | +84 hours | | 513th, MD-500 |
+| +90 hours | 101st, F-5E, Suwon | |
 | +96 hours | | 631st, UH-60L; 1st, UH-1H |
-| +110 hours | 159th, F-16C Block 52, Jungwon | |
-| +140 hours | 101st, F-5E, Suwon | |
-| +170 hours | 111th, F-16C Block 52, Gwangju | |
-| +200 hours | 156th, F-4E, Cheongju | |
-| +230 hours | 201st, F-5E, Suwon | |
+| +108 hours | 156th, F-4E, Cheongju | |
+| +126 hours | 201st, F-5E, Suwon | |
+| +156 hours | 121st*, loaned F-16C Block 30, Seosan | |
+| +192 hours | 112th*, loaned F-4EJ, Gangneung | |
+| +228 hours | 123rd*, loaned F-16C Block 30, Seosan | |
+| +264 hours | 205th*, loaned F-4EJ, Gangneung | |
+| +300 hours | 202nd*, loaned F-16C Block 30, Jungwon | |
+| +336 hours | 115th*, loaned F-4EJ, Cheongju | |
 
 Aircraft on strength, without losses:
 
 | Hours | Fighters | Helicopters and support |
 |---|---|---|
-| Start | 168 | 182 |
+| Start | 144 | 182 |
+| +10 | 168 | 182 |
 | +12 | 168 | 204 |
 | +20 | 192 | 204 |
-| +36 | 192 | 242 |
-| +48 | 192 | 264 |
-| +50 | 216 | 264 |
-| +60 | 216 | 308 |
-| +72 | 216 | 346 |
-| +80 | 240 | 346 |
-| +84 | 240 | 368 |
-| +96 | 240 | 412 |
-| +110 | 264 | 412 |
-| +140 | 288 | 412 |
-| +170 | 312 | 412 |
-| +200 | 336 | 412 |
-| +230 | 360 | 412 |
+| +32 | 216 | 204 |
+| +36 | 216 | 242 |
+| +44 | 240 | 242 |
+| +48 | 240 | 264 |
+| +56 | 264 | 264 |
+| +60 | 264 | 308 |
+| +72 | 288 | 346 |
+| +84 | 288 | 368 |
+| +90 | 312 | 368 |
+| +96 | 312 | 412 |
+| +108 | 336 | 412 |
+| +126 | 360 | 412 |
+| +156 | 384 | 412 |
+| +192 | 408 | 412 |
+| +228 | 432 | 412 |
+| +264 | 456 | 412 |
+| +300 | 480 | 412 |
+| +336 | 504 | 412 |
 
-- **Why in stages:** in the sixth playtest, the two air forces destroyed each other in the first two days. It happened again on day 1 of the ninth. Since 31 December 2026, one fighter squadron arrives every 30 hours, from +20 to +230. The PRC's arrive one at a time too, every 13 hours.
+- **Why in stages:** in the sixth playtest, the two air forces destroyed each other in the first two days. It happened again in the ninth, the eleventh and the one to 08:57 on day 3. A cause of those three was found on 31 December 2026: our own trigger file made squadrons fly far more jets than they had ("Playtest to 08:57 on day 3" in the notes).
+- **Faster since then:** the ROK's own nine squadrons all arrive by +126 hours, not +230. The aim is that the ROK keeps contesting the air a little, without wiping out the PRC. Not run in BMS yet.
+- **Loaned jets:** each arrives at its hour at the latest. If 48 or fewer U-ROK fighters and attack jets are left at a check, the next squadron on the list comes in early. The checks are the PRC's: every 6 hours from +27 to +99, then every 12 hours to +243 (events 131 to 136).
 - **At the start:** the F-15Ks and F-16s based furthest north, apart from the 102nd. Extra utility, scout and attack helicopters and C-130s come later.
-- Every aircraft type keeps at least one squadron active from the start.
+- Each of the ROK's own aircraft types keeps at least one squadron active from the start. The loaned ones all come later.
 
 ### Air defense and repairs
 
@@ -344,15 +369,15 @@ Aircraft on strength, without losses:
 | 701st Commandos | I | Cover the inland road to Anju at Yongbyon |
 | 25th Division | I | 70th Brigade attacks Ryonngnam Port, and the 72nd defends Nampo Port. One battalion of the 71st holds Pyongyang, and the other arrives later. |
 | 5th Armored Brigade | V | Road march north from south of Pyongyang to defend the river crossings near Sinanju |
-| 8th Mechanized Division | V | The 10th and 21st Brigades counterattack the landing from the south. The 16th musters around Seoul and arrives at +24 hours, with orders to take Ryonngnam Port. If U-ROK takes Okang-ch'on, the 12th Division's 51st Infantry comes in near Sariwon to go for Pipa-got. |
+| 8th Mechanized Division | V | The 10th and 21st Brigades counterattack the landing from the south. The 16th musters around Seoul and arrives at +18 hours, with orders to take Ryonngnam Port. If U-ROK takes Okang-ch'on, the 12th Division's 51st Infantry comes in near Sariwon to go for Pipa-got. |
 | 6th Division | V | 2nd Brigade marches from near Kaesong to counterattack toward Sugyo-ri and Kwail. The 19th holds Chaeryong. The 7th guards the coast at Yonan against more landings. |
 | 5th Division, V Corps artillery | V | 27th Brigade moves to Sinchon. One battalion each of the 35th and 36th stays north of Seoul. The rest arrives later, with the 5th Artillery Brigade back at Seoul for BMS to use. |
 | 3rd Division | II | Hold Kanggye and the Yalu roads. 23rd Brigade moves to Hahwa-kol, just south of it. |
 | 7th Division, 3rd Armored Brigade | II | Close up on Kapsan and P'ungsan, facing Hyesan |
-| 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | II | The commandos hold Hamhung, Wonsan and Kowon, and watch the Yalu gap. The 15th Division and the artillery brigade are held back. |
+| 15th Division, 2nd Artillery Brigade, 702nd and 705th Commandos | II | The commandos hold Hamhung, Wonsan and Kowon, and watch the Yalu gap. The 15th's 38th Brigade blocks the coast road at Sin-ni, southwest of Anju. The rest of the 15th and the artillery brigade are held back. |
 | Capital Corps | Capital | Hold Seoul and the west coast |
 | III Corps | III | Hold the south, mostly with token battalions. The 21st Division screens the northeast. |
-| Capital Mechanized Division | 7th | Held back. The 1st and Cavalry Brigades arrive north of Seoul, as the reserve for I and V Corps. |
+| Capital Mechanized Division | 7th | The 1st and Cavalry Brigades arrive north of Seoul at +30 hours and drive up to hold Pyongyang, at Sunan and Pyongsong. The 26th Brigade and the artillery wait until Pyongyang falls, then block the road at Sariwon. |
 
 38 battalions have a road route from their starting positions. The longest takes a foot battalion about 30 hours.
 
@@ -387,10 +412,10 @@ Starting tasks of their battalions:
 
 - **Thinner on purpose:** the 70th, 10th and 21st start in screening positions, with one battalion each forward. The 2nd Infantry's tanks wait near Sinchon, so that they don't add to the first attack.
 - **Pipa-got and Okang-ch'on are far behind the front,** eight and four objective links away. Brigades with scripted orders for deep targets have failed before, so the 10th and 21st Mechanized's battalions also have routes along the roads to them.
-- **Okang-ch'on goes to the 21st** because the 2nd Infantry, on foot, would only arrive at about +30 hours, when the first follow-on landing is due there.
+- **Okang-ch'on goes to the 21st** because the 2nd Infantry, on foot, would only arrive at about +30 hours, after the first follow-on landing is due there.
 - **Ryonngnam Port,** 11 km west of Nampo, is the nearest port the PRC holds. In the BMS road network, it and Chaeryong-ni can only be reached directly from the Nampo side.
 - **Both landing ports are guarded:** a PRC air assault battalion stands right on Ryonngnam Port and another on Pipa-got.
-- **What stops the follow-on landings:** the PRC lands two more waves between +28 and +113 hours. For a full landing, it needs both Ryonngnam Port and Chaeryong-ni for the north shore, both Pipa-got Submarine Base and Okang-ch'on for the south shore, and Kwail Airbase for its air assault battalions. Taking one place of a pair lets only the leading units land there, about half or less, for as long as U-ROK holds it. Taking both stops the landings there. Sinking landing ships cancels loads too. The hours and limits are in section 7 of the PRC plan. Since the sixth playtest, the PRC has garrisons in Chaeryong-ni and Okang-ch'on. Both towns have priority 40, so BMS may send ROK brigades to hold them once they're retaken.
+- **What stops the follow-on landings:** the PRC lands two more waves between +27 and +76 hours. For a full landing, it needs both Ryonngnam Port and Chaeryong-ni for the north shore, both Pipa-got Submarine Base and Okang-ch'on for the south shore, and Kwail Airbase for its air assault battalions. Taking one place of a pair lets only the leading units land there, about half or less, for as long as U-ROK holds it. Taking both stops the landings there. Sinking landing ships cancels loads too. The hours and limits are in section 7 of the PRC plan. Since the sixth playtest, the PRC has garrisons in Chaeryong-ni and Okang-ch'on. Both towns have priority 40, so BMS may send ROK brigades to hold them once they're retaken.
 - **Then** the rest of the pocket and Kwail. Scripted brigades don't go on to a new target by themselves.
 - **Strength:** the ROK should be able to counterattack without crushing the landing on the first day. If five brigades aren't enough against the new landing force, give more of them scripted orders, or raise more landing towns above priority 15. Kangso, on the road from Nampo to Pyongyang, now has 20, so BMS may send a brigade to hold it.
 
@@ -404,6 +429,18 @@ The 1st Armored Brigade holds the roads south of Anju:
 | 12th Tank | Chaejon-ni (356,628) |
 | 13th Mechanized | Sukch'on (350,615) |
 | 14th Artillery | P'yong-ni (345,619) |
+
+### Coast road at Sin-ni
+
+Added on 31 December 2026, not run in BMS yet. In the last playtest, PRC battalions didn't stop at Anju. From about +13 hours they crossed the mouth of the Chongchon near 341,635, drove south through Manlipo-ri and Sin-ni, and went for Onch'on and the landing. The 38th Infantry Brigade now blocks that road from the start, with a scripted order to defend Sin-ni:
+
+| Battalion | Position |
+|---|---|
+| 381st K200 | Sin-ni (340,611) |
+| 382nd K200 | Pung-Gi, forward on the road (341,619) |
+| 383rd Tank | Manlipo-ri, the junction (342,616) |
+
+There's another Sin-ni at 336,623, a town off that road. This is the village the PRC took.
 
 ### Sinanju river crossings
 
@@ -455,6 +492,7 @@ Each brigade's position is that of its central battalion. "Scripted" means BMS s
 | 7th Division | 5th Infantry | 562,782 (2 km from P'ungsan) | Defend | Kapsan-up |
 | 7th Division | 8th Infantry | 574,803 (6 km from Kapsan-up) | Defend | Posong-ni |
 | 7th Division | Division Artillery | 582,767 (9 km from Honggun-ni) | Reserve | Honggun-ni |
+| 15th Division | 38th Infantry | 340,611 (at Sin-ni) | Defend, scripted | Sin-ni |
 | II Corps | 1st Armored | 361,619 (12 km from Sukch'on) | Defend, scripted | Anju |
 | II Corps | 705th Commando | 469,861 (12 km from Songjianghe) | Defend | Suyong-gol |
 | II Corps | 3rd Armored | 578,728 (5 km from Konp'a-ni) | Reserve | P'ungsan |
@@ -501,7 +539,7 @@ Separate battalions: engineers near Chongju (319,643), Sariwon (356,508), Hamhun
 | +10 hours | 30th Mechanized Division, Division Artillery | 2 K-55A1 | 351,564; 350,557 |
 | +10 hours | I Corps, 1st Artillery (K9) | 4 K-55A1 | 368,567; 367,560; 362,559; 364,553 |
 | +24 hours | 5th Division, Division Artillery | 1 K-55A1, 1 M198 | 434,448; 439,445 |
-| +24 hours | 8th Mechanized Division, 16th Mechanized | 2 M1A1, 1 K200 | 444,426; 443,422; 448,420 |
+| +18 hours | 8th Mechanized Division, 16th Mechanized | 2 M1A1, 1 K200 | 444,426; 443,422; 448,420 |
 | +24 hours | V Corps, 5th Artillery (K9) | 4 K-55A1 | 469,378; 470,374; 445,410; 446,405 |
 | +24 hours | V Corps, 5th Artillery (rockets, towed) | 2 M270, 2 M198 | 453,403; 466,375; 442,409; 446,400 |
 | +30 hours | Capital Mechanized Division, 1st Mechanized | 1 M1A1, 2 M2A3 | 486,413; 472,421; 470,428 |
@@ -514,31 +552,43 @@ Separate battalions: engineers near Chongju (319,643), Sariwon (356,508), Hamhun
 | +36 hours | 17th Division, 507th Infantry | 1 infantry | 503,276 |
 | +36 hours | 17th Division, Division Artillery | 1 K-55A1 | 477,424 |
 | +36 hours | Capital Corps, Capital Artillery | 1 K-55A1 | 467,408 |
-| +60 hours | Capital Mechanized Division, 26th Mechanized | 2 M1A1, 1 M2A3 | 455,417; 457,419; 482,404 |
-| +60 hours | Capital Mechanized Division, Division Artillery | 2 K-55A1 | 435,414; 443,401 |
+| Event 69 | Capital Mechanized Division, 26th Mechanized | 2 M1A1, 1 M2A3 | 455,417; 457,419; 482,404 |
+| Event 69 | Capital Mechanized Division, Division Artillery | 2 K-55A1 | 435,414; 443,401 |
 | +60 hours | 7th Corps, Air Assault | 2 air assault | 360,575; 352,567 |
-| +60 hours | 7th Corps, 7th Artillery | 2 K-55A1, 1 M270 | 450,405; 453,420; 448,423 |
-| +60 hours | 7th Corps, Capital Division Air Defense | 1 Chun-ma | 465,404 |
+| Event 69 | 7th Corps, 7th Artillery | 2 K-55A1, 1 M270 | 450,405; 453,420; 448,423 |
+| Event 69 | 7th Corps, Capital Division Air Defense | 1 Chun-ma | 465,404 |
 | +60 hours | 7th Corps, 517th Air Defense | 1 Chun-ma | 359,572 |
-| +60 hours | 7th Corps, 7th Engineer | 1 engineer | 452,415 |
-| No time | 15th Division, 38th Infantry | 2 K200, 1 M1A1 | 550,681; 542,683; 531,685 |
+| Event 69 | 7th Corps, 7th Engineer | 1 engineer | 452,415 |
 | No time | 15th Division, 39th Infantry | 2 K200 | 564,690; 557,684 |
 | No time | 15th Division, 50th Infantry | 2 K200 | 505,585; 500,588 |
 | No time | 15th Division, Division Artillery | 2 K-55A1 | 519,674; 512,667 |
 | Event 46 | 12th Division, 51st Infantry | 1 K200, 1 M1A1 | 357,510; 359,508 |
-| No time | 12th Division, 52nd Infantry | 1 K200 | 414,105 |
-| No time | 12th Division, Division Artillery | 1 M198 | 454,144 |
-| No time | 22nd Division, 53rd Infantry | 1 K200, 1 M1A1 | 657,144; 661,153 |
-| No time | 22nd Division, 55th Infantry | 1 K200 | 679,242 |
-| No time | 22nd Division, 56th Infantry | 1 K200 | 632,433 |
-| No time | 22nd Division, Division Artillery | 1 K-55A1 | 609,230 |
+| Event 70 | 12th Division, 52nd Infantry | 1 K200 | 414,105 |
+| Event 70 | 12th Division, Division Artillery | 1 M198 | 454,144 |
+| Event 70 | 22nd Division, 53rd Infantry | 1 K200, 1 M1A1 | 657,144; 661,153 |
+| Event 70 | 22nd Division, 55th Infantry | 1 K200 | 679,242 |
+| Event 70 | 22nd Division, 56th Infantry | 1 K200 | 632,433 |
+| Event 70 | 22nd Division, Division Artillery | 1 K-55A1 | 609,230 |
 | No time | II Corps, 2nd Artillery | 2 K-55A1, 1 M270 | 506,581; 501,586; 499,575 |
-| No time | III Corps, 102nd Armored | 2 M1A1, 1 K-55A1 | 612,216; 612,222; 605,222 |
-| No time | III Corps, 3rd Artillery | 1 K-55A1, 1 M270 | 589,150; 587,156 |
+| Event 70 | III Corps, 102nd Armored | 2 M1A1, 1 K-55A1 | 612,216; 612,222; 605,222 |
+| Event 70 | III Corps, 3rd Artillery | 1 K-55A1, 1 M270 | 589,150; 587,156 |
 | No time | III Corps, 703rd Commando | 1 commando | 452,135 |
+| Event 71 | 11th Mechanized Division, 9th Mechanized | 1 M1A1, 2 K200 | 646,141; 651,141; 649,149 |
+| Event 71 | 11th Mechanized Division, 13th Mechanized | 1 M1A1, 2 K200 | 650,161; 637,150; 636,153 |
+| Event 71 | 11th Mechanized Division, 20th Mechanized | 1 M1A1, 2 K200 | 686,179; 680,189; 655,190 |
+| Event 71 | 11th Mechanized Division, Division Artillery | 2 K-55A1, 1 M270 | 674,170; 658,187; 628,159 |
+| Event 71 | 11th Mechanized Division, Air Defense | 1 Chun-ma | 664,145 |
+| Event 72 | 20th Mechanized Division, 60th Mechanized | 2 K2, 1 M2A3 | 619,221; 614,228; 606,229 |
+| Event 72 | 20th Mechanized Division, 61st Mechanized | 1 M1A1, 2 M2A3 | 623,214; 630,221; 603,214 |
+| Event 72 | 20th Mechanized Division, 62nd Mechanized | 1 M1A1, 2 K200 | 593,232; 595,209; 586,248 |
+| Event 72 | 20th Mechanized Division, Division Artillery | 2 K-55A1 | 599,200; 583,225 |
+| Event 72 | 26th Mechanized Division, 73rd Mechanized | 1 M1A1, 2 K200 | 501,273; 503,282; 507,290 |
+| Event 72 | 26th Mechanized Division, 75th Mechanized | 2 M1A1, 1 K200 | 446,156; 464,158; 455,154 |
+| Event 72 | 26th Mechanized Division, 76th Mechanized | 1 M1A1, 2 K200 | 440,127; 464,130; 462,122 |
+| Event 72 | 26th Mechanized Division, Division Artillery | 2 K-55A1 | 488,265; 520,268 |
 
 - **Reason for the delay:** before these cuts, the ROK had 7,712 active vehicles against the PRC's 3,790, by an earlier count.
-- **No arrival time:** these units won't appear until someone sets a time or writes a trigger. Only the 51st Infantry has a trigger so far.
+- **No arrival time:** these units won't appear until someone sets a time or writes a trigger. Units marked with an event come in by trigger instead: see "Holding Pyongyang and Seoul" below.
 - **+10 hours:** no routes, so BMS decides where these units go from Pyongyang.
 - **16th Mechanized:** arrives north of Seoul with a scripted order to capture Ryonngnam Port. BMS decides its route, and may still send it somewhere else. The 70th Infantry has the same target at the start, and BMS may only let one of them keep it.
 - **51st Infantry, waiting part:** has no time. A trigger (event 46) brings it in south of Sariwon when U-ROK holds Okang-ch'on and the PRC still holds Pipa-got. It has a scripted order to capture Pipa-got.
@@ -549,23 +599,59 @@ Ground strength over time, without air defense battalions:
 
 | Hours | Battalions active | Vehicles |
 |---|---|---|
-| Start | 137 | 5,253 |
-| +10 | 147 | 5,657 |
-| +24 | 160 | 6,145 |
-| +30 | 166 | 6,413 |
-| +36 | 177 | 6,865 |
-| +60 | 188 | 7,202 |
-| With the units that have no time | 215 | 8,304 |
+| Start | 140 | 5,393 |
+| +10 | 150 | 5,797 |
+| +18 | 153 | 5,933 |
+| +24 | 163 | 6,285 |
+| +30 | 169 | 6,553 |
+| +36 | 180 | 7,005 |
+| +60 | 182 | 7,033 |
+| Pyongyang lost (events 69 and 70) | 203 | 7,837 |
+| Seoul threatened (event 71) | 215 | 8,346 |
+| Counterattack (event 72) | 237 | 9,313 |
+
+The last three rows add up all units, without losses.
+
+### Holding Pyongyang and Seoul
+
+Added on 31 December 2026, not run in BMS yet. Pyongyang should be at risk without being certain to fall: about three times in four without players, by a rough estimate.
+
+| Step | When | What happens |
+|---|---|---|
+| 1 | +30 hours | The 1st Mechanized and Cavalry Brigades (268 vehicles) leave Seoul with scripted orders to defend Sunan and Pyongsong, the two ways into Pyongyang from the north. They should be there around +42. |
+| 2 | Pyongyang falls (event 69) | The last reserves at Seoul (294 vehicles, plus an engineer and an air defense battalion) come in. The 26th Mechanized defends Sariwon, with the artillery at Pongsan and Unp'a. |
+| 3 | Pyongyang falls (event 70) | 12 battalions with 495 vehicles leave the southern cities. The 102nd Armored (Daegu) goes to Kumch'on, the 53rd (Busan) to Pyongsan, the 55th (Pohang) to Kaesong, the 56th (Gangneung) to T'osan-up and the 52nd (Mokpo) to Kaepung, with artillery behind them. |
+| 4 | Sariwon or Kaesong falls (event 71) | The 11th Mechanized Division (12 battalions, 509 vehicles, plus its air defense battalion) leaves Busan and Ulsan to hold Munsan, Dongducheon and Gimpo, with its artillery at Goyang |
+| 5 | From day 8, if U-ROK holds Seoul, Kwail and Ryonngnam Port (event 72) | The 20th (Daegu) and 26th (Daejeon and Gwangju) Mechanized Divisions, 22 battalions with 967 vehicles, come up for a counterattack. The 11th comes too, if it hasn't yet. |
+
+- **The drive takes time.** From Busan or Daegu to Kaesong should take one to two days, by the 16th Mechanized's pace in the last playtest.
+- **Orders:** steps 1 to 4 have scripted orders, so that BMS doesn't send them elsewhere. The 20th and 26th don't, so that BMS can order them to attack.
+- **The counterattack needs the initiative.** BMS only orders attacks on towns in a full offensive, and that depends on the balance of vehicles, aircraft and losses. If the PRC still rules the air, these divisions may only defend.
+- **Order of battle:** the three divisions follow the order of battle researched on 29 December 2026, brigade by brigade. A star marks what that research couldn't confirm. BMS shows its own battalion numbers, such as the 201st for the 20th Brigade's first.
+
+| Division | Brigade | Battalions |
+|---|---|---|
+| 11th Mechanized | 9th | 56th Tank, 127th and 128th Mechanized |
+| | 13th | 36th Tank, 112th and 129th Mechanized |
+| | 20th* | 59th Tank, 130th Mechanized, one mechanized* |
+| | Artillery | 55th\/78th, 91st\/955th, rockets, air defense |
+| 20th Mechanized | 60th | 26th and 32nd Tank (K2), 107th Mechanized |
+| | 61st | 12th Tank, 108th and 111th Mechanized |
+| | 62nd* | 37th Tank, two mechanized* |
+| | Artillery* | 53rd, one battalion* |
+| 26th Mechanized | 73rd | 57th Tank, 121st and 123rd Mechanized |
+| | 75th | 27th and 38th Tank, 125th Mechanized |
+| | 76th | 25th Tank, 120th and 126th Mechanized |
+| | Artillery | 222nd\/228th, 231st\/631st |
+
+- **The 20th and 62nd Brigades:** the research had both as a third brigade without a number. An undated Korean forum post lists the 62nd in the 20th Division. For the 11th's, the only clue is that its 59th Tank and 130th Mechanized Battalions are now in the 20th Armored Brigade, formed in 2019 partly from the 11th Division. Wikipedia also has the 61st with the 12th Tank, 108th and 111th, now under the 11th Division.
 
 ### Planned, not built
 
-64 more reserve battalions, with 2,555 vehicles. Their structure was approved on 29 December, but they have no positions or arrival times. A star marks a unit whose number is unknown or couldn't be confirmed.
+29 more reserve battalions, with 1,108 vehicles. Their structure was approved on 29 December, but they have no positions or arrival times. A star marks a unit whose number is unknown or couldn't be confirmed.
 
 | Formation | Corps | Brigades | Battalions | Vehicles |
 |---|---|---|---|---|
-| 11th Mechanized Division | 7th | 9th, 13th, third brigade*, artillery | 13 | 501 |
-| 20th Mechanized Division | 7th | 60th, 61st*, third brigade*, artillery* | 11 | 473 |
-| 26th Mechanized Division | 7th | 73rd, 75th, 76th, artillery | 11 | 473 |
 | 28th Infantry Division | V | Three brigades*, artillery* | 9 | 378 |
 | 2nd Infantry Division | III | 17th, two brigades*, artillery* | 9 | 384 |
 | 7th Infantry Division | II | 3rd | 3 | 130 |
@@ -578,20 +664,20 @@ Ground strength over time, without air defense battalions:
 Added on 31 December 2026. **Not run in BMS yet.** All groups are active from the start, and no naval reinforcements are planned.
 
 - **Main task:** isolate the north Yellow Sea. The destroyers and five frigate pairs are off the southwest corner of the peninsula, across the way south. Striking west toward the Chinese coast is out of scope.
-- **Distance:** they're placed as if both sides had their real anti-ship missiles. They start 194 to 225 nm from where the PRC's three blocking groups south of the landings start, and no patrol point is closer than 190 nm. They stay out of the far west because of PRC naval forces there.
+- **Distance:** they're placed as if both sides had their real anti-ship missiles. They start 195 to 249 nm from where the PRC's three blocking groups south of the landings start, and no patrol point is closer than 191 nm. They stay out of the far west because of PRC naval forces there.
 - **Coasts:** patrol boats watch the west, south and east coasts, with three frigate pairs in the east.
 - **Air defense:** the destroyers' missiles reach 99 km. From their areas they cover most of the Mokpo coast, but not Incheon, Seoul or the landing.
 - **Against more landings,** the west coast still depends on aircraft, on the brigades around the landing, and on the 7th Brigade at Yonan and Capital Corps.
 
 | Key | Group | Squadron | Start | Area |
 |---|---|---|---|---|
-| D1 | 1 Burke, 2 Gwanggaeto | 71 | 283,107 | East of D3, off Heuksan |
-| D2 | 1 Burke, 2 Gwanggaeto | 72 | 160,72 | West end of the line |
-| D3 | 1 Burke, 2 Gwanggaeto | 73* | 245,84 | Centre of the line |
-| F1 | 2 Ulsan | 21 | 204,76 | Between D2 and D3 |
-| F2 | 2 Ulsan | 22 | 153,34 | South of D2, west of F4 |
-| F3 | 2 Ulsan | 23 | 262,44 | South of D3 and D1 |
-| F4 | 2 Ulsan | 13 | 190,34 | Second line, south of D2 |
+| D1 | 1 Burke, 2 Gwanggaeto | 71 | 299,108 | East of D3, off Heuksan |
+| D2 | 1 Burke, 2 Gwanggaeto | 72 | 191,45 | West end of the line |
+| D3 | 1 Burke, 2 Gwanggaeto | 73* | 267,93 | Centre of the line |
+| F1 | 2 Ulsan | 21 | 230,71 | Between D2 and D3 |
+| F2 | 2 Ulsan | 22 | 173,8 | Southwest of D2, west of F4 |
+| F3 | 2 Ulsan | 23 | 258,58 | South of D3 |
+| F4 | 2 Ulsan | 13 | 219,30 | Second line, southeast of D2 |
 | F5 | 2 Ulsan | 31 | 340,110 | Heuksan, east end of the line |
 | F6 | 2 Ulsan | 32 | 715,205 | Ulsan and Pohang |
 | F7 | 2 Ulsan | 11 | 678,445 | Donghae |
@@ -613,6 +699,8 @@ Added on 31 December 2026. **Not run in BMS yet.** All groups are active from th
 | P15 | 2 Chamsuri | 18* | 715,300 | Uljin and Yeongdeok |
 
 \* Not the number of a real squadron of this kind. The others are real squadron numbers, but no source was found for which ships were in them in 2016.
+
+The map shows D1 to D3 and F1 to F4 where they were before they were moved by hand later that day.
 
 ![The South Korean navy](Save4.map-rok-4-navy.jpg)
 

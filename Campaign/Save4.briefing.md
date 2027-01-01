@@ -44,9 +44,9 @@ Unified Korea is an add-on theater for Falcon BMS 4.38.2, built on the default K
 
 ## Where it stands
 
-`Save4.cam` has 1,285 units: both armies, both air forces, their air defenses, nine PRC naval task forces, 12 pairs of PRC missile boats, 26 ROK naval groups, the first PRC landing force and two follow-on waves, repair engineers and neutral shipping. The triggers and menu text are written.
+`Save4.cam` has 1,417 units: both armies, both air forces, their air defenses, nine PRC naval task forces, 12 pairs of PRC missile boats, 26 ROK naval groups, the first PRC landing force and two follow-on waves, repair engineers and neutral shipping. The triggers and menu text are written.
 
-There have been nine playtests. The sixth, saved up to 13:37 on day 3, was the first with the new ships and the follow-on landings. It ran without a crash. U-ROK held Anju and Pyongyang, no sea landing arrived because U-ROK held Chaeryong-ni and Okang-ch'on, and heavy air losses cost the PRC the initiative. "Sixth playtest" in the notes has the details.
+There have been more than eleven playtests. The sixth, saved up to 13:37 on day 3, was the first with the new ships and the follow-on landings. It ran without a crash. U-ROK held Anju and Pyongyang, no sea landing arrived because U-ROK held Chaeryong-ni and Okang-ch'on, and heavy air losses cost the PRC the initiative. "Sixth playtest" in the notes has the details.
 
 **Installed after it, run in the seventh:** PRC garrisons in those two towns, higher priorities for them, staged squadrons on both sides, more anti-tank missiles for the PRC's air assault battalions, and a thinner ROK counterattack on the landing ("Staged squadrons" and "Thinner counterattack" in the notes). The seventh playtest ran these to 16:32 on day 1.
 
@@ -54,19 +54,29 @@ There have been nine playtests. The sixth, saved up to 13:37 on day 3, was the f
 
 **Installed after the eighth, untested in BMS:** about half the sortie tempo for all sides, lower ROK air priorities in the northeast and north of the Yalu, a higher one for Kusong, and the neutral side and landing fleet B on each other's teams. A short run showed better flight density, but the map still froze. Since then: a trigger file that no longer sets every area priority on every pass, 45-minute fighter cover (both under "Air tasking" in the notes), and an air assault battalion on each landing port ("Port guards"). The ninth playtest ran these to 23:05 on day 1. The map froze much less, but both sides had lost over 90% of their jets by then.
 
-**Installed after the ninth, untested in BMS:** an earlier PRC reserve division and a longer preset offensive, ROK brigades for both landing ports, graded landings ("After the ninth playtest" in the notes), squadrons arriving one at a time ("Staged squadrons"), fewer ground attack missions ("Air tasking"), and ROK utility helicopters spread over the country. The next step is a playtest in a new campaign, because older saves don't have these changes.
+**Installed after the ninth, untested in BMS:** an earlier PRC reserve division and a longer preset offensive, ROK brigades for both landing ports, graded landings ("After the ninth playtest" in the notes), squadrons arriving one at a time ("Staged squadrons"), fewer ground attack missions ("Air tasking"), and ROK utility helicopters spread over the country. The tenth and eleventh ran these.
+
+**Installed after the eleventh, untested in BMS:** PRC tankers, no more helicopters on the carrier, faster PRC squadrons, squadrons that losses bring in early, more PRC close air support, and the 120th moved to Kalma ("After the eleventh playtest" in the notes). The next step is a playtest in a new campaign, because older saves don't have these changes.
+
+**Installed after the playtest that ended at 00:24 on day 3, untested in BMS:** new ship and landing hours, so that only one landing fleet is at the anchorage at a time, and the 38th Infantry Brigade at Sin-ni (sections 7 and 8 of the PRC plan, section 6 of the ROK plan). Also the follow-on forces: the PRC's 65th earlier, its 26th and 54th Group Armies, ROK reserves that drive up to hold Pyongyang, and ROK reserves from the south that come in by trigger ("Follow-on forces" in the notes).
+
+**Installed after the playtest that ended at 08:57 on day 3, untested in BMS:** the PRC's 112th, 113th, 65th, 26th and 54th now arrive in northwest Korea instead of China, because BMS never gave them targets there ("Why the reserves didn't move" in the notes).
+
+**Also installed after that playtest, untested in BMS:** a fix for the main reason both air forces burned out. Our own triggers made squadrons fly far more jets than they had. With it came earlier ROK squadrons, six squadrons with jets loaned by the US and Japan, and PRC air defenses on two islands ("Playtest to 08:57 on day 3: the air war" in the notes). Earlier air tuning was done with the fault in place, so test before tuning again.
 
 ## Decisions already made
 
 Don't reopen these unless your user asks.
 
 - The PRC's effort goes down the west coast to Pyongyang. Nobody should run northeast into the mountains, so most towns there have priority 0.
-- The ROK should be able to counterattack the landing, but not crush it on the first day. That's why the 5th Armored defends the crossings near Sinanju, and the 16th Mechanized only arrives at +24 hours, to go for Ryonngnam Port.
-- Without players, the PRC should be likely to take Pyongyang.
-- Squadrons on both sides arrive one at a time over about 10 to 15 days, so that the air forces don't destroy each other in the first two days.
+- The ROK should be able to counterattack the landing, but not crush it on the first day. That's why the 5th Armored defends the crossings near Sinanju, and the 16th Mechanized only arrives at +18 hours, to go for Ryonngnam Port.
+- Without players, the PRC should take Pyongyang about three times in four. The players decide whether it gets to Seoul, and whether the ROK can counterattack. The landing should be about 50-50, and hang on whether players stop the follow-on ships.
+- ROK reserves from around Seoul try to hold Pyongyang. The deep reserves muster in the southern cities, such as Busan and Daegu, and move up when Pyongyang falls or Seoul is threatened.
+- Squadrons on both sides arrive one at a time over about 14 to 16 days, so that the air forces don't destroy each other in the first two days. Losses bring reserves in early on both sides.
+- In the air, the ROK should contest the PRC a little throughout, with neither side wiped out for long. If the ROK needs help, it gets older jets on loan from the US and Japan, which stay out of the war.
+- ROK units follow the researched order of battle and equipment (section 3 of the ROK plan). Don't make up formations.
 - ROK reserves arrive in stages, so that the ROK doesn't outweigh the PRC at the start.
 - The goals don't have to match Yalu Fire's.
-- The PRC's 26th and 54th Group Armies are drafted, but on hold.
 - K200 battalions have 33 M113s, 6 TOW vehicles and 3 trucks, besides their K263s and mortars. Extra TOWs must not cost M113s.
 - Cargo ships should show on the 2D map, and fishing boats shouldn't. Installed, not run in BMS yet.
 
@@ -94,11 +104,13 @@ Don't reopen these unless your user asks.
 - Division numbers must be 1 to 254, or 0 for none. Higher ones crashed BMS on load.
 - A battalion type has 16 slots of up to 3 vehicles, so 48 at most. A naval group holds 16 ships at most.
 - A brigade and its battalions must have the same inactive flag and arrival hour. Hour 9999 means nothing brings them in except a trigger.
+- BMS gives a brigade no target if the road there costs more than 500, so reserves far behind the front never move.
 - BMS replaces most starting orders within hours. Scripted orders last, but only work for targets near the front.
 - Two brigades with the same target town: one of them gets sent elsewhere, often far away.
 - Starting initiative fades within hours. The balance of active vehicles and aircraft decides who attacks.
 - When a new campaign starts, BMS refills squadrons and naval groups to the strength in the database. Lower numbers in the save don't last.
 - Object ids and campaign ids are different numbers for the same unit or place. Triggers use campaign ids.
+- Never repeat `#SET_PAK_PRIORITY` or `#SET_PAK_PRIORITY_AIR` in the triggers. Each one moves every squadron's schedule ahead, and squadrons then fly jets they don't have. `#SET_PAK_PRIORITY_GND` is fine.
 
 ## Trigger findings
 
@@ -116,8 +128,7 @@ Tested in Taegeukgi Spirit '92 on 30 December 2026.
 The full list is under "To do" in the notes. This is the short version, by what each item is waiting for.
 
 **Needs a decision from your user**
-- Brigade numbers 8, 11, 58, 138 and 199, which are in two PRC plans at once.
-- When the ROK reserves without an arrival time come in: the 15th Division, the 2nd Artillery Brigade and the units in the south.
+- When the ROK reserves without an arrival time come in: the rest of the 15th Division and the 2nd Artillery Brigade.
 - Types, numbers and bases for PRC attack helicopters in the north and for strategic bombers.
 
 **Needs a playtest**
@@ -125,14 +136,14 @@ The full list is under "To do" in the notes. This is the short version, by what 
 - Whether follow-on brigades get targets from BMS and attack toward Pyongyang.
 - Whether landings stop when ships are lost.
 - Whether the staged squadrons keep both air forces going, and whether the beachhead holds longer.
-- Whether the ROK navy keeps to its patrol areas, and how it changes the air war.
+- How the ROK navy changes the air war. It kept to its patrol areas up to 08:57 on day 3.
+- Whether the PRC's blocking groups (7102 to 7105) keep to their new fixed patrols, away from ROK airbases ("Fixed patrols for the blocking groups" in the notes).
 - Whether repair engineers stay on their bases and speed up repairs.
 
 **Needs Woody**
 - Telling Woody about our entries, including the K200 battalion and the landing vehicles.
 
 **Next stages, wanted by the campaign's author**
-- Triggers that bring in more PRC group armies and aircraft, and some ROK reinforcements, depending on losses.
 - If the ROK is stretched, a US carrier group and Japanese forces join on its side.
 
 **Can be built now**

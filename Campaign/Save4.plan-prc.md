@@ -23,15 +23,15 @@ These maps were drawn on 29 and 30 December 2026, while the campaign was being b
 | Map | Shows | Changed since |
 |---|---|---|
 | [`Save4.map-prc-1-main-effort.jpg`](Save4.map-prc-1-main-effort.jpg) | The 39th and 40th Group Armies and their two axes, to Anju and Yongbyon (section 6) | The 3rd and 64th Armored and 191st Mechanized now arrive after 12 hours, and the 6th Armored after 24. The 65th's battalions moved: see map 2. |
-| [`Save4.map-prc-2-depth-and-reserves.jpg`](Save4.map-prc-2-depth-and-reserves.jpg) | The highways back to Shenyang, Haicheng and Zhuanghe, with the 38th and 65th Group Armies (section 6) | The units in white arrive after 48 hours, not by trigger. The 6th Armored, 112th and 113th arrive after 24 hours. One engineer battalion moved to Dandong Langtou Airbase. |
+| [`Save4.map-prc-2-depth-and-reserves.jpg`](Save4.map-prc-2-depth-and-reserves.jpg) | The highways back to Shenyang, Haicheng and Zhuanghe, with the 38th and 65th Group Armies (section 6) | The units in white arrive after 24 hours, not by trigger. The 6th Armored, 112th and 113th arrive after 16 hours. One engineer battalion moved to Dandong Langtou Airbase. |
 | [`Save4.map-prc-3-kanggye-tonghua.jpg`](Save4.map-prc-3-kanggye-tonghua.jpg) | The 161st Division at Kanggye and Tonghua (section 6) | No PRC positions |
 | [`Save4.map-prc-4-hyesan-border-screen.jpg`](Save4.map-prc-4-hyesan-border-screen.jpg) | The 162nd Division at Hyesan, and the border screen (section 6) | No PRC positions |
-| [`Save4.map-prc-5-planned-26th-54th.jpg`](Save4.map-prc-5-planned-26th-54th.jpg) | **Planned, not built:** drafted positions for the 26th and 54th Group Armies (section 6) | Still on hold |
+| [`Save4.map-prc-5-planned-26th-54th.jpg`](Save4.map-prc-5-planned-26th-54th.jpg) | Positions of the 26th and 54th Group Armies (section 6) | Out of date: both now arrive in Korea, in the positions in section 6. Five brigades have other numbers. |
 | [`Save4.map-prc-6-follow-on-landings.jpg`](Save4.map-prc-6-follow-on-landings.jpg) | Where the follow-on landings come ashore, with their hours (section 7) | Now in the campaign. The map's legend still says it isn't. |
 | [`Save4.map-air-defenses-north.jpg`](Save4.map-air-defenses-north.jpg) | The 11 PRC air defense battalions on the border, and the ROK's (section 5) | The ROK moves marked "suggested" have been made |
 | [`Save4.map-neutral-shipping.jpg`](Save4.map-neutral-shipping.jpg) | Neutral merchant ships and the Chinese fishing fleet at the start (section 8) | Many merchant ships and trawlers have moved since |
 
-- **"Nothing here is in the campaign file yet":** maps 1, 3 and 4 still say this, but their units have been placed since. Only the two group armies on map 5 are still missing.
+- **"Nothing here is in the campaign file yet":** maps 1, 3 and 4 still say this, but their units have been placed since. So have the two group armies on map 5.
 - **Division numbers:** maps 1, 3 and 4 were drawn before some numbers changed. The 391st, 392nd, 401st, 402nd, 381st, 382nd, 651st and 652nd are now the 139th, 239th, 140th, 240th, 138th, 238th, 165th and 166th.
 - **ROK units:** the blue boxes show the ROK before its reserves were held back.
 - **No map yet:** the first landing force (section 7), which map 6 only shows as grey triangles, and the naval groups (section 8).
@@ -89,13 +89,13 @@ These change during the campaign, and change back if the places change hands aga
 
 **Air tasking:** attack missions repeat about half as often as before 31 December 2026, and naval strikes much less often. The PRC's attack packages ask for SEAD escorts in the same way as the ROK's. For its interdiction strikes, strikes and deep strikes, a target's distance from the front doesn't count against it.
 
-Initiative starts at PRC 90, U-ROK 10. The PRC also starts in a full offensive toward Pyongyang, set until the end of day 2 (hour 48). After that, BMS decides from the balance of forces.
+Initiative starts at PRC 90, U-ROK 10. The PRC also starts in a full offensive toward Pyongyang, set until the end of day 4 (hour 96), so that it lasts until the last group army has reached the front. After that, BMS decides from the balance of forces.
 
 ## 2. Plan in brief
 
 - **Main effort, coast:** the 39th Group Army attacks from Sinuiju toward Sonch'on, Chongju and Anju.
 - **Main effort, inland:** the 40th Group Army attacks from Kusong toward T'aech'on and Yongbyon.
-- **Reserves:** the 38th Group Army waits on the highways behind them, and the 65th arrives after 48 hours.
+- **Reserves:** the 38th Group Army waits on the highways behind them, the 65th arrives after 24 hours, the 26th after 48 and the 54th after 72.
 - **Holding attacks:** the 16th Group Army attacks at Kanggye and toward Kapsan, and screens the rest of the border. Nobody should run northeast into the mountains.
 - **Landing:** Marines and amphibious brigades hold the beachhead around Ryonngnam Port and Kwail, attack Nampo and its ports, and open the way for follow-on forces.
 - **Sea:** nine naval groups carry the landing and screen the Yellow Sea. 12 pairs of missile boats patrol close to the coasts.
@@ -104,13 +104,13 @@ Initiative starts at PRC 90, U-ROK 10. The PRC also starts in a full offensive t
 
 ### Air
 
-45 squadrons. 18 are active at the start and 27 arrive later. On 31 December 2026 the real J-10A and JH-7A replaced their stand-ins, J-16s replaced the Su-30MKKs, and two H-6 regiments joined.
+50 squadrons. 19 are active at the start and 31 arrive later. On 31 December 2026 the real J-10A and JH-7A replaced their stand-ins, J-16s replaced the Su-30MKKs, and two H-6 regiments joined.
 
 | Force | Squadrons | Aircraft |
 |---|---|---|
 | Based in the theater | 23 | 506: 468 fighters and attack jets, 2 AWACS, 14 transports, 22 helicopters |
-| From outside the theater | 18, 3 of them active at the start | 280 fighters and attack jets, 36 of them at the start, and 28 bombers, 14 of them at the start |
-| Carrier air wing | 3 | 24 fighters, 12 helicopters |
+| From outside the theater | 20, 5 of them active at the start | 280 fighters and attack jets, 36 of them at the start, 28 bombers, 14 of them at the start, and 8 tankers |
+| Carrier air wing | 6, 2 of them active at the start | 72 fighters, 24 of them at the start |
 | Landing force | 1 | 11 attack helicopters |
 
 **Strength in BMS:** the 20 fighter and attack regiments based in the theater have 24 aircraft in the file, but BMS cuts them to the database's 18, or 16 for the J-11B. The exceptions are the J-10A, which has 24 in the database, and the JH-7A, which has 18 in both. It will probably refill the helicopter squadrons at sea and at Kwail to 22.
@@ -150,32 +150,35 @@ Initiative starts at PRC 90, U-ROK 10. The PRC also starts in a full offensive t
 | Start | 54th, 18th Division, Changsha | J-16 | 18 | Taoxian |
 | Start | 70th, 24th Division, Yangcun | J-10A | 18 | Liaoyang |
 | Start | 28th*, 10th Division, Anqing | Tu-16, for the H-6 | 14 | Taoxian |
+| Start | 38th, 13th Division, Wuhan | Il-78M | 4 | Taoxian |
+| Start | 39th*, 13th Division, Wuhan | Il-78M | 4 | Shenyang Yuhong |
+| +16 hours | 85th*, 29th Division, Quzhou | J-16 | 18 | Taoxian |
+| +20 hours | 72nd, 24th Division, Yangcun | J-10A | 18 | Liaoyang |
+| +36 hours | 82nd*, 28th Division, Hangzhou | JH-7A | 18 | Liaoyang |
 | +48 hours | 107th*, 36th Division, Lintong | Tu-16, for the H-6 | 14 | Pulandian |
-| +55 hours | 72nd, 24th Division, Yangcun | J-10A | 18 | Liaoyang |
-| +107 hours | 85th*, 29th Division, Quzhou | J-16 | 18 | Taoxian |
-| +159 hours | 82nd*, 28th Division, Hangzhou | JH-7A | 18 | Liaoyang |
-| +185 hours | 19th*, 7th Division, Zhangjiakou | J-11B | 16 | Taoxian |
-| +198 hours | 8th*, 3rd Division, Wuhu | J-10A | 18 | Pulandian |
-| +237 hours | 176th Brigade, flight test and training | J-16 | 18 | Taoxian |
-| +250 hours | 9th*, 3rd Division, Wuhu | J-10A | 18 | Dandong |
-| +263 hours | 40th*, 14th Division, Nanchang | J-11B | 16 | Pulandian |
-| +276 hours | 83rd*, 28th Division, Hangzhou | JH-7A | 18 | Kaiyuan-Tieling |
-| +302 hours | 6th*, 2nd Division, Suixi | J-11B | 16 | Weihai |
-| +315 hours | 44th*, 15th Division, Huairen | J-10A | 18 | Taoxian |
-| +328 hours | 43rd*, 15th Division, Huairen | J-7G, for the J-7E | 18 | Dandong |
-| +341 hours | 98th*, 33rd Division, Chongqing | J-11B | 16 | Taoxian |
-| +354 hours | 131st*, 44th Division, Luliang | J-10A | 18 | Liaoyang |
+| +84 hours | 176th Brigade, flight test and training | J-16 | 18 | Taoxian |
+| +108 hours | 19th*, 7th Division, Zhangjiakou | J-11B | 16 | Taoxian |
+| +252 hours | 8th*, 3rd Division, Wuhu | J-10A | 18 | Pulandian |
+| +264 hours | 83rd*, 28th Division, Hangzhou | JH-7A | 18 | Kaiyuan-Tieling |
+| +276 hours | 40th*, 14th Division, Nanchang | J-11B | 16 | Pulandian |
+| +288 hours | 9th*, 3rd Division, Wuhu | J-10A | 18 | Dandong |
+| +300 hours | 6th*, 2nd Division, Suixi | J-11B | 16 | Weihai |
+| +324 hours | 44th*, 15th Division, Huairen | J-10A | 18 | Taoxian |
+| +348 hours | 98th*, 33rd Division, Chongqing | J-11B | 16 | Taoxian |
+| +360 hours | 43rd*, 15th Division, Huairen | J-7G, for the J-7E | 18 | Dandong |
+| +372 hours | 131st*, 44th Division, Luliang | J-10A | 18 | Liaoyang |
 
 - A star marks a unit whose number, base or aircraft is from memory and needs checking.
 - **J-16:** three full squadrons are far more than China had in 2016. Only a few had been delivered. The 54th and 85th really flew the Su-30MKK.
 - **H-6:** BMS has no H-6, so the stock Tu-16 stands in for it. It has the Tu-16's old weapons, not the H-6K's cruise missiles. Wikipedia lists the 28th and 107th with the H-6K, but doesn't say from when.
+- **Il-78M:** the PLA really had only three, delivered from 2014. Two squadrons of four are there so that one can cover for the other. The 39th's number is made up. They wear the Chinese markings that come with the stock model.
 
 **At sea and in the landing:**
 
 | Unit | Aircraft | Number | Base |
 |---|---|---|---|
 | 6th and 7th | J-15 | 12 each | Liaoning |
-| 8th | Mi-8, for the Z-18 and Z-9 | 12 | Liaoning |
+| 10th, 11th, 12th and 16th (made-up numbers) | J-15 | 12 each | Liaoning, as replacements. See section 5. |
 | 7th (placeholder number) | Mi-28, for the Z-10 | 11 | Kwail Airbase |
 
 ### Ground
@@ -201,9 +204,11 @@ Group armies have two divisions each. This is a simplification for BMS, not the 
 | 65th | 165th Division | 194th Infantry: 3 infantry, 1 D-30; 195th Infantry: 3 infantry, 1 D-30; 193rd Motorized: 3 BTR-80, 1 D-30 | 12 | 402 |
 |  | 166th Division | 65th Armored: 2 ZTZ-96A, 1 ZBD-86A, 1 2S19; 196th Mechanized: 1 ZTZ-96A, 2 ZBD-86A, 1 2S19; 70th Mechanized: 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 12 | 420 |
 |  | Artillery brigade | 65th Artillery: 2 2S19, 1 BM-30, 1 engineer | 4 | 79 |
+| 26th | All brigades | 28th Armored: 2 ZTZ-96A, 1 ZBD-86A, 1 2S19; 76th Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 78th Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 26th Armored: 2 ZTZ-96A, 1 ZBD-86A, 1 2S19; 88th Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 77th Motorized: 3 BTR-80, 1 D-30; 26th SP Artillery: 2 2S19, 1 BM-30, 1 engineer | 28 | 917 |
+| 54th | All brigades | 55th Armored: 2 ZTZ-96A, 1 ZBD-86A, 1 2S19; 160th Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 127th Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 54th Armored: 2 ZTZ-96A, 1 ZBD-86A, 1 2S19; 161st Mechanized: 2 ZBD-86A, 1 ZTZ-96A, 1 2S19; 162nd Motorized: 3 BTR-80, 1 D-30; 54th SP Artillery: 2 2S19, 1 BM-30, 1 engineer | 28 | 917 |
 | None | Placeholders | 901st Infantry: 1 infantry; 902nd Infantry: 1 infantry; 903rd Infantry: 1 infantry; 904th Infantry: 1 infantry | 4 | 112 |
 |  | Bridge engineers near Dandong | Separate battalions: 5 engineer | 5 | 60 |
-| **Total** | | | 149 | 4,673 |
+| **Total** | | | 205 | 6,507 |
 
 Landing force:
 
@@ -221,14 +226,14 @@ The 1st and 5th, and the 124th and 125th, stand for the two old amphibious divis
 
 ### Air defense
 
-54 battalions, apart from the three in the landing force.
+56 battalions, apart from the three in the landing force.
 
 | Type | Battalions | Where |
 |---|---|---|
 | HQ-9 | 3 | Near Pulandian (45,610), northeast of Shenyang (196,919), near Fengcheng (234,745) |
-| SA-10 | 3 | Near Anshan (125,805), near Heishan (73,915), east of Shenyang (272,905) |
+| SA-10 | 4 | Near Anshan (125,805), near Heishan (73,915), east of Shenyang (272,905), Yeonhwa-ri island (260,453) |
 | HQ-12 | 6 | Near Anshan (117,800), Liaoyang (139,831), west of Shenyang (129,917), Sinuiju (251,694), near Ch'unma (295,727), northwest of Ji'an (385,822) |
-| HQ-16 | 6 | Near Dandong (230,679), near Yongchon (261,682), Taegwan (317,705), Manpo airbase (415,804), Changbai (565,851), Helong (635,961) |
+| HQ-16 | 7 | Near Dandong (230,679), near Yongchon (261,682), Taegwan (317,705), Manpo airbase (415,804), Changbai (565,851), Helong (635,961), Ch'odo island (281,516) |
 | HQ-2 | 4 | Near Meihekou (347,976), on the coast east of Weihai (71,387), south of Liaoyang (142,785), near Laohutun (24,655) |
 | HQ-6A | 5 | Shenyang Beiling, Dandong, Liaoyang, Anshan and Dalian Sanshilipu airbases |
 | HQ-7 | 9 | Yanji, Taoxian, Laohutun, Fuxin and Pulandian airbases, and radar stations 1, 7, 11 and 12 |
@@ -307,56 +312,57 @@ Air defense battalions:
 - **Northern border:** the 34th and 35th at Tonghua, and the 61st and 63rd at Yanji.
 - **Yellow Sea:** the 36th and 55th at Weihai, and the Liaoning's J-15s.
 - **Landing:** the Mi-28s at Kwail Airbase.
-- **Fullest base:** Taoxian has 104 aircraft for 122 parking spots.
+- **Fullest base:** Taoxian has 108 aircraft for 122 parking spots.
 
 ### Reinforcements
 
 | Arrives | Squadrons |
 |---|---|
-| Start | 1st, 31st, 32nd, 36th, 46th, 54th, 56th, 70th and 88th, the J-15s of the 6th and 7th, and all support and helicopter squadrons |
-| +16 hours | 90th |
-| +29 hours | 13th |
-| +42 hours | 34th |
-| +55 hours | 72nd |
-| +68 hours | 89th |
-| +81 hours | 3rd |
-| +94 hours | 14th |
-| +107 hours | 85th* |
-| +120 hours | 62nd |
-| +133 hours | 2nd |
-| +146 hours | 55th |
-| +159 hours | 82nd* |
-| +172 hours | 35th |
-| +185 hours | 19th* |
-| +198 hours | 8th* |
-| +211 hours | 15th |
-| +224 hours | 61st |
-| +237 hours | 176th |
-| +250 hours | 9th* |
-| +263 hours | 40th* |
-| +276 hours | 83rd* |
-| +289 hours | 63rd |
-| +302 hours | 6th* |
-| +315 hours | 44th* |
-| +328 hours | 43rd* |
-| +341 hours | 98th* |
-| +354 hours | 131st* |
+| Start | 1st, 31st, 32nd, 36th, 46th, 54th, 56th, 70th and 88th, the J-15s of the 6th and 7th, and all support and helicopter squadrons, including the 38th and 39th tankers |
+| +4 hours | 90th |
+| +8 hours | 13th |
+| +12 hours | 34th |
+| +14 hours | J-15s, 10th, at the latest |
+| +16 hours | 85th* |
+| +20 hours | 72nd |
+| +24 hours | 14th |
+| +26 hours | J-15s, 11th, at the latest |
+| +30 hours | 89th |
+| +36 hours | 82nd* |
+| +38 hours | J-15s, 12th, at the latest |
+| +42 hours | 3rd |
+| +48 hours | 107th* (H-6) |
+| +50 hours | J-15s, 16th, at the latest |
+| +54 hours | 2nd |
+| +60 hours | 15th |
+| +66 hours | 62nd |
+| +72 hours | 55th |
+| +84 hours | 176th |
+| +96 hours | 35th |
+| +108 hours | 19th* |
+| +252 to +372 hours | Reserves, one every 12 hours at the latest: 8th*, 83rd*, 40th*, 9th*, 6th*, 61st, 44th*, 63rd, 98th*, 43rd*, 131st* |
 
 Fighters and attack jets on strength, without losses and with the database's strengths:
 
 | Hours | PRC | U-ROK | PRC for each U-ROK jet |
 |---|---|---|---|
-| Start | 184 | 168 | 1.10 |
-| +24 | 200 | 192 | 1.04 |
-| +48 | 236 | 192 | 1.23 |
-| +72 | 270 | 216 | 1.25 |
-| +120 | 342 | 264 | 1.30 |
-| +168 | 394 | 288 | 1.37 |
-| +240 | 500 | 360 | 1.39 |
-| +300 | 570 | 360 | 1.58 |
-| +360 | 656 | 360 | 1.82 |
+| Start | 184 | 144 | 1.28 |
+| +24 | 302 | 192 | 1.57 |
+| +48 | 378 | 240 | 1.58 |
+| +72 | 460 | 288 | 1.60 |
+| +120 | 512 | 336 | 1.52 |
+| +168 | 512 | 384 | 1.33 |
+| +240 | 512 | 432 | 1.19 |
+| +300 | 598 | 480 | 1.25 |
+| +372 | 704 | 504 | 1.40 |
 
-One squadron arrives every 13 hours, since 31 December 2026, so that the air force lasts longer and the balance with the ROK changes slowly.
+Since 31 December 2026, a squadron arrives every 4 hours on the first day, about every 6 on days 2 and 3 and every 12 on days 4 and 5, with attack jets mixed in from the start. Before, it was one every 13 hours, and U-ROK wore the PRC down.
+
+**Reinforcements for losses:** the triggers count the PRC's fighters, attack jets and bombers once an hour.
+
+- **Carrier:** the 10th comes in from +8 hours if 60 or fewer jets are left. The 11th, 12th and 16th come in from +18, +30 and +42 hours if 48 or fewer are left.
+- **Reserves:** if 48 or fewer jets are left at a check, the next squadron on the list comes in early. Checks are every 6 hours from +27 to +99, then every 12 hours to +243. Until 31 December 2026 they were 3 hours earlier, at the same time as new squadrons, which hid the losses. In the playtest to 08:57 on day 3, no reserve was called.
+- With losses like those in the eleventh playtest, all 11 reserves would be in by about +87 hours. After that, nothing is left to call. Losses should be much lower since the trigger fix of 31 December 2026 (see the notes).
 
 The J-15 6th and 7th fly from the Liaoning. The 6th* that arrives at +302 is a different unit.
 
@@ -365,6 +371,16 @@ Their aircraft and bases are in section 3.
 **Planned, with nothing decided yet:** attack helicopter squadrons for the northern front, and strategic bombers.
 
 ### Air defense and repairs
+
+**On the islands,** to cover the landing and keep ROK aircraft from crossing the Yellow Sea. In place from the start, not run in BMS yet:
+
+| Island | System | Grid | Range | Stands on |
+|---|---|---|---|---|
+| Yeonhwa-ri | SA-10 | 260,453 | 85 km | The early warning radar site |
+| Ch'odo | HQ-16 | 281,516 | 30 km | The naval base |
+
+- **Why the SA-10 and not the HQ-9:** the HQ-9 reaches 150 km, nearly to Sunan, and would shut down much more than the sea and the beaches. No ROK airbase with squadrons is within the SA-10's range.
+- **Fixed:** neither can leave its island. If U-ROK destroys them, nothing replaces them.
 
 11 battalions support the ground forces along the northern border. They are on or beside roads and hold in place. The distance was to the nearest active ROK battalion when they were placed.
 
@@ -396,9 +412,9 @@ Their aircraft and bases are in section 3.
 |---|---|
 | 39th | Main effort on the coast. The 202nd attacks Pansa-ri and the 116th Sonch'on. The 115th guards the flank at Uiju. The 39th and 190th wait north of the Yalu, and the 3rd Armored arrives after 12 hours. |
 | 40th | Main effort inland. The 40th Armored attacks T'aech'on, and the 118th drives for Yongbyon with a scripted order. The 119th attacks Panghyon and holds the high ground beside Kusong. The 120th is in reserve near Sinuiju. The 64th and 191st arrive after 12 hours. |
-| 38th | Reserve. The 1st Armored, 114th and 188th wait on the coastal highway. The 6th Armored, 112th and 113th arrive on the Shenyang highway after 24 hours. |
+| 38th | Reserve. The 1st Armored, 114th and 188th wait on the coastal highway. After 16 hours, the 6th Armored arrives at Fengcheng, and the 112th and 113th between Ch'aryon'gwan and the coast. |
 | 16th | The 47th attacks Kanggye, with the 46th behind it on the highway. The 48th garrisons Tonghua. The 68th attacks toward Kapsan. The 69th and 49th screen the other Yalu and Tumen crossings. |
-| 65th | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest arrives after 48 hours. |
+| 65th | The 194th has one battalion each in Shenyang, Fushun, Haicheng and Zhuanghe (towed guns in Fushun, infantry in the others). The rest arrives after 24 hours. |
 
 - **Routes:** 16 battalions of the attacking brigades have a road route. The other battalions of those brigades hold their positions, mostly as flank guards.
 - **Bridges:** five more engineer battalions stand around Dandong, three north of the Yalu and two south of it, to repair them. One of them is on Dandong Langtou Airbase. In the BMS road network, both axes depend on the bridges around Dandong and one bridge northwest of Sakchu.
@@ -455,22 +471,37 @@ Each brigade's position is that of its central battalion. "Scripted" means BMS s
 | +12 hours | 240th Division, 64th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 246,712; 245,717; 248,722; 251,727 |
 | +12 hours | 240th Division, 191st Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 281,727; 275,721; 273,719; 269,716 |
 | +16 hours | 138th Division, 6th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 228,717; 223,720; 219,725; 219,730 |
-| +16 hours | 138th Division, 112th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 211,746; 213,751; 214,757; 212,762 |
-| +16 hours | 138th Division, 113th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 208,773; 208,780; 205,785; 199,788 |
-| +48 hours | 165th Division, 195th Infantry | 3 infantry, 1 D-30 | 125,764; 121,766; 117,769; 114,772 |
-| +48 hours | 165th Division, 193rd Motorized | 3 BTR-80, 1 D-30 | 204,836; 201,838; 197,842; 195,846 |
-| +48 hours | 166th Division, 65th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 188,853; 184,855; 182,860; 181,865 |
-| +48 hours | 166th Division, 196th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 150,722; 151,729; 146,734; 144,739 |
-| +48 hours | 166th Division, 70th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 116,654; 111,650; 105,648; 100,644 |
-| +48 hours | 65th Group Army, 65th Artillery | 2 2S19, 1 BM-30, 1 engineer | 185,890; 191,893; 198,893; 204,893 |
+| +16 hours | 138th Division, 112th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 263,670; 261,670; 264,666; 260,666 |
+| +16 hours | 138th Division, 113th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 249,665; 251,666; 251,664; 249,670 |
+| +24 hours | 165th Division, 195th Infantry | 3 infantry, 1 D-30 | 261,654; 266,649; 268,649; 263,655 |
+| +24 hours | 165th Division, 193rd Motorized | 3 BTR-80, 1 D-30 | 267,658; 266,660; 269,655; 266,662 |
+| +24 hours | 166th Division, 65th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 282,663; 285,665; 285,662; 279,666 |
+| +24 hours | 166th Division, 196th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 272,665; 271,663; 269,668; 269,665 |
+| +24 hours | 166th Division, 70th Mechanized | 1 ZTZ-96A, 2 ZBD-86A, 1 2S19 | 290,659; 289,652; 287,661; 286,657 |
+| +24 hours | 65th Group Army, 65th Artillery | 2 2S19, 1 BM-30, 1 engineer | 266,675; 267,679; 268,676; 266,670 |
+| +48 hours | 26th Group Army, 28th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 303,646; 305,642; 301,645; 307,645 |
+| +48 hours | 26th Group Army, 76th Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 306,651; 308,653; 305,648; 310,644 |
+| +48 hours | 26th Group Army, 78th Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 298,648; 299,646; 297,646; 298,644 |
+| +48 hours | 26th Group Army, 26th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 316,646; 317,648; 312,646; 318,645 |
+| +48 hours | 26th Group Army, 88th Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 296,652; 293,650; 292,648; 294,653 |
+| +48 hours | 26th Group Army, 77th Motorized | 3 BTR-80, 1 D-30 | 289,662; 288,664; 292,660; 291,657 |
+| +48 hours | 26th Group Army, 26th SP Artillery | 2 2S19, 1 BM-30, 1 engineer | 290,646; 289,649; 294,648; 290,644 |
+| +72 hours | 54th Group Army, 55th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 318,669; 321,671; 318,665; 316,667 |
+| +72 hours | 54th Group Army, 160th Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 319,656; 318,662; 321,658; 318,658 |
+| +72 hours | 54th Group Army, 127th Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 315,664; 316,669; 316,672; 318,660 |
+| +72 hours | 54th Group Army, 54th Armored | 2 ZTZ-96A, 1 ZBD-86A, 1 2S19 | 339,669; 337,671; 335,672; 337,669 |
+| +72 hours | 54th Group Army, 161st Mechanized | 2 ZBD-86A, 1 ZTZ-96A, 1 2S19 | 317,674; 318,671; 320,674; 314,671 |
+| +72 hours | 54th Group Army, 162nd Motorized | 3 BTR-80, 1 D-30 | 320,678; 320,676; 317,678; 322,677 |
+| +72 hours | 54th Group Army, 54th SP Artillery | 2 2S19, 1 BM-30, 1 engineer | 317,686; 317,690; 315,683; 317,682 |
 
-The 65th's reserves come down three highways:
+The 112th, 113th and the reserves of the 65th, 26th and 54th arrive in ground the PRC should have taken by then. Until 31 December 2026 they arrived in China and never moved, because no target was in reach ("Why the reserves didn't move" in the notes). If U-ROK holds the ground around a unit, it should wait.
 
-| Highway | Units |
-|---|---|
-| G1113, Shenyang to Dandong | 193rd Motorized, 65th Armored, 65th SP Artillery |
-| G16, Haicheng to Xiuyan | 196th Mech, 195th Infantry |
-| G11, along the coast through Zhuanghe | 70th Mech |
+| Arrives | Units | Area |
+|---|---|---|
+| +16 hours | 112th and 113th Mechanized | Ch'aryon'gwan and Tasa-ri, just south of the Yalu |
+| +24 hours | 65th Group Army | Tongnim to Sonch'on, 65 to 95 km from Anju |
+| +48 hours | 26th Group Army | Sonch'on to Chongju, 35 to 70 km from Anju |
+| +72 hours | 54th Group Army | Around Panghyon, Kusong and T'aech'on, 35 to 65 km from Anju |
 
 Ground strength over time, with the landing force but without air defense battalions:
 
@@ -481,20 +512,19 @@ Ground strength over time, with the landing force but without air defense battal
 | +12 | 142 | 4,314 |
 | +16 | 154 | 4,734 |
 | +18 | 155 | 4,769 |
-| +48 | 179 | 5,540 |
+| +24 | 179 | 5,540 |
+| +48 | 207 | 6,457 |
+| +72 | 235 | 7,374 |
 
-### Planned, not built
+### The 26th and 54th Group Armies
 
-On hold. Positions for two more group armies are drafted. Some of their brigade numbers are from memory and need checking.
+Added on 31 December 2026, not run in BMS yet. They have 28 battalions and 917 vehicles each. The 26th arrives between Sonch'on and Chongju, the 54th around Panghyon, Kusong and T'aech'on. They have no scripted orders or routes, so BMS decides where they attack, as with the 65th.
 
-| Formation | Units | Battalions | Vehicles | Drafted position | Suggested arrival |
-|---|---|---|---|---|---|
-| 26th Group Army | 8th and 26th Armored, 58th, 138th and 199th Mech, 77th Motorized, 26th SP Artillery | 28 | 917 | Xiuyan to Fengcheng | Start, or +48 hours |
-| 54th Group Army | 11th and 54th Armored, 160th, 127th and 161st Mech, 162nd Motorized, 54th SP Artillery | 28 | 917 | Around Kuandian | +12 hours, or +72 hours |
+![26th and 54th Group Armies](Save4.map-prc-5-planned-26th-54th.jpg)
 
-![Planned: 26th and 54th Group Armies](Save4.map-prc-5-planned-26th-54th.jpg)
-
-The 8th, 11th, 58th, 138th and 199th are now used by the follow-on landings (section 7), so this draft needs other numbers before it is built.
+- **Numbers:** the follow-on landings (section 7) already use the 8th, 11th, 58th, 138th and 199th. Here those five brigades are the 28th and 55th Armored and the 76th, 78th and 88th Mechanized. The numbers are placeholders. The map still shows the old ones.
+- **Reaching the front:** they arrive within 35 to 70 km of Anju, so expect them to join the fight a few hours after they arrive. That's an estimate, not run in BMS yet. The map shows their old positions in China.
+- **Pyongyang:** meant to fall in about three of four campaigns without players. That's a rough estimate from the losses in one playtest, not a test result.
 
 ## 7. Ground: the landing
 
@@ -525,23 +555,23 @@ The campaign starts about 36 hours after the first landings. 16 combat battalion
 - **Port guards:** an air assault battalion stands right on each landing port, so that a single ROK battalion can't drive past the other defenders and take it.
 - **Towns that keep the landings open:** the 124th's air assault battalion holds Chaeryong-ni for the north shore. One of the 125th's two holds Okang-ch'on for the south shore, and the 5th's battalion at +6 holds Idop'o-ri next to it. Songhwa has no garrison any more, only an HQ-7.
 - **Retaking a lost town:** Chaeryong-ni and Okang-ch'on have priority 40, so BMS can also send follow-on brigades to hold or retake them.
-- **Later landings:** main force 2 brings the battalions at +6, +12 and +18. The 125th's two mechanized battalions were due with the reserve at +24 and +30, but start ashore now, so the lift assumes two more loads before the campaign starts.
+- **Later landings:** main force 2 brings the battalion at +6, and the reserve those at +12 and +18. The 125th's two mechanized battalions were due with the reserve at +24 and +30, but start ashore now, so the lift assumes two more loads before the campaign starts.
 - **Support:** HQ-17 on the north shore, HQ-7 at Kwail Airbase and Songhwa, engineers near Ryonngnam Port and at Changyon, supply at Chaeryong-ni and Kwail.
 
 ### Follow-on landings, in the file
 
-Installed on 30 December 2026. In the sixth playtest, the air assault battalions arrived but no sea landing did, because U-ROK held Chaeryong-ni and Okang-ch'on. The units are inactive until a trigger in `Save4.tri` brings them in at the hours below. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
+Installed on 30 December 2026, with new hours since the playtest of 31 December (not run in BMS yet). In the sixth playtest, the air assault battalions arrived but no sea landing did, because U-ROK held Chaeryong-ni and Okang-ch'on. The units are inactive until a trigger in `Save4.tri` brings them in at the hours below. Two waves bring 25 battalions with 687 vehicles by sea, and 4 air assault battalions by air. They use the same battalion types as the northern brigades.
 
 | Wave | Brigade | Shore | Task, not a fixed order | Ashore at (hours) |
 |---|---|---|---|---|
-| 1 | 138th Infantry | South | Hold Changnyon-ni to Unch'on | 3 infantry +30; towed guns, engineers and supply +34 |
-| 1 | 8th Armored | North | Through Nampo to Kangson and Pyongyang | Tank +45 and +48; mechanized +51; self-propelled guns +68 |
-| 1 | 199th Motorized | South | Reinforce Samch'on, then attack Sinchon and Chaeryong | Motor rifle +55, +58 and +60; towed guns +66 |
-| 2 | 8th Artillery | North | Support the attack on Pyongyang from Nampo | Self-propelled guns +71 and +73; rockets +75 |
-| 2 | 11th Armored | North | Follow the 8th Armored | Tank +90 and +93; mechanized +96; self-propelled guns +113 |
-| 2 | 58th Mechanized | North | Onch'on toward Taedong and Sunan | Mechanized +101 and +111; tank +104; self-propelled guns +106 |
+| 1 | 138th Infantry | South | Hold Changnyon-ni to Unch'on | 3 infantry +27; towed guns, engineers and supply +30 |
+| 1 | 8th Armored | North | Through Nampo to Kangson and Pyongyang | Tank +28 and +30; mechanized +32; self-propelled guns +37 |
+| 1 | 199th Motorized | South | Reinforce Samch'on, then attack Sinchon and Chaeryong | Motor rifle +36, +38 and +39; towed guns +40 |
+| 2 | 8th Artillery | North | Support the attack on Pyongyang from Nampo | Self-propelled guns +63 and +65; rockets +67 |
+| 2 | 11th Armored | North | Follow the 8th Armored | Tank +64 and +66; mechanized +68; self-propelled guns +76 |
+| 2 | 58th Mechanized | North | Onch'on toward Taedong and Sunan | Mechanized +72 and +75; tank +73; self-propelled guns +74 |
 
-**Air assault at Kwail Airbase,** as long as the PRC holds it: +28 and +52 in wave 1, +69 and +97 in wave 2.
+**Air assault at Kwail Airbase,** as long as the PRC holds it: +28 and +40 in wave 1, +63 and +71 in wave 2.
 
 ![Follow-on landings](Save4.map-prc-6-follow-on-landings.jpg)
 
@@ -551,13 +581,7 @@ Installed on 30 December 2026. In the sixth playtest, the air assault battalions
 
 ### Future option: waves 3 and 4
 
-An idea for later. It isn't scheduled or built. Two more waves could follow the same pattern as wave 2: the same two fleets, order of landing, unloading rate, port and ship rules, and two air assault battalions per wave at Kwail Airbase. Repeating wave 2 every 45 hours fits the ships' sailing and loading times:
-
-| Wave | Vanguard unloads | Main 1 unloads | Main 2 unloads | Reserve unloads | Air assault |
-|---|---|---|---|---|---|
-| 2, for comparison | 69-75 | 87-96 | 97-106 | 107-113 | +69 and +97 |
-| 3 | 114-120 | 132-141 | 142-151 | 152-158 | +114 and +142 |
-| 4 | 159-165 | 177-186 | 187-196 | 197-203 | +159 and +187 |
+An idea for later. It isn't scheduled or built. Two more waves could follow the same pattern as wave 2: the same two fleets, order of landing, unloading rate, port and ship rules, and two air assault battalions per wave at Kwail Airbase. The hours need working out again, because wave 2 now ends at +76. A fleet needs about 4.5 hours each way, plus time to load.
 
 - **Still to choose:** the brigades, their shores and tasks. Each wave can carry up to 360 vehicles.
 - **Ships:** the routes would have to be extended. They now end at Dalian after wave 2.
@@ -592,8 +616,10 @@ Nine task forces support the landing at the mouth of the Taedong. Its first obje
 | No. | Group | Route |
 |---|---|---|
 | 1 | Liaoning group | Loop west of 122.5 E, all campaign |
-| 2 to 4 | Barrier west, centre, east | Patrol around the northeast ends of their old areas on the Weihai to Dumujin line, all campaign |
-| 5 | Northern blocking force | Patrol between the landing groups and the ROK-held coast north of the Taedong, all campaign |
+| 2 to 4 | Barrier west, centre, east | Fixed patrol points within about 15 to 20 km of their starts, near the Weihai to Dumujin line, all 20 days |
+| 5 | Northern blocking force | Fixed patrol points within about 12 km of its start, between the landing groups and the ROK-held coast north of the Taedong, all 20 days |
+
+Groups 2 to 5 sail one leg at a time and wait in between, like the missile boats below. The two groups with Type 052Cs (150 km missiles) stay at least 160 km from every airbase the ROK holds at the start. The northern blocking force stays 36 km from Onchon airbase, just outside the 30 km reach of its Type 054As. Installed on 31 December 2026, not run in BMS yet.
 
 ### Missile boats, in the file
 
@@ -622,26 +648,23 @@ They sail one leg at a time and wait in between: a leg every 1.5 hours on day 1,
 
 Two fleets that always sail together: **fleet A** is the vanguard and main force 1, and **fleet B** is main force 2 and the reserve. The escorts sail with their landing ships on routes of their own, a few km to the side. Not run in this campaign yet. The '92 test used the same routes, and the wave 1 departures it covered ran on time, apart from the vanguard's (see below). It ended before the later trips. Hours from the start:
 
-| Wave | Fleet | Group | Loads at Dalian | Sails to Nampo | Unloads | Back to Dalian |
+| Wave | Fleet | Group | Sails to Nampo | At the anchorage | Unloads | Leaves |
 |---|---|---|---|---|---|---|
-| Start | A | Vanguard | | | Done | 0-2 |
-| Start | A | Main 1 | | | Done | 6-12 |
-| Start | B | Main 2 | | | Done | 6-12 |
-| Start | B | Reserve | | 19-21, from Kwail | 21-27 | 27-33 |
-| 1 | A | Vanguard | 2-22 | 22-28 | 28-34 | 51-57 |
-| 1 | A | Main 1 | 12-22 | 22-28 | 42-51 | 51-57 |
-| 1 | B | Main 2 | 12-46 | 46-52 | 52-61 | 68-74 |
-| 1 | B | Reserve | 33-46 | 46-52 | 62-68 | 68-74 |
-| 2 | A | Vanguard | 57-63 | 63-69 | 69-75 | 96-102 |
-| 2 | A | Main 1 | 57-63 | 63-69 | 87-96 | 96-102 |
-| 2 | B | Main 2 | 74-91 | 91-97 | 97-106 | 113-119 |
-| 2 | B | Reserve | 74-91 | 91-97 | 107-113 | 113-119 |
+| Start | A | Vanguard | | Already gone | | |
+| Start | A | Main 1 | | From the start | Done | 6 |
+| Start | B | Main 2 | | Off Sagi-ri | +6 | 6 |
+| Start | B | Reserve | 10.5, from Kwail | 11.5 | 12-18 | 20 |
+| 1 | A | Vanguard and main 1 | 22 | 26-26.5 | 27-32 | 33 |
+| 1 | B | Main 2 and reserve | 30.5 | 34.5-35 | 36-40 | 41 |
+| 2 | A | Vanguard and main 1 | 58 | 62-62.5 | 63-68 | 69 |
+| 2 | B | Main 2 and reserve | 66.5 | 70.5-71 | 72-76 | 77 |
 
-- **Berths at Dalian:** the vanguard has a new one, at 34,577. In the '92 test it never left its old one at 30,577. Main force 2 and the reserve use 33,581 and 34,578. Both left on time in the same test.
-- **Fleet B's arrival:** the plan asked for hour 62 at the latest. It arrives at 52, because main force 2 starts to unload then. The reserve waits offshore until 62.
+- **One fleet at a time:** a fleet reaches the anchorage about an hour or more after the other has left. The ships cover about 66 km an hour in the playtest saves, so Dalian to the river mouth takes about 4.5 hours. The old schedule allowed 6, so the fleets overlapped by 1 to 1.5 hours at every change.
+- **Both groups of a fleet unload at once,** the vanguard or main force 2 at the river mouth and the other about 6 km to the northwest. Before, one waited for the other. The first battalion is ashore about an hour after the ships arrive.
+- **Berths at Dalian:** the vanguard has a new one, at 34,577. In the '92 test it never left its old one at 30,577. Main force 2 and the reserve use 33,581 and 34,578.
 - **Lift per trip:** 70 vehicles each for the vanguard and the reserve, and 110 for each main force. A Type 072A carries 10 and a Type 071 carries 60.
-- **Unloading:** about 12 vehicles an hour.
-- **Tight spot:** fleet A has only 6 hours to load 175 vehicles before wave 2.
+- **Unloading:** about one battalion an hour for the whole fleet.
+- **The fleets still pass each other at sea,** about 60 km west of the anchorage and on lanes of their own.
 
 No other naval reinforcements are planned.
 
@@ -653,6 +676,5 @@ No other naval reinforcements are planned.
 
 ## 9. Still to decide
 
-- Whether to build the 26th and 54th Group Armies.
 - Attack helicopters for the north and strategic bombers: types, numbers and bases.
-- Whether the PRC keeps attacking after hour 48, when its preset offensive ends. It depends on the balance of forces.
+- Whether the PRC keeps attacking after hour 96, when its preset offensive ends. It depends on the balance of forces.

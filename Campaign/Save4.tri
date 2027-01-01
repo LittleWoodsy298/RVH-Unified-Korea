@@ -9,7 +9,7 @@
 // The first day is day 1, so day 21 means 20 full days have passed.
 //////////////////////////////////////////////////////////////////////////////
 // Required. Raise this if you use event numbers above 21.
-#TOTAL_EVENTS 80
+#TOTAL_EVENTS 140
 
 #SET_TEMPO 150
 
@@ -21,9 +21,15 @@
 //////////////////////////////////////////////////////////////////////////////
 // Area priorities (0 to 100). Never set them all on every pass: each line makes BMS redo
 // that side's whole air or ground plan, which froze the campaign map every five minutes.
-// They're all set once at the start, and again when they change. After that, one group is
-// set on each pass (events 51 to 64 take turns), because a saved game keeps only one
-// value for each area and side. After a load, they're all back within about 70 minutes.
+// They're all set once at the start, and again when they change. After that, only the GND
+// values take turns, one group on each pass (events 51 to 64), because a saved game keeps
+// only one value for each area and side, and that's the AIR one. After a load, the GND
+// values are back within about 70 minutes.
+// Never put an AIR line, or a plain #SET_PAK_PRIORITY (which sets both), in that rotation.
+// Each one moves the schedule of every squadron on that side 15 minutes ahead. Repeated,
+// they made squadrons fly several times more jets than they had, and wore out both air
+// forces within two days. AIR lines run at the start (event 12) and at a change of stage
+// (events 125, 126 and 127).
 // These never change. The defense lines, the PRC's plan and the landing are set below.
 // GND steers brigades. AIR only picks the area for a side's air offensive: every few
 // hours, the highest one its enemy holds, but never the same one twice in a row.
@@ -50,35 +56,46 @@
 	#DO_EVENT 62
 	#DO_EVENT 63
 	#DO_EVENT 64
+	#DO_EVENT 125
+	#DO_EVENT 126
+	#DO_EVENT 127
 #ENDIF
 // Fixed areas, in 10 groups (events 51 to 60), U-ROK (2) first and then the PRC (5)
 #IF_EVENT_PLAYED 60
 	#SET_PAK_PRIORITY_GND 5 1334 10
-	#SET_PAK_PRIORITY_AIR 5 1334 15
-	#SET_PAK_PRIORITY 5 1302 10
-	#SET_PAK_PRIORITY 5 1312 10
+	#SET_PAK_PRIORITY_GND 5 1302 10
+	#SET_PAK_PRIORITY_GND 5 1312 10
 	#SET_PAK_PRIORITY_GND 5 1318 10
-	#SET_PAK_PRIORITY_AIR 5 1318 15
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 5 1334 15
+		#SET_PAK_PRIORITY_AIR 5 1302 10
+		#SET_PAK_PRIORITY_AIR 5 1312 10
+		#SET_PAK_PRIORITY_AIR 5 1318 15
+	#ENDIF
 	#RESET_EVENT 60
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 61
 	#ENDIF
 #ENDIF
 #IF_EVENT_PLAYED 59
-	#SET_PAK_PRIORITY 5 466 10
+	#SET_PAK_PRIORITY_GND 5 466 10
 	#SET_PAK_PRIORITY_GND 5 2016 10
-	#SET_PAK_PRIORITY_AIR 5 2016 35
 	#SET_PAK_PRIORITY_GND 5 1278 10
-	#SET_PAK_PRIORITY_AIR 5 1278 35
 	#SET_PAK_PRIORITY_GND 5 1936 10
-	#SET_PAK_PRIORITY_AIR 5 1936 15
-	#SET_PAK_PRIORITY 5 1912 10
+	#SET_PAK_PRIORITY_GND 5 1912 10
 	#SET_PAK_PRIORITY_GND 5 2004 10
-	#SET_PAK_PRIORITY_AIR 5 2004 25
 	#SET_PAK_PRIORITY_GND 5 1862 10
-	#SET_PAK_PRIORITY_AIR 5 1862 20
 	#SET_PAK_PRIORITY_GND 5 1990 10
-	#SET_PAK_PRIORITY_AIR 5 1990 15
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 5 466 10
+		#SET_PAK_PRIORITY_AIR 5 2016 35
+		#SET_PAK_PRIORITY_AIR 5 1278 35
+		#SET_PAK_PRIORITY_AIR 5 1936 15
+		#SET_PAK_PRIORITY_AIR 5 1912 10
+		#SET_PAK_PRIORITY_AIR 5 2004 25
+		#SET_PAK_PRIORITY_AIR 5 1862 20
+		#SET_PAK_PRIORITY_AIR 5 1990 15
+	#ENDIF
 	#RESET_EVENT 59
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 60
@@ -86,20 +103,23 @@
 #ENDIF
 #IF_EVENT_PLAYED 58
 	#SET_PAK_PRIORITY_GND 5 1344 10
-	#SET_PAK_PRIORITY_AIR 5 1344 20
 	#SET_PAK_PRIORITY_GND 5 1340 10
-	#SET_PAK_PRIORITY_AIR 5 1340 15
 	#SET_PAK_PRIORITY_GND 5 1508 10
-	#SET_PAK_PRIORITY_AIR 5 1508 30
 	#SET_PAK_PRIORITY_GND 5 1744 10
-	#SET_PAK_PRIORITY_AIR 5 1744 25
 	#SET_PAK_PRIORITY_GND 5 1338 10
-	#SET_PAK_PRIORITY_AIR 5 1338 20
-	#SET_PAK_PRIORITY 5 3570 10
+	#SET_PAK_PRIORITY_GND 5 3570 10
 	#SET_PAK_PRIORITY_GND 5 1336 10
-	#SET_PAK_PRIORITY_AIR 5 1336 30
 	#SET_PAK_PRIORITY_GND 5 2180 10
-	#SET_PAK_PRIORITY_AIR 5 2180 45
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 5 1344 20
+		#SET_PAK_PRIORITY_AIR 5 1340 15
+		#SET_PAK_PRIORITY_AIR 5 1508 30
+		#SET_PAK_PRIORITY_AIR 5 1744 25
+		#SET_PAK_PRIORITY_AIR 5 1338 20
+		#SET_PAK_PRIORITY_AIR 5 3570 10
+		#SET_PAK_PRIORITY_AIR 5 1336 30
+		#SET_PAK_PRIORITY_AIR 5 2180 45
+	#ENDIF
 	#RESET_EVENT 58
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 59
@@ -107,20 +127,23 @@
 #ENDIF
 #IF_EVENT_PLAYED 57
 	#SET_PAK_PRIORITY_GND 5 2520 0
-	#SET_PAK_PRIORITY_AIR 5 2520 15
 	#SET_PAK_PRIORITY_GND 5 1868 0
-	#SET_PAK_PRIORITY_AIR 5 1868 15
-	#SET_PAK_PRIORITY 5 223 10
+	#SET_PAK_PRIORITY_GND 5 223 10
 	#SET_PAK_PRIORITY_GND 5 1218 10
-	#SET_PAK_PRIORITY_AIR 5 1218 30
 	#SET_PAK_PRIORITY_GND 5 518 10
-	#SET_PAK_PRIORITY_AIR 5 518 20
 	#SET_PAK_PRIORITY_GND 5 1840 10
-	#SET_PAK_PRIORITY_AIR 5 1840 30
 	#SET_PAK_PRIORITY_GND 5 1850 10
-	#SET_PAK_PRIORITY_AIR 5 1850 35
 	#SET_PAK_PRIORITY_GND 5 2158 10
-	#SET_PAK_PRIORITY_AIR 5 2158 35
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 5 2520 15
+		#SET_PAK_PRIORITY_AIR 5 1868 15
+		#SET_PAK_PRIORITY_AIR 5 223 10
+		#SET_PAK_PRIORITY_AIR 5 1218 30
+		#SET_PAK_PRIORITY_AIR 5 518 20
+		#SET_PAK_PRIORITY_AIR 5 1840 30
+		#SET_PAK_PRIORITY_AIR 5 1850 35
+		#SET_PAK_PRIORITY_AIR 5 2158 35
+	#ENDIF
 	#RESET_EVENT 57
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 58
@@ -128,64 +151,95 @@
 #ENDIF
 #IF_EVENT_PLAYED 56
 	#SET_PAK_PRIORITY_GND 5 2606 0
-	#SET_PAK_PRIORITY_AIR 5 2606 20
 	#SET_PAK_PRIORITY_GND 5 245 0
-	#SET_PAK_PRIORITY_AIR 5 245 15
 	#SET_PAK_PRIORITY_GND 5 237 0
-	#SET_PAK_PRIORITY_AIR 5 237 15
-	#SET_PAK_PRIORITY 5 3196 10
+	#SET_PAK_PRIORITY_GND 5 3196 10
 	#SET_PAK_PRIORITY_GND 5 2500 0
-	#SET_PAK_PRIORITY_AIR 5 2500 15
 	#SET_PAK_PRIORITY_GND 5 247 0
-	#SET_PAK_PRIORITY_AIR 5 247 30
-	#SET_PAK_PRIORITY 5 240 10
-	#SET_PAK_PRIORITY 5 252 10
+	#SET_PAK_PRIORITY_GND 5 240 10
+	#SET_PAK_PRIORITY_GND 5 252 10
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 5 2606 20
+		#SET_PAK_PRIORITY_AIR 5 245 15
+		#SET_PAK_PRIORITY_AIR 5 237 15
+		#SET_PAK_PRIORITY_AIR 5 3196 10
+		#SET_PAK_PRIORITY_AIR 5 2500 15
+		#SET_PAK_PRIORITY_AIR 5 247 30
+		#SET_PAK_PRIORITY_AIR 5 240 10
+		#SET_PAK_PRIORITY_AIR 5 252 10
+	#ENDIF
 	#RESET_EVENT 56
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 57
 	#ENDIF
 #ENDIF
 #IF_EVENT_PLAYED 55
-	#SET_PAK_PRIORITY 2 2004 10
-	#SET_PAK_PRIORITY 2 1862 10
-	#SET_PAK_PRIORITY 2 1990 10
-	#SET_PAK_PRIORITY 2 1334 10
-	#SET_PAK_PRIORITY 2 1302 10
-	#SET_PAK_PRIORITY 2 1312 10
-	#SET_PAK_PRIORITY 2 1318 10
+	#SET_PAK_PRIORITY_GND 2 2004 10
+	#SET_PAK_PRIORITY_GND 2 1862 10
+	#SET_PAK_PRIORITY_GND 2 1990 10
+	#SET_PAK_PRIORITY_GND 2 1334 10
+	#SET_PAK_PRIORITY_GND 2 1302 10
+	#SET_PAK_PRIORITY_GND 2 1312 10
+	#SET_PAK_PRIORITY_GND 2 1318 10
 	#SET_PAK_PRIORITY_GND 5 1176 0
-	#SET_PAK_PRIORITY_AIR 5 1176 30
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 2 2004 10
+		#SET_PAK_PRIORITY_AIR 2 1862 10
+		#SET_PAK_PRIORITY_AIR 2 1990 10
+		#SET_PAK_PRIORITY_AIR 2 1334 10
+		#SET_PAK_PRIORITY_AIR 2 1302 10
+		#SET_PAK_PRIORITY_AIR 2 1312 10
+		#SET_PAK_PRIORITY_AIR 2 1318 10
+		#SET_PAK_PRIORITY_AIR 5 1176 30
+	#ENDIF
 	#RESET_EVENT 55
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 56
 	#ENDIF
 #ENDIF
 #IF_EVENT_PLAYED 54
-	#SET_PAK_PRIORITY 2 3570 10
-	#SET_PAK_PRIORITY 2 1336 10
+	#SET_PAK_PRIORITY_GND 2 3570 10
+	#SET_PAK_PRIORITY_GND 2 1336 10
 	#SET_PAK_PRIORITY_GND 2 2180 10
-	#SET_PAK_PRIORITY_AIR 2 2180 20
-	#SET_PAK_PRIORITY 2 466 10
+	#SET_PAK_PRIORITY_GND 2 466 10
 	#SET_PAK_PRIORITY_GND 2 2016 10
-	#SET_PAK_PRIORITY_AIR 2 2016 40
-	#SET_PAK_PRIORITY 2 1278 10
-	#SET_PAK_PRIORITY 2 1936 10
-	#SET_PAK_PRIORITY 2 1912 10
+	#SET_PAK_PRIORITY_GND 2 1278 10
+	#SET_PAK_PRIORITY_GND 2 1936 10
+	#SET_PAK_PRIORITY_GND 2 1912 10
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 2 3570 10
+		#SET_PAK_PRIORITY_AIR 2 1336 10
+		#SET_PAK_PRIORITY_AIR 2 2180 20
+		#SET_PAK_PRIORITY_AIR 2 466 10
+		#SET_PAK_PRIORITY_AIR 2 2016 40
+		#SET_PAK_PRIORITY_AIR 2 1278 10
+		#SET_PAK_PRIORITY_AIR 2 1936 10
+		#SET_PAK_PRIORITY_AIR 2 1912 10
+	#ENDIF
 	#RESET_EVENT 54
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 55
 	#ENDIF
 #ENDIF
 #IF_EVENT_PLAYED 53
-	#SET_PAK_PRIORITY 2 1840 10
-	#SET_PAK_PRIORITY 2 1850 10
-	#SET_PAK_PRIORITY 2 2158 10
-	#SET_PAK_PRIORITY 2 1344 10
-	#SET_PAK_PRIORITY 2 1340 10
+	#SET_PAK_PRIORITY_GND 2 1840 10
+	#SET_PAK_PRIORITY_GND 2 1850 10
+	#SET_PAK_PRIORITY_GND 2 2158 10
+	#SET_PAK_PRIORITY_GND 2 1344 10
+	#SET_PAK_PRIORITY_GND 2 1340 10
 	#SET_PAK_PRIORITY_GND 2 1508 10
-	#SET_PAK_PRIORITY_AIR 2 1508 45
-	#SET_PAK_PRIORITY 2 1744 10
-	#SET_PAK_PRIORITY 2 1338 10
+	#SET_PAK_PRIORITY_GND 2 1744 10
+	#SET_PAK_PRIORITY_GND 2 1338 10
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 2 1840 10
+		#SET_PAK_PRIORITY_AIR 2 1850 10
+		#SET_PAK_PRIORITY_AIR 2 2158 10
+		#SET_PAK_PRIORITY_AIR 2 1344 10
+		#SET_PAK_PRIORITY_AIR 2 1340 10
+		#SET_PAK_PRIORITY_AIR 2 1508 45
+		#SET_PAK_PRIORITY_AIR 2 1744 10
+		#SET_PAK_PRIORITY_AIR 2 1338 10
+	#ENDIF
 	#RESET_EVENT 53
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 54
@@ -193,39 +247,45 @@
 #ENDIF
 #IF_EVENT_PLAYED 52
 	#SET_PAK_PRIORITY_GND 2 247 0
-	#SET_PAK_PRIORITY_AIR 2 247 5
 	#SET_PAK_PRIORITY_GND 2 240 10
-	#SET_PAK_PRIORITY_AIR 2 240 5
 	#SET_PAK_PRIORITY_GND 2 252 10
-	#SET_PAK_PRIORITY_AIR 2 252 5
 	#SET_PAK_PRIORITY_GND 2 2520 0
-	#SET_PAK_PRIORITY_AIR 2 2520 10
 	#SET_PAK_PRIORITY_GND 2 1868 0
-	#SET_PAK_PRIORITY_AIR 2 1868 10
 	#SET_PAK_PRIORITY_GND 2 223 10
-	#SET_PAK_PRIORITY_AIR 2 223 5
-	#SET_PAK_PRIORITY 2 1218 10
-	#SET_PAK_PRIORITY 2 518 10
+	#SET_PAK_PRIORITY_GND 2 1218 10
+	#SET_PAK_PRIORITY_GND 2 518 10
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 2 247 5
+		#SET_PAK_PRIORITY_AIR 2 240 5
+		#SET_PAK_PRIORITY_AIR 2 252 5
+		#SET_PAK_PRIORITY_AIR 2 2520 10
+		#SET_PAK_PRIORITY_AIR 2 1868 10
+		#SET_PAK_PRIORITY_AIR 2 223 5
+		#SET_PAK_PRIORITY_AIR 2 1218 10
+		#SET_PAK_PRIORITY_AIR 2 518 10
+	#ENDIF
 	#RESET_EVENT 52
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 53
 	#ENDIF
 #ENDIF
 #IF_EVENT_PLAYED 51
-	#SET_PAK_PRIORITY_AIR 2 2094 75
-	#SET_PAK_PRIORITY_AIR 2 1834 85
 	#SET_PAK_PRIORITY_GND 2 1176 0
-	#SET_PAK_PRIORITY_AIR 2 1176 10
 	#SET_PAK_PRIORITY_GND 2 2606 0
-	#SET_PAK_PRIORITY_AIR 2 2606 10
 	#SET_PAK_PRIORITY_GND 2 245 0
-	#SET_PAK_PRIORITY_AIR 2 245 5
 	#SET_PAK_PRIORITY_GND 2 237 0
-	#SET_PAK_PRIORITY_AIR 2 237 5
 	#SET_PAK_PRIORITY_GND 2 3196 10
-	#SET_PAK_PRIORITY_AIR 2 3196 5
 	#SET_PAK_PRIORITY_GND 2 2500 0
-	#SET_PAK_PRIORITY_AIR 2 2500 10
+	#IF_EVENT_PLAYED 12
+		#SET_PAK_PRIORITY_AIR 2 2094 75
+		#SET_PAK_PRIORITY_AIR 2 1834 85
+		#SET_PAK_PRIORITY_AIR 2 1176 10
+		#SET_PAK_PRIORITY_AIR 2 2606 10
+		#SET_PAK_PRIORITY_AIR 2 245 5
+		#SET_PAK_PRIORITY_AIR 2 237 5
+		#SET_PAK_PRIORITY_AIR 2 3196 5
+		#SET_PAK_PRIORITY_AIR 2 2500 10
+	#ENDIF
 	#RESET_EVENT 51
 	#IF_NOT_EVENT_PLAYED 12
 		#DO_EVENT 52
@@ -236,8 +296,9 @@
 // MID-CAMPAIGN EVENTS
 // Event 3 switches on and off as places change hands. Events 1, 2 and 10 are the PRC's
 // plan, 4 and 5 its landing area, and 6 to 9 the U-ROK defense lines. No two groups set
-// the same team, place and type. The events record the stage. The priorities are
-// set when it changes, and when it's their turn (events 61 to 64).
+// the same team, place and type. The events record the stage. The priorities are set when
+// it changes. GND is also set when it's their turn (events 61 to 64), and AIR only at the
+// start and at a change: 125 is the PRC's plan, 126 the U-ROK lines and 127 the landing.
 //////////////////////////////////////////////////////////////////////////////
 
 //////////////////////////////////////////////////////////////////////////////
@@ -254,23 +315,28 @@
 			#DO_EVENT 61
 			#DO_EVENT 65
 		#ENDIF
+		#DO_EVENT 125
 		#RESET_EVENT 1
 		#RESET_EVENT 2
 		#DO_EVENT 10
 		#DO_MONOLOG The PRC defends the Yalu
 	#ENDIF
 	#IF_EVENT_PLAYED 61
-		#SET_PAK_PRIORITY 5 1834 100
+		#SET_PAK_PRIORITY_GND 5 1834 100
 		#SET_PAK_PRIORITY_GND 5 1382 60
-		#SET_PAK_PRIORITY_AIR 5 1382 97
 		#SET_PAK_PRIORITY_GND 5 2122 40
-		#SET_PAK_PRIORITY_AIR 5 2122 70
 		#SET_PAK_PRIORITY_GND 5 1500 20
-		#SET_PAK_PRIORITY_AIR 5 1500 40
 		#SET_PAK_PRIORITY_GND 5 1488 10
-		#SET_PAK_PRIORITY_AIR 5 1488 35
 		#SET_PAK_PRIORITY_GND 5 3228 10
+	#ENDIF
+	#IF_EVENT_PLAYED 125
+		#SET_PAK_PRIORITY_AIR 5 1834 100
+		#SET_PAK_PRIORITY_AIR 5 1382 97
+		#SET_PAK_PRIORITY_AIR 5 2122 70
+		#SET_PAK_PRIORITY_AIR 5 1500 40
+		#SET_PAK_PRIORITY_AIR 5 1488 35
 		#SET_PAK_PRIORITY_AIR 5 3228 45
+		#RESET_EVENT 125
 	#ENDIF
 #ELSE
 	#IF_CONTROLLED 2 OR 1374 1834
@@ -279,6 +345,7 @@
 				#DO_EVENT 61
 				#DO_EVENT 65
 			#ENDIF
+			#DO_EVENT 125
 			#RESET_EVENT 1
 			#RESET_EVENT 10
 			#DO_EVENT 2
@@ -286,17 +353,20 @@
 		#ENDIF
 		#IF_EVENT_PLAYED 61
 			#SET_PAK_PRIORITY_GND 5 1834 98
-			#SET_PAK_PRIORITY_AIR 5 1834 100
 			#SET_PAK_PRIORITY_GND 5 1382 85
-			#SET_PAK_PRIORITY_AIR 5 1382 96
 			#SET_PAK_PRIORITY_GND 5 2122 70
-			#SET_PAK_PRIORITY_AIR 5 2122 85
 			#SET_PAK_PRIORITY_GND 5 1500 30
-			#SET_PAK_PRIORITY_AIR 5 1500 50
 			#SET_PAK_PRIORITY_GND 5 1488 10
-			#SET_PAK_PRIORITY_AIR 5 1488 40
 			#SET_PAK_PRIORITY_GND 5 3228 10
+		#ENDIF
+		#IF_EVENT_PLAYED 125
+			#SET_PAK_PRIORITY_AIR 5 1834 100
+			#SET_PAK_PRIORITY_AIR 5 1382 96
+			#SET_PAK_PRIORITY_AIR 5 2122 85
+			#SET_PAK_PRIORITY_AIR 5 1500 50
+			#SET_PAK_PRIORITY_AIR 5 1488 40
 			#SET_PAK_PRIORITY_AIR 5 3228 50
+			#RESET_EVENT 125
 		#ENDIF
 	#ELSE
 		#IF_CONTROLLED 5 AND 2122
@@ -305,19 +375,28 @@
 					#DO_EVENT 61
 					#DO_EVENT 65
 				#ENDIF
+				#DO_EVENT 125
 				#RESET_EVENT 2
 				#RESET_EVENT 10
 				#DO_EVENT 1
 				#DO_MONOLOG Pyongyang lost
 			#ENDIF
 			#IF_EVENT_PLAYED 61
-				#SET_PAK_PRIORITY 5 1834 90
-				#SET_PAK_PRIORITY 5 1382 90
-				#SET_PAK_PRIORITY 5 2122 60
-				#SET_PAK_PRIORITY 5 1500 98
-				#SET_PAK_PRIORITY 5 1488 90
+				#SET_PAK_PRIORITY_GND 5 1834 90
+				#SET_PAK_PRIORITY_GND 5 1382 90
+				#SET_PAK_PRIORITY_GND 5 2122 60
+				#SET_PAK_PRIORITY_GND 5 1500 98
+				#SET_PAK_PRIORITY_GND 5 1488 90
 				#SET_PAK_PRIORITY_GND 5 3228 95
+			#ENDIF
+			#IF_EVENT_PLAYED 125
+				#SET_PAK_PRIORITY_AIR 5 1834 90
+				#SET_PAK_PRIORITY_AIR 5 1382 90
+				#SET_PAK_PRIORITY_AIR 5 2122 60
+				#SET_PAK_PRIORITY_AIR 5 1500 98
+				#SET_PAK_PRIORITY_AIR 5 1488 90
 				#SET_PAK_PRIORITY_AIR 5 3228 60
+				#RESET_EVENT 125
 			#ENDIF
 		#ELSE
 			#IF_EVENT_PLAYED 1
@@ -325,6 +404,7 @@
 					#DO_EVENT 61
 					#DO_EVENT 65
 				#ENDIF
+				#DO_EVENT 125
 				#RESET_EVENT 1
 				#DO_MONOLOG The PRC attacks toward Pyongyang
 			#ENDIF
@@ -333,6 +413,7 @@
 					#DO_EVENT 61
 					#DO_EVENT 65
 				#ENDIF
+				#DO_EVENT 125
 				#RESET_EVENT 2
 				#DO_MONOLOG The PRC attacks toward Pyongyang
 			#ENDIF
@@ -341,18 +422,26 @@
 					#DO_EVENT 61
 					#DO_EVENT 65
 				#ENDIF
+				#DO_EVENT 125
 				#RESET_EVENT 10
 				#DO_MONOLOG The PRC attacks toward Pyongyang
 			#ENDIF
 			#IF_EVENT_PLAYED 61
-				#SET_PAK_PRIORITY 5 1834 90
-				#SET_PAK_PRIORITY 5 1382 90
-				#SET_PAK_PRIORITY 5 2122 95
-				#SET_PAK_PRIORITY 5 1500 60
+				#SET_PAK_PRIORITY_GND 5 1834 90
+				#SET_PAK_PRIORITY_GND 5 1382 90
+				#SET_PAK_PRIORITY_GND 5 2122 95
+				#SET_PAK_PRIORITY_GND 5 1500 60
 				#SET_PAK_PRIORITY_GND 5 1488 30
-				#SET_PAK_PRIORITY_AIR 5 1488 40
 				#SET_PAK_PRIORITY_GND 5 3228 20
+			#ENDIF
+			#IF_EVENT_PLAYED 125
+				#SET_PAK_PRIORITY_AIR 5 1834 90
+				#SET_PAK_PRIORITY_AIR 5 1382 90
+				#SET_PAK_PRIORITY_AIR 5 2122 95
+				#SET_PAK_PRIORITY_AIR 5 1500 60
+				#SET_PAK_PRIORITY_AIR 5 1488 40
 				#SET_PAK_PRIORITY_AIR 5 3228 96
+				#RESET_EVENT 125
 			#ENDIF
 		#ENDIF
 	#ENDIF
@@ -372,6 +461,7 @@
 			#DO_EVENT 62
 			#DO_EVENT 66
 		#ENDIF
+		#DO_EVENT 126
 		#RESET_EVENT 6
 		#RESET_EVENT 7
 		#RESET_EVENT 9
@@ -379,11 +469,19 @@
 		#DO_MONOLOG U-ROK falls back to Seoul
 	#ENDIF
 	#IF_EVENT_PLAYED 62
-		#SET_PAK_PRIORITY 2 1382 20
-		#SET_PAK_PRIORITY 2 2122 70
-		#SET_PAK_PRIORITY 2 1500 96
-		#SET_PAK_PRIORITY 2 1488 97
-		#SET_PAK_PRIORITY 2 3228 98
+		#SET_PAK_PRIORITY_GND 2 1382 20
+		#SET_PAK_PRIORITY_GND 2 2122 70
+		#SET_PAK_PRIORITY_GND 2 1500 96
+		#SET_PAK_PRIORITY_GND 2 1488 97
+		#SET_PAK_PRIORITY_GND 2 3228 98
+	#ENDIF
+	#IF_EVENT_PLAYED 126
+		#SET_PAK_PRIORITY_AIR 2 1382 20
+		#SET_PAK_PRIORITY_AIR 2 2122 70
+		#SET_PAK_PRIORITY_AIR 2 1500 96
+		#SET_PAK_PRIORITY_AIR 2 1488 97
+		#SET_PAK_PRIORITY_AIR 2 3228 98
+		#RESET_EVENT 126
 	#ENDIF
 #ELSE
 	#IF_CONTROLLED 5 AND 2122
@@ -392,6 +490,7 @@
 				#DO_EVENT 62
 				#DO_EVENT 66
 			#ENDIF
+			#DO_EVENT 126
 			#RESET_EVENT 6
 			#RESET_EVENT 8
 			#RESET_EVENT 9
@@ -399,11 +498,19 @@
 			#DO_MONOLOG U-ROK falls back to Sariwon
 		#ENDIF
 		#IF_EVENT_PLAYED 62
-			#SET_PAK_PRIORITY 2 1382 40
-			#SET_PAK_PRIORITY 2 2122 96
-			#SET_PAK_PRIORITY 2 1500 98
-			#SET_PAK_PRIORITY 2 1488 80
-			#SET_PAK_PRIORITY 2 3228 90
+			#SET_PAK_PRIORITY_GND 2 1382 40
+			#SET_PAK_PRIORITY_GND 2 2122 96
+			#SET_PAK_PRIORITY_GND 2 1500 98
+			#SET_PAK_PRIORITY_GND 2 1488 80
+			#SET_PAK_PRIORITY_GND 2 3228 90
+		#ENDIF
+		#IF_EVENT_PLAYED 126
+			#SET_PAK_PRIORITY_AIR 2 1382 40
+			#SET_PAK_PRIORITY_AIR 2 2122 96
+			#SET_PAK_PRIORITY_AIR 2 1500 98
+			#SET_PAK_PRIORITY_AIR 2 1488 80
+			#SET_PAK_PRIORITY_AIR 2 3228 90
+			#RESET_EVENT 126
 		#ENDIF
 	#ELSE
 		#IF_CONTROLLED 5 OR 1386 1382
@@ -412,6 +519,7 @@
 					#DO_EVENT 62
 					#DO_EVENT 66
 				#ENDIF
+				#DO_EVENT 126
 				#RESET_EVENT 7
 				#RESET_EVENT 8
 				#RESET_EVENT 9
@@ -419,11 +527,19 @@
 				#DO_MONOLOG U-ROK holds at Pyongyang
 			#ENDIF
 			#IF_EVENT_PLAYED 62
-				#SET_PAK_PRIORITY 2 1382 80
-				#SET_PAK_PRIORITY 2 2122 98
-				#SET_PAK_PRIORITY 2 1500 92
-				#SET_PAK_PRIORITY 2 1488 30
-				#SET_PAK_PRIORITY 2 3228 60
+				#SET_PAK_PRIORITY_GND 2 1382 80
+				#SET_PAK_PRIORITY_GND 2 2122 98
+				#SET_PAK_PRIORITY_GND 2 1500 92
+				#SET_PAK_PRIORITY_GND 2 1488 30
+				#SET_PAK_PRIORITY_GND 2 3228 60
+			#ENDIF
+			#IF_EVENT_PLAYED 126
+				#SET_PAK_PRIORITY_AIR 2 1382 80
+				#SET_PAK_PRIORITY_AIR 2 2122 98
+				#SET_PAK_PRIORITY_AIR 2 1500 92
+				#SET_PAK_PRIORITY_AIR 2 1488 30
+				#SET_PAK_PRIORITY_AIR 2 3228 60
+				#RESET_EVENT 126
 			#ENDIF
 		#ELSE
 			#IF_NOT_EVENT_PLAYED 9
@@ -431,6 +547,7 @@
 					#DO_EVENT 62
 					#DO_EVENT 66
 				#ENDIF
+				#DO_EVENT 126
 				#RESET_EVENT 6
 				#RESET_EVENT 7
 				#RESET_EVENT 8
@@ -438,11 +555,19 @@
 				#DO_MONOLOG U-ROK holds at Sunch'on and Anju
 			#ENDIF
 			#IF_EVENT_PLAYED 62
-				#SET_PAK_PRIORITY 2 1382 95
-				#SET_PAK_PRIORITY 2 2122 94
-				#SET_PAK_PRIORITY 2 1500 92
-				#SET_PAK_PRIORITY 2 1488 20
-				#SET_PAK_PRIORITY 2 3228 50
+				#SET_PAK_PRIORITY_GND 2 1382 95
+				#SET_PAK_PRIORITY_GND 2 2122 94
+				#SET_PAK_PRIORITY_GND 2 1500 92
+				#SET_PAK_PRIORITY_GND 2 1488 20
+				#SET_PAK_PRIORITY_GND 2 3228 50
+			#ENDIF
+			#IF_EVENT_PLAYED 126
+				#SET_PAK_PRIORITY_AIR 2 1382 95
+				#SET_PAK_PRIORITY_AIR 2 2122 94
+				#SET_PAK_PRIORITY_AIR 2 1500 92
+				#SET_PAK_PRIORITY_AIR 2 1488 20
+				#SET_PAK_PRIORITY_AIR 2 3228 50
+				#RESET_EVENT 126
 			#ENDIF
 		#ENDIF
 	#ENDIF
@@ -491,13 +616,17 @@
 			#DO_EVENT 64
 			#DO_EVENT 68
 		#ENDIF
+		#DO_EVENT 127
 		#RESET_EVENT 4
 		#RESET_EVENT 5
 		#DO_MONOLOG The PRC landing area is secure again
 	#ENDIF
 	#IF_EVENT_PLAYED 64
 		#SET_PAK_PRIORITY_GND 5 2094 80
+	#ENDIF
+	#IF_EVENT_PLAYED 127
 		#SET_PAK_PRIORITY_AIR 5 2094 90
+		#RESET_EVENT 127
 	#ENDIF
 #ELSE
 	#IF_CONTROLLED 5 OR 2094 2060 1410 2292 1406
@@ -506,6 +635,7 @@
 				#DO_EVENT 64
 				#DO_EVENT 68
 			#ENDIF
+			#DO_EVENT 127
 			#RESET_EVENT 5
 			#DO_MONOLOG The PRC is back in its landing area
 		#ENDIF
@@ -514,11 +644,16 @@
 				#DO_EVENT 64
 				#DO_EVENT 68
 			#ENDIF
+			#DO_EVENT 127
 			#DO_EVENT 4
 			#DO_MONOLOG The PRC landing area is under threat
 		#ENDIF
 		#IF_EVENT_PLAYED 64
-			#SET_PAK_PRIORITY 5 2094 100
+			#SET_PAK_PRIORITY_GND 5 2094 100
+		#ENDIF
+		#IF_EVENT_PLAYED 127
+			#SET_PAK_PRIORITY_AIR 5 2094 100
+			#RESET_EVENT 127
 		#ENDIF
 	#ELSE
 		#IF_NOT_EVENT_PLAYED 5
@@ -526,12 +661,17 @@
 				#DO_EVENT 64
 				#DO_EVENT 68
 			#ENDIF
+			#DO_EVENT 127
 			#DO_EVENT 4
 			#DO_EVENT 5
 			#DO_MONOLOG The PRC landing area is lost
 		#ENDIF
 		#IF_EVENT_PLAYED 64
-			#SET_PAK_PRIORITY 5 2094 20
+			#SET_PAK_PRIORITY_GND 5 2094 20
+		#ENDIF
+		#IF_EVENT_PLAYED 127
+			#SET_PAK_PRIORITY_AIR 5 2094 20
+			#RESET_EVENT 127
 		#ENDIF
 	#ENDIF
 #ENDIF
@@ -586,6 +726,361 @@
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
+// PRC AIR RESERVES, called in by losses (events 81 to 95, once each)
+// #IF_FORCE_RATIO AIR 5 3 gives the PRC's share of its own and Japan's fighters, attack jets
+// and bombers together, in percent. Japan stays out of the war, so its 42 never change:
+// 58.9 means 60 or fewer PRC jets are left, and 53.4 means 48 or fewer. BMS counts once an
+// hour. Work both out again if Japan gets other squadrons, or if its jets start to fight.
+// - Carrier: the J-15 squadrons 10, 11, 12 and 16 replace the Liaoning's losses. A squadron's
+//   arrival time in Save4.cam (+14, +26, +38 and +50 hours) brings it in if losses don't.
+// - Reserves: 11 squadrons. Losses are checked every 6 hours from +27 to +99, then every 12
+//   hours to +243 (events 100 to 124), and each check calls in one squadron at most. Those
+//   not called arrive by themselves, one every 12 hours from +252. No squadron of either
+//   side arrives in an hour with a check, because new jets would hide the losses.
+// - Event 99 means a check is due. It covers U-ROK's loaned jets too (events 131 to 136).
+//////////////////////////////////////////////////////////////////////////////
+
+// Event #81 J-15s, squadron 10, from +8 hours
+#IF_NOT_EVENT_PLAYED 81
+	#IF_REINFORCEMENT 5 >= 8
+		#IF_FORCE_RATIO AIR 5 3 <= 58.9
+			#ACTIVATE_UNITS 1571
+			#DO_EVENT 81
+			#DO_MONOLOG PRC air losses: J-15s of squadron 10 join the carrier
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #82 J-15s, squadron 11, from +18 hours
+#IF_NOT_EVENT_PLAYED 82
+	#IF_REINFORCEMENT 5 >= 18
+		#IF_FORCE_RATIO AIR 5 3 <= 53.4
+			#ACTIVATE_UNITS 1573
+			#DO_EVENT 82
+			#DO_MONOLOG PRC air losses: J-15s of squadron 11 join the carrier
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #83 J-15s, squadron 12, from +30 hours
+#IF_NOT_EVENT_PLAYED 83
+	#IF_REINFORCEMENT 5 >= 30
+		#IF_FORCE_RATIO AIR 5 3 <= 53.4
+			#ACTIVATE_UNITS 1575
+			#DO_EVENT 83
+			#DO_MONOLOG PRC air losses: J-15s of squadron 12 join the carrier
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #84 J-15s, squadron 16, from +42 hours
+#IF_NOT_EVENT_PLAYED 84
+	#IF_REINFORCEMENT 5 >= 42
+		#IF_FORCE_RATIO AIR 5 3 <= 53.4
+			#ACTIVATE_UNITS 1577
+			#DO_EVENT 84
+			#DO_MONOLOG PRC air losses: J-15s of squadron 16 join the carrier
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// When losses are checked
+#IF_NOT_EVENT_PLAYED 100
+	#IF_REINFORCEMENT 5 >= 27
+		#DO_EVENT 100
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 101
+	#IF_REINFORCEMENT 5 >= 33
+		#DO_EVENT 101
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 102
+	#IF_REINFORCEMENT 5 >= 39
+		#DO_EVENT 102
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 103
+	#IF_REINFORCEMENT 5 >= 45
+		#DO_EVENT 103
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 104
+	#IF_REINFORCEMENT 5 >= 51
+		#DO_EVENT 104
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 105
+	#IF_REINFORCEMENT 5 >= 57
+		#DO_EVENT 105
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 106
+	#IF_REINFORCEMENT 5 >= 63
+		#DO_EVENT 106
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 107
+	#IF_REINFORCEMENT 5 >= 69
+		#DO_EVENT 107
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 108
+	#IF_REINFORCEMENT 5 >= 75
+		#DO_EVENT 108
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 109
+	#IF_REINFORCEMENT 5 >= 81
+		#DO_EVENT 109
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 110
+	#IF_REINFORCEMENT 5 >= 87
+		#DO_EVENT 110
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 111
+	#IF_REINFORCEMENT 5 >= 93
+		#DO_EVENT 111
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 112
+	#IF_REINFORCEMENT 5 >= 99
+		#DO_EVENT 112
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 113
+	#IF_REINFORCEMENT 5 >= 111
+		#DO_EVENT 113
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 114
+	#IF_REINFORCEMENT 5 >= 123
+		#DO_EVENT 114
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 115
+	#IF_REINFORCEMENT 5 >= 135
+		#DO_EVENT 115
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 116
+	#IF_REINFORCEMENT 5 >= 147
+		#DO_EVENT 116
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 117
+	#IF_REINFORCEMENT 5 >= 159
+		#DO_EVENT 117
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 118
+	#IF_REINFORCEMENT 5 >= 171
+		#DO_EVENT 118
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 119
+	#IF_REINFORCEMENT 5 >= 183
+		#DO_EVENT 119
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 120
+	#IF_REINFORCEMENT 5 >= 195
+		#DO_EVENT 120
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 121
+	#IF_REINFORCEMENT 5 >= 207
+		#DO_EVENT 121
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 122
+	#IF_REINFORCEMENT 5 >= 219
+		#DO_EVENT 122
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 123
+	#IF_REINFORCEMENT 5 >= 231
+		#DO_EVENT 123
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 124
+	#IF_REINFORCEMENT 5 >= 243
+		#DO_EVENT 124
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+
+// One squadron for each check, in the order 85 to 95 (listed backwards, so that only one comes)
+#IF_EVENT_PLAYED 99
+	#IF_FORCE_RATIO AIR 5 3 <= 53.4
+		// J-10A, 131
+		#IF_NOT_EVENT_PLAYED 95
+			#IF_EVENT_PLAYED 94
+				#ACTIVATE_UNITS 1379
+				#DO_EVENT 95
+				#DO_MONOLOG PRC air losses: reserve squadron 131 (J-10A) joins
+			#ENDIF
+		#ENDIF
+		// J-7G, 43
+		#IF_NOT_EVENT_PLAYED 94
+			#IF_EVENT_PLAYED 93
+				#ACTIVATE_UNITS 1381
+				#DO_EVENT 94
+				#DO_MONOLOG PRC air losses: reserve squadron 43 (J-7G) joins
+			#ENDIF
+		#ENDIF
+		// J-11B, 98
+		#IF_NOT_EVENT_PLAYED 93
+			#IF_EVENT_PLAYED 92
+				#ACTIVATE_UNITS 1371
+				#DO_EVENT 93
+				#DO_MONOLOG PRC air losses: reserve squadron 98 (J-11B) joins
+			#ENDIF
+		#ENDIF
+		// J-8I, 63
+		#IF_NOT_EVENT_PLAYED 92
+			#IF_EVENT_PLAYED 91
+				#ACTIVATE_UNITS 1623
+				#DO_EVENT 92
+				#DO_MONOLOG PRC air losses: reserve squadron 63 (J-8I) joins
+			#ENDIF
+		#ENDIF
+		// J-10A, 44
+		#IF_NOT_EVENT_PLAYED 91
+			#IF_EVENT_PLAYED 90
+				#ACTIVATE_UNITS 1351
+				#DO_EVENT 91
+				#DO_MONOLOG PRC air losses: reserve squadron 44 (J-10A) joins
+			#ENDIF
+		#ENDIF
+		// J-7G, 61
+		#IF_NOT_EVENT_PLAYED 90
+			#IF_EVENT_PLAYED 89
+				#ACTIVATE_UNITS 1619
+				#DO_EVENT 90
+				#DO_MONOLOG PRC air losses: reserve squadron 61 (J-7G) joins
+			#ENDIF
+		#ENDIF
+		// J-11B, 6
+		#IF_NOT_EVENT_PLAYED 89
+			#IF_EVENT_PLAYED 88
+				#ACTIVATE_UNITS 1335
+				#DO_EVENT 89
+				#DO_MONOLOG PRC air losses: reserve squadron 6 (J-11B) joins
+			#ENDIF
+		#ENDIF
+		// J-10A, 9
+		#IF_NOT_EVENT_PLAYED 88
+			#IF_EVENT_PLAYED 87
+				#ACTIVATE_UNITS 1323
+				#DO_EVENT 88
+				#DO_MONOLOG PRC air losses: reserve squadron 9 (J-10A) joins
+			#ENDIF
+		#ENDIF
+		// J-11B, 40
+		#IF_NOT_EVENT_PLAYED 87
+			#IF_EVENT_PLAYED 86
+				#ACTIVATE_UNITS 1285
+				#DO_EVENT 87
+				#DO_MONOLOG PRC air losses: reserve squadron 40 (J-11B) joins
+			#ENDIF
+		#ENDIF
+		// JH-7A, 83
+		#IF_NOT_EVENT_PLAYED 86
+			#IF_EVENT_PLAYED 85
+				#ACTIVATE_UNITS 1329
+				#DO_EVENT 86
+				#DO_MONOLOG PRC air losses: reserve squadron 83 (JH-7A) joins
+			#ENDIF
+		#ENDIF
+		// J-10A, 8
+		#IF_NOT_EVENT_PLAYED 85
+			#ACTIVATE_UNITS 1225
+			#DO_EVENT 85
+			#DO_MONOLOG PRC air losses: reserve squadron 8 (J-10A) joins
+		#ENDIF
+	#ENDIF
+	// U-ROK's loaned jets, one squadron for each check, in the order 131 to 136 (also backwards).
+	// 53.4 means 48 or fewer U-ROK fighters and attack jets are left, against Japan's 42.
+	// Those not called arrive by themselves, one every 36 hours from +156.
+	#IF_FORCE_RATIO AIR 2 3 <= 53.4
+		// F-4EJ from Japan, 115
+		#IF_NOT_EVENT_PLAYED 136
+			#IF_EVENT_PLAYED 135
+				#ACTIVATE_UNITS 1589
+				#DO_EVENT 136
+				#DO_MONOLOG U-ROK air losses: squadron 115 joins with F-4EJ jets on loan from Japan
+			#ENDIF
+		#ENDIF
+		// F-16C from the US, 202
+		#IF_NOT_EVENT_PLAYED 135
+			#IF_EVENT_PLAYED 134
+				#ACTIVATE_UNITS 1587
+				#DO_EVENT 135
+				#DO_MONOLOG U-ROK air losses: squadron 202 joins with F-16C jets on loan from the US
+			#ENDIF
+		#ENDIF
+		// F-4EJ from Japan, 205
+		#IF_NOT_EVENT_PLAYED 134
+			#IF_EVENT_PLAYED 133
+				#ACTIVATE_UNITS 1585
+				#DO_EVENT 134
+				#DO_MONOLOG U-ROK air losses: squadron 205 joins with F-4EJ jets on loan from Japan
+			#ENDIF
+		#ENDIF
+		// F-16C from the US, 123
+		#IF_NOT_EVENT_PLAYED 133
+			#IF_EVENT_PLAYED 132
+				#ACTIVATE_UNITS 1583
+				#DO_EVENT 133
+				#DO_MONOLOG U-ROK air losses: squadron 123 joins with F-16C jets on loan from the US
+			#ENDIF
+		#ENDIF
+		// F-4EJ from Japan, 112
+		#IF_NOT_EVENT_PLAYED 132
+			#IF_EVENT_PLAYED 131
+				#ACTIVATE_UNITS 1581
+				#DO_EVENT 132
+				#DO_MONOLOG U-ROK air losses: squadron 112 joins with F-4EJ jets on loan from Japan
+			#ENDIF
+		#ENDIF
+		// F-16C from the US, 121
+		#IF_NOT_EVENT_PLAYED 131
+			#ACTIVATE_UNITS 1579
+			#DO_EVENT 131
+			#DO_MONOLOG U-ROK air losses: squadron 121 joins with F-16C jets on loan from the US
+		#ENDIF
+	#ENDIF
+	#RESET_EVENT 99
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
 // PRC FOLLOW-ON LANDINGS (events 21 to 45, once each)
 // Each unit waits until its hour. It then lands as soon as its conditions are met,
 // so a landing held up by a lost port goes ahead if the PRC takes the port back.
@@ -629,307 +1124,356 @@
 	#ENDIF
 #ENDIF
 
-// Event #22 138th Infantry: 3 infantry, south shore, +30 hours (fleet A)
+// Event #22 138th Infantry: 3 infantry, south shore, +27 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 22
-	#IF_REINFORCEMENT 5 >= 30
+	#IF_REINFORCEMENT 5 >= 27
 		#IF_CONTROLLED 5 OR 1410 1406
 			#IF_FORCE_RATIO NAV 6 4 >= 2.22
 				#ACTIVATE_UNITS 7207
 				#DO_EVENT 22
-				#DO_MONOLOG PRC landing: 138th Infantry: 3 infantry, south shore, +30 hours
+				#DO_MONOLOG PRC landing: 138th Infantry: 3 infantry, south shore, +27 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #23 138th Infantry: towed guns, engineers, supply, south shore, +34 hours (fleet A)
+// Event #23 138th Infantry: towed guns, engineers, supply, south shore, +30 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 23
-	#IF_REINFORCEMENT 5 >= 34
+	#IF_REINFORCEMENT 5 >= 30
 		#IF_CONTROLLED 5 AND 1410 1406
 			#IF_FORCE_RATIO NAV 6 4 >= 2.22
 				#ACTIVATE_UNITS 7211 7213 7214
 				#DO_EVENT 23
-				#DO_MONOLOG PRC landing: 138th Infantry: towed guns, engineers, supply, south shore, +34 hours
+				#DO_MONOLOG PRC landing: 138th Infantry: towed guns, engineers, supply, south shore, +30 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #24 8th Armored: tanks, north shore, +45 hours (fleet A)
+// Event #24 8th Armored: tanks, north shore, +28 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 24
-	#IF_REINFORCEMENT 5 >= 45
+	#IF_REINFORCEMENT 5 >= 28
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7215
 				#DO_EVENT 24
-				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +45 hours
+				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +28 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #25 8th Armored: tanks, north shore, +48 hours (fleet A)
+// Event #25 8th Armored: tanks, north shore, +30 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 25
-	#IF_REINFORCEMENT 5 >= 48
+	#IF_REINFORCEMENT 5 >= 30
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7217
 				#DO_EVENT 25
-				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +48 hours
+				#DO_MONOLOG PRC landing: 8th Armored: tanks, north shore, +30 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #26 8th Armored: mechanized infantry, north shore, +51 hours (fleet A)
+// Event #26 8th Armored: mechanized infantry, north shore, +32 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 26
-	#IF_REINFORCEMENT 5 >= 51
+	#IF_REINFORCEMENT 5 >= 32
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7219
 				#DO_EVENT 26
-				#DO_MONOLOG PRC landing: 8th Armored: mechanized infantry, north shore, +51 hours
+				#DO_MONOLOG PRC landing: 8th Armored: mechanized infantry, north shore, +32 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #27 Air assault, wave 1: one battalion, +52 hours
+// Event #27 Air assault, wave 1: one battalion, +40 hours
 #IF_NOT_EVENT_PLAYED 27
-	#IF_REINFORCEMENT 5 >= 52
+	#IF_REINFORCEMENT 5 >= 40
 		#IF_CONTROLLED 5 AND 945
 			#ACTIVATE_UNITS 7221
 			#DO_EVENT 27
-			#DO_MONOLOG PRC landing: Air assault, wave 1: one battalion, +52 hours
+			#DO_MONOLOG PRC landing: Air assault, wave 1: one battalion, +40 hours
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #28 199th Motorized: motor rifle, south shore, +55 hours (fleet B)
+// Event #28 199th Motorized: motor rifle, south shore, +36 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 28
-	#IF_REINFORCEMENT 5 >= 55
+	#IF_REINFORCEMENT 5 >= 36
 		#IF_CONTROLLED 5 OR 1410 1406
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7223
 				#DO_EVENT 28
-				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +55 hours
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +36 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #29 199th Motorized: motor rifle, south shore, +58 hours (fleet B)
+// Event #29 199th Motorized: motor rifle, south shore, +38 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 29
-	#IF_REINFORCEMENT 5 >= 58
+	#IF_REINFORCEMENT 5 >= 38
 		#IF_CONTROLLED 5 OR 1410 1406
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7225
 				#DO_EVENT 29
-				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +58 hours
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +38 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #30 199th Motorized: motor rifle, south shore, +60 hours (fleet B)
+// Event #30 199th Motorized: motor rifle, south shore, +39 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 30
-	#IF_REINFORCEMENT 5 >= 60
+	#IF_REINFORCEMENT 5 >= 39
 		#IF_CONTROLLED 5 AND 1410 1406
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7227
 				#DO_EVENT 30
-				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +60 hours
+				#DO_MONOLOG PRC landing: 199th Motorized: motor rifle, south shore, +39 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #31 199th Motorized: towed guns, south shore, +66 hours (fleet B)
+// Event #31 199th Motorized: towed guns, south shore, +40 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 31
-	#IF_REINFORCEMENT 5 >= 66
+	#IF_REINFORCEMENT 5 >= 40
 		#IF_CONTROLLED 5 AND 1410 1406
 			#IF_FORCE_RATIO NAV 7 4 >= 2.22
 				#ACTIVATE_UNITS 7229
 				#DO_EVENT 31
-				#DO_MONOLOG PRC landing: 199th Motorized: towed guns, south shore, +66 hours
+				#DO_MONOLOG PRC landing: 199th Motorized: towed guns, south shore, +40 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #32 8th Armored: self-propelled guns, north shore, +68 hours (fleet B)
+// Event #32 8th Armored: self-propelled guns, north shore, +37 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 32
-	#IF_REINFORCEMENT 5 >= 68
+	#IF_REINFORCEMENT 5 >= 37
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 2.22
 				#ACTIVATE_UNITS 7231
 				#DO_EVENT 32
-				#DO_MONOLOG PRC landing: 8th Armored: self-propelled guns, north shore, +68 hours
+				#DO_MONOLOG PRC landing: 8th Armored: self-propelled guns, north shore, +37 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #33 Air assault, wave 2: one battalion, +69 hours
+// Event #33 Air assault, wave 2: one battalion, +63 hours
 #IF_NOT_EVENT_PLAYED 33
-	#IF_REINFORCEMENT 5 >= 69
+	#IF_REINFORCEMENT 5 >= 63
 		#IF_CONTROLLED 5 AND 945
 			#ACTIVATE_UNITS 7233
 			#DO_EVENT 33
-			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +69 hours
+			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +63 hours
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #34 8th Artillery: self-propelled guns, north shore, +71 hours (fleet A)
+// Event #34 8th Artillery: self-propelled guns, north shore, +63 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 34
-	#IF_REINFORCEMENT 5 >= 71
+	#IF_REINFORCEMENT 5 >= 63
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 2.22
 				#ACTIVATE_UNITS 7235
 				#DO_EVENT 34
-				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +71 hours
+				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +63 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #35 8th Artillery: self-propelled guns, north shore, +73 hours (fleet A)
+// Event #35 8th Artillery: self-propelled guns, north shore, +65 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 35
-	#IF_REINFORCEMENT 5 >= 73
+	#IF_REINFORCEMENT 5 >= 65
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 2.22
 				#ACTIVATE_UNITS 7237
 				#DO_EVENT 35
-				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +73 hours
+				#DO_MONOLOG PRC landing: 8th Artillery: self-propelled guns, north shore, +65 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #36 8th Artillery: rockets, north shore, +75 hours (fleet A)
+// Event #36 8th Artillery: rockets, north shore, +67 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 36
-	#IF_REINFORCEMENT 5 >= 75
+	#IF_REINFORCEMENT 5 >= 67
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 2.22
 				#ACTIVATE_UNITS 7239
 				#DO_EVENT 36
-				#DO_MONOLOG PRC landing: 8th Artillery: rockets, north shore, +75 hours
+				#DO_MONOLOG PRC landing: 8th Artillery: rockets, north shore, +67 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #37 11th Armored: tanks, north shore, +90 hours (fleet A)
+// Event #37 11th Armored: tanks, north shore, +64 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 37
-	#IF_REINFORCEMENT 5 >= 90
+	#IF_REINFORCEMENT 5 >= 64
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7241
 				#DO_EVENT 37
-				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +90 hours
+				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +64 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #38 11th Armored: tanks, north shore, +93 hours (fleet A)
+// Event #38 11th Armored: tanks, north shore, +66 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 38
-	#IF_REINFORCEMENT 5 >= 93
+	#IF_REINFORCEMENT 5 >= 66
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7243
 				#DO_EVENT 38
-				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +93 hours
+				#DO_MONOLOG PRC landing: 11th Armored: tanks, north shore, +66 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #39 11th Armored: mechanized infantry, north shore, +96 hours (fleet A)
+// Event #39 11th Armored: mechanized infantry, north shore, +68 hours (fleet A)
 #IF_NOT_EVENT_PLAYED 39
-	#IF_REINFORCEMENT 5 >= 96
+	#IF_REINFORCEMENT 5 >= 68
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 6 4 >= 1.53
 				#ACTIVATE_UNITS 7245
 				#DO_EVENT 39
-				#DO_MONOLOG PRC landing: 11th Armored: mechanized infantry, north shore, +96 hours
+				#DO_MONOLOG PRC landing: 11th Armored: mechanized infantry, north shore, +68 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #40 Air assault, wave 2: one battalion, +97 hours
+// Event #40 Air assault, wave 2: one battalion, +71 hours
 #IF_NOT_EVENT_PLAYED 40
-	#IF_REINFORCEMENT 5 >= 97
+	#IF_REINFORCEMENT 5 >= 71
 		#IF_CONTROLLED 5 AND 945
 			#ACTIVATE_UNITS 7247
 			#DO_EVENT 40
-			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +97 hours
+			#DO_MONOLOG PRC landing: Air assault, wave 2: one battalion, +71 hours
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #41 58th Mechanized: mechanized infantry, north shore, +101 hours (fleet B)
+// Event #41 58th Mechanized: mechanized infantry, north shore, +72 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 41
-	#IF_REINFORCEMENT 5 >= 101
+	#IF_REINFORCEMENT 5 >= 72
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7249
 				#DO_EVENT 41
-				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +101 hours
+				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +72 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #42 58th Mechanized: tanks, north shore, +104 hours (fleet B)
+// Event #42 58th Mechanized: tanks, north shore, +73 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 42
-	#IF_REINFORCEMENT 5 >= 104
+	#IF_REINFORCEMENT 5 >= 73
 		#IF_CONTROLLED 5 OR 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7251
 				#DO_EVENT 42
-				#DO_MONOLOG PRC landing: 58th Mechanized: tanks, north shore, +104 hours
+				#DO_MONOLOG PRC landing: 58th Mechanized: tanks, north shore, +73 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #43 58th Mechanized: self-propelled guns, north shore, +106 hours (fleet B)
+// Event #43 58th Mechanized: self-propelled guns, north shore, +74 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 43
-	#IF_REINFORCEMENT 5 >= 106
+	#IF_REINFORCEMENT 5 >= 74
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 1.53
 				#ACTIVATE_UNITS 7253
 				#DO_EVENT 43
-				#DO_MONOLOG PRC landing: 58th Mechanized: self-propelled guns, north shore, +106 hours
+				#DO_MONOLOG PRC landing: 58th Mechanized: self-propelled guns, north shore, +74 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #44 58th Mechanized: mechanized infantry, north shore, +111 hours (fleet B)
+// Event #44 58th Mechanized: mechanized infantry, north shore, +75 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 44
-	#IF_REINFORCEMENT 5 >= 111
+	#IF_REINFORCEMENT 5 >= 75
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 2.22
 				#ACTIVATE_UNITS 7255
 				#DO_EVENT 44
-				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +111 hours
+				#DO_MONOLOG PRC landing: 58th Mechanized: mechanized infantry, north shore, +75 hours
 			#ENDIF
 		#ENDIF
 	#ENDIF
 #ENDIF
 
-// Event #45 11th Armored: self-propelled guns, north shore, +113 hours (fleet B)
+// Event #45 11th Armored: self-propelled guns, north shore, +76 hours (fleet B)
 #IF_NOT_EVENT_PLAYED 45
-	#IF_REINFORCEMENT 5 >= 113
+	#IF_REINFORCEMENT 5 >= 76
 		#IF_CONTROLLED 5 AND 2060 2292
 			#IF_FORCE_RATIO NAV 7 4 >= 2.22
 				#ACTIVATE_UNITS 7257
 				#DO_EVENT 45
-				#DO_MONOLOG PRC landing: 11th Armored: self-propelled guns, north shore, +113 hours
+				#DO_MONOLOG PRC landing: 11th Armored: self-propelled guns, north shore, +76 hours
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// Events #69 to #72 U-ROK's deep reserves. Each comes in once.
+//   #69 Pyongyang (2122) lost: the last Seoul reserves block the road at Sariwon
+//   #70 Pyongyang lost: brigades from Daegu, Busan and the other southern cities
+//       drive north to hold Kaesong and the roads around it
+//   #71 Sariwon (1500) or Kaesong (1488) lost, so Seoul is threatened: the 11th
+//       Mechanized Division comes from Busan and Ulsan to hold the roads into Seoul
+//   #72 from day 8, U-ROK holds Seoul (3228) and has cleared the landing (Kwail 2094 and
+//       Ryonngnam Port 2060): the 20th and 26th Mechanized Divisions come from Daegu,
+//       Daejeon and Gwangju for a counterattack, and the 11th too if it hasn't yet
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 69
+	#IF_CONTROLLED 5 AND 2122
+		#ACTIVATE_UNITS 2125 2133 2139 2303 2313
+		#DO_EVENT 69
+		#DO_MONOLOG Pyongyang lost: U-ROK reserves from Seoul block the road at Sariwon
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 70
+	#IF_CONTROLLED 5 AND 2122
+		#ACTIVATE_UNITS 2739 2727 2729 2733 2723 2725 2735 2741
+		#DO_EVENT 70
+		#DO_MONOLOG U-ROK reserves leave Daegu, Busan and the south for Kaesong
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 71
+	#IF_CONTROLLED 5 OR 1500 1488
+		#ACTIVATE_UNITS 8191 8195 8199 8203 8237
+		#DO_EVENT 71
+		#DO_MONOLOG Seoul is threatened: the 11th Mechanized Division leaves Busan and Ulsan
+	#ENDIF
+#ENDIF
+
+#IF_NOT_EVENT_PLAYED 72
+	#IF_CAMPAIGN_DAY >= 8
+		#IF_CONTROLLED 2 AND 3228 2094 2060
+			#ACTIVATE_UNITS 8207 8211 8215 8219 8222 8226 8230 8234
+			#DO_EVENT 72
+			#DO_MONOLOG U-ROK's 20th and 26th Mechanized Divisions move up for a counterattack
+			#IF_NOT_EVENT_PLAYED 71
+				#ACTIVATE_UNITS 8191 8195 8199 8203 8237
+				#DO_EVENT 71
 			#ENDIF
 		#ENDIF
 	#ENDIF
