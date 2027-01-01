@@ -29807,4 +29807,37 @@
         <BulletDispersion>0</BulletDispersion>
         <BulletRoundsPerSec>0</BulletRoundsPerSec>
     </WCD>
+    <WCD Num="921">
+        <CtIdx>5428</CtIdx>
+        <Strength>80</Strength>
+        <DamageType>5</DamageType>
+        <Range>36.0</Range>
+        <Flags>0</Flags>
+        <Name>PL-12A</Name>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>37</Hit_LowAir>
+        <Hit_Air>42</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <FireRate>1</FireRate>
+        <Rariety>80</Rariety>
+        <Guidance>4</Guidance>
+        <Collective>0</Collective>
+        <Rackgroup>0</Rackgroup>
+        <Weight>400</Weight>
+        <Drag>4</Drag>
+        <BlastRadius>82</BlastRadius>
+        <RadarIdx>63</RadarIdx>
+        <SimWeaponDataIdx>0</SimWeaponDataIdx>
+        <MaxAlt>100</MaxAlt>
+        <MinAlt>0</MinAlt>
+        <BulletTTL>4</BulletTTL>
+        <BulletVelocity>0</BulletVelocity>
+        <BulletDispersion>0</BulletDispersion>
+        <BulletRoundsPerSec>0</BulletRoundsPerSec>
+        <InServiceStart>2007</InServiceStart>
+    </WCD>
 </WCDRecords>

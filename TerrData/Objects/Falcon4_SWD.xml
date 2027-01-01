@@ -5586,4 +5586,18 @@
         <WpnType>0</WpnType>
         <WpnDatIdx>0</WpnDatIdx>
     </SWD>
+    <SWD Num="399">
+        <Flags>0</Flags>
+        <Drag>0.010</Drag>
+        <Weight>125.000</Weight>
+        <Area>0.200</Area>
+        <EjectX>0.000</EjectX>
+        <EjectY>0.000</EjectY>
+        <EjectZ>0.000</EjectZ>
+        <WpnName>PL12A</WpnName>
+        <WpnClass>0</WpnClass>
+        <Domain>1</Domain>
+        <WpnType>2</WpnType>
+        <WpnDatIdx>230</WpnDatIdx>
+    </SWD>
 </SWDRecords>

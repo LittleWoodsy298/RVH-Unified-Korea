@@ -1338,7 +1338,7 @@ definerack j-20_single_aa
 	rackjettmodes NONE
 	rackct 4252
 	rackstations 1
-	addwid 45 706
+	addwid 45 706 921
 
 # J-20 3x500gk bomb  LEFT
 definerack j20bomb3L
@@ -1370,7 +1370,7 @@ definerack j20missile3L
 	weapjettmodes EMERGENCY,SELECTIVE
 	addloadorder 0 2
 	addloadorder 1 0 2
-	addwid 45 706
+	addwid 45 706 921
 
 # J-20 AA TER RIGHT
 definerack j20missile3R
@@ -1380,7 +1380,7 @@ definerack j20missile3R
 	weapjettmodes EMERGENCY,SELECTIVE
 	addloadorder 2 0
 	addloadorder 2 0 1
-	addwid 45 706
+	addwid 45 706 921
 
 ###################
 ### JA-37 RACKS ###
@@ -2276,7 +2276,7 @@ definerack apu-13
 	rackstations 1
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 45 114 122 121 706 
+	addwid 45 114 122 121 706 921 
 
 # AA-8 single / R APU-60
 definerack apu-60
@@ -2324,7 +2324,7 @@ definerack apu-470
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
 	addloadorder 0
-	addwid 45 115 116 706
+	addwid 45 115 116 706 921
 
 # AA-10 C,D / R APU-470
 definerack apu-470EX
@@ -2343,7 +2343,7 @@ definerack apu-73
 	rackstations 1
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 18 45 119 376
+	addwid 18 45 119 376 921
 
 # AA-12 / R APU-170
 definerack apu-170
@@ -2579,7 +2579,7 @@ definerack j16-4x
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
 	addloadorder 0 1 2 3
-	addwid 45 706
+	addwid 45 706 921
 
 # OPFOR 2X PL-12 Center J-16
 definerack j16-2x-center
@@ -2588,7 +2588,7 @@ definerack j16-2x-center
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
 	addloadorder 0 1
-	addwid 45 706 818
+	addwid 45 706 818 921
 
 # OPFOR 2X CM-102 Center J-16
 definerack j16-cm102-center
@@ -2613,7 +2613,7 @@ definerack j16-pl-12-wing
 	rackstations 1
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 45 706
+	addwid 45 706 921
 
 # OPFOR PL-12 Intake J-16
 definerack j16-pl-12-intake
@@ -2621,7 +2621,7 @@ definerack j16-pl-12-intake
 	rackstations 1
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 18 45 706
+	addwid 18 45 706 921
 
 # OPFOR Twin AA Left J-16
 definerack j16-twin-AA-L
@@ -2629,7 +2629,7 @@ definerack j16-twin-AA-L
 	rackstations 2
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 45 706 18
+	addwid 45 706 18 921
 	addloadorder 0 1
 
 # OPFOR Twin AA Right J-16
@@ -2638,7 +2638,7 @@ definerack j16-twin-AA-R
 	rackstations 2
 	rackjettmodes EMERGENCY,SELECTIVE
 	weapjettmodes EMERGENCY,SELECTIVE
-	addwid 45 706 18
+	addwid 45 706 18 921
 	addloadorder 0 1
 
 # OPFOR 6x Bombs J-16
@@ -3358,7 +3358,7 @@ definerack su35_hard_AA
 	rackjettmodes NONE
 	rackct 4250
 	rackstations 1
-	addwid 45 706
+	addwid 45 706 921
 
 # Su-35SK 3x500gk bomb  LEFT
 definerack su35bomb3L
@@ -3450,7 +3450,7 @@ definerack j10a-aam
 	rackstations 1
 	rackjettmodes NONE
 	weapjettmodes NONE
-	addwid 45 376
+	addwid 45 376 921
 
 definerack j10a-wing-tank
 	rackct 5424
