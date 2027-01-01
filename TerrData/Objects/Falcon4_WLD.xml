@@ -16127,8 +16127,8 @@
         <WpnIdx_1>45</WpnIdx_1>
         <WpnIdx_2>921</WpnIdx_2>
         <WpnCount_0>1</WpnCount_0>
-        <WpnCount_1>2</WpnCount_1>
-        <WpnCount_2>2</WpnCount_2>
+        <WpnCount_1>1</WpnCount_1>
+        <WpnCount_2>1</WpnCount_2>
     </WLD>
     <WLD Num="692">
         <Name>J-10A 2/8</Name>
@@ -16138,12 +16138,12 @@
         <WpnIdx_3>816</WpnIdx_3>
         <WpnIdx_4>818</WpnIdx_4>
         <WpnIdx_5>921</WpnIdx_5>
-        <WpnCount_0>1</WpnCount_0>
+        <WpnCount_0>2</WpnCount_0>
         <WpnCount_1>1</WpnCount_1>
         <WpnCount_2>1</WpnCount_2>
         <WpnCount_3>1</WpnCount_3>
         <WpnCount_4>1</WpnCount_4>
-        <WpnCount_5>1</WpnCount_5>
+        <WpnCount_5>2</WpnCount_5>
     </WLD>
     <WLD Num="693">
         <Name>J-10A 3/7</Name>
