@@ -8363,6 +8363,15 @@ definegroup JH-7A_centre
 definegroup J-10A_tip
 	addpylon
 		pylonct 0
+			addrack j16-pl-12-wing
+			addrack j16-twin-AA-L
+			addrack j10a-aam
+
+definegroup J-10A_tipR
+	addpylon
+		pylonct 0
+			addrack j16-pl-12-wing
+			addrack j16-twin-AA-R
 			addrack j10a-aam
 
 definegroup J-10A_mid

@@ -1566,7 +1566,7 @@ auxaero {
     hardpoint_grp: "J-10A_body"
     hardpoint_grp: "J-10A_inner"
     hardpoint_grp: "J-10A_mid"
-    hardpoint_grp: "J-10A_tip"
+    hardpoint_grp: "J-10A_tipR"
     hardpoint_grp: "J-10A_podL"
     hardpoint_grp: "J-10A_podR"
     hardpoint_grp: "0"

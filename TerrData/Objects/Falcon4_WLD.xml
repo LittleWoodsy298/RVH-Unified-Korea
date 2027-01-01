@@ -16124,7 +16124,11 @@
     <WLD Num="691">
         <Name>J-10A 1/9</Name>
         <WpnIdx_0>376</WpnIdx_0>
+        <WpnIdx_1>45</WpnIdx_1>
+        <WpnIdx_2>921</WpnIdx_2>
         <WpnCount_0>1</WpnCount_0>
+        <WpnCount_1>2</WpnCount_1>
+        <WpnCount_2>2</WpnCount_2>
     </WLD>
     <WLD Num="692">
         <Name>J-10A 2/8</Name>
