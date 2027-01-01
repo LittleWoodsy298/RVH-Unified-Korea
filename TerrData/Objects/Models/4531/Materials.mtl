@@ -1,0 +1,31 @@
+{
+  "Materials": [
+    {
+      "Name": "4531-Porter",
+      "Textures": [
+        {
+          "File": "Porter_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "Porter_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "Porter_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      }
+    }
+  ]
+}
