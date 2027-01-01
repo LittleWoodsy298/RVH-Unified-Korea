@@ -2779,34 +2779,4 @@
         <InfiniteAA>0</InfiniteAA>
         <InfiniteGun>0</InfiniteGun>
     </SSD>
-    <SSD Num="119">
-        <WpnStores_45>120</WpnStores_45>
-        <WpnStores_115>120</WpnStores_115>
-        <WpnStores_116>120</WpnStores_116>
-        <WpnStores_119>120</WpnStores_119>
-        <WpnStores_127>120</WpnStores_127>
-        <WpnStores_273>120</WpnStores_273>
-        <WpnStores_274>120</WpnStores_274>
-        <WpnStores_278>120</WpnStores_278>
-        <WpnStores_279>120</WpnStores_279>
-        <WpnStores_280>80</WpnStores_280>
-        <WpnStores_281>80</WpnStores_281>
-        <WpnStores_370>120</WpnStores_370>
-        <WpnStores_371>120</WpnStores_371>
-        <WpnStores_372>80</WpnStores_372>
-        <WpnStores_378>35</WpnStores_378>
-        <WpnStores_387>120</WpnStores_387>
-        <WpnStores_389>120</WpnStores_389>
-        <WpnStores_390>120</WpnStores_390>
-        <WpnStores_392>120</WpnStores_392>
-        <WpnStores_393>120</WpnStores_393>
-        <WpnStores_402>80</WpnStores_402>
-        <WpnStores_459>80</WpnStores_459>
-        <WpnStores_460>80</WpnStores_460>
-        <WpnStores_461>120</WpnStores_461>
-        <WpnStores_462>120</WpnStores_462>
-        <InfiniteAG>0</InfiniteAG>
-        <InfiniteAA>0</InfiniteAA>
-        <InfiniteGun>0</InfiniteGun>
-    </SSD>
 </SSDRecords>
