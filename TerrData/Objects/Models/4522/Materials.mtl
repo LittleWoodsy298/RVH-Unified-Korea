@@ -189,6 +189,75 @@
           "Unit": "PS"
         }
       ]
+    },
+    {
+      "Name": "J10A_Detail",
+      "Textures": [
+        {
+          "File": "J10A_Detail_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "J10A_Detail_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "J10A_Detail_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ]
+    },
+    {
+      "Name": "J10A_Glow",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "ShaderParams": [
+        {
+          "Constants": {
+            "emissionIntensity": 2,
+            "emissionCallback": 0
+          },
+          "Slot": 3,
+          "Layout": "PBR1",
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "Pure-PBR-Emissive"
+      },
+      "Textures": [
+        {
+          "File": "J10A_Glow_Emm.dds",
+          "Slot": 3
+        }
+      ]
     }
   ]
 }
