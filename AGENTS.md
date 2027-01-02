@@ -94,7 +94,7 @@ The repository is the folder BMS runs from, so switching branches swaps the file
 - There are four lines at most. Lines 1 and 2 give the situation, lines 3 and 4 give the goals: `Priority 1: Seize Daegu within 14 days.`
 - Don't add a "Situation:" label or blank lines between them.
 - There are **two copies**, `Art/Main/Theater.irc` and `Art/_FHD/Main/Theater.irc`. Keep them identical.
-- `CAMP_END` shows the length in days. Taegeukgi Spirit's is 20 in 2016, and still `-` in '92.
+- `CAMP_END` shows the length in days. Taegeukgi Spirit's is 14 in 2016, and still `-` in '92.
 - The description and the triggers must always say the same thing. Change them together.
 
 **2016 and '92 pairs**
@@ -122,7 +122,7 @@ If forces, orders, timings or goals change, update the plans. If you learn how B
 - U-ROK owns the whole peninsula, including Osan and Gunsan. The PRC owns its side of the Yalu, so the two share a land border.
 - U-ROK and the PRC are at war, both ways. The US and Japan are allied with U-ROK. They are hostile to the PRC but **not at war with it**, so decide whether they fight.
 - CIS (Russia) is friendly with the PRC and hostile to U-ROK, but not at war. In 2016, the CIS and U-DPRK teams are used for the PRC's two landing fleets instead, and are at war with U-ROK. The NATO team is the neutral side in 2016, called "Neutral": it owns the former Russian territory and the neutral ships, and is friendly to everyone.
-- `Save4.tri` ends the 2016 campaign after 20 days at the latest. `Save5.tri` has no end conditions, so '92 would run forever.
+- `Save4.tri` ends the 2016 campaign after 14 days at the latest. `Save5.tri` has no end conditions, so '92 would run forever.
 
 **A sensible order for '92**
 1. Agree the goals: what the PRC wants, what U-ROK must hold, and for how many days.
@@ -231,12 +231,12 @@ Set up in `Save0` to `Save3` on 30 December 2026, using what the Taegeukgi Spiri
 **How BMS picks targets.** This comes from the old open-source Falcon code and five playtests of `Save4`. BMS may differ in places we haven't seen.
 - Cities and towns are the main targets, and only with a priority above `SecondaryObjPriority` (15 in `Falcon4.aii`). A city above `PrimaryObjPriority` (80) also anchors an area, one of those that `#SET_PAK_PRIORITY` uses.
 - BMS looks at towns near the front, and the front is everywhere the two sides' land meets, including a long border with few troops on it.
-- **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this, and scripted orders for deep targets don't either (below). Starting with fewer attackers and letting the rest arrive later might. `Save4` now does this, but we haven't playtested it.
+- **Attacks spill over.** In a full offensive, each town near the front gets one brigade. In two playtests, brigades left over were sent to any enemy objective near the front: airbases, factories, bridges and villages, even at priority 0. Priorities can't stop this, and scripted orders for deep targets don't either (below). Starting with fewer attackers and letting the rest arrive later might. `Save4` does this, and closing the links into the mountains stopped most of the rest.
 - Each target town gets one brigade, picked by strength and distance. An uncovered town can pull in a reserve from 100 km away.
 - `#SET_PAK_PRIORITY` in a `.tri` file sets a team's priority for a whole area. It doesn't remove towns from the target list.
 - A side only gets orders to capture towns during a full offensive. In a counterattack, brigades only secure and defend towns their side already holds.
 - **A side that isn't on a full offensive** may send two brigades to the same town near the front: one to defend it and one to secure it.
-- **Initiative** decides whether a side goes on a full offensive. In the old code, BMS moves it every hour toward the balance of active ground vehicles, aircraft and losses, so starting values and `#SHIFT_INITIATIVE` fade within hours. The saves fit that. In `Save4`, we also set the PRC's ground action in `tea` to a full offensive until hour 25, and it held in three playtests. "How BMS sets initiative" in `Campaign/Save4.notes.md` has the numbers.
+- **Initiative** decides whether a side goes on a full offensive. In the old code, BMS moves it every hour toward the balance of active ground vehicles, aircraft and losses, so starting values and a single `#SHIFT_INITIATIVE` fade within hours. The saves fit that. In `Save4`, the PRC's ground action in `tea` is a full offensive until hour 96, and then a trigger repeats the shift. See "Shaping the ground war over a whole campaign" below.
 
 **What to do**
 1. Decide where each side should fight, and list the towns near the front there.
@@ -252,7 +252,8 @@ Set up in `Save0` to `Save3` on 30 December 2026, using what the Taegeukgi Spiri
 - **Starting orders don't last unless the town fits the order.** From the old code and three playtests: a defend or capture order needs a town within about three objective links of enemy land, and a reserve order needs one further back. Otherwise BMS replaces the order within hours. BMS gives reserves new orders whenever it needs a brigade, so a reserve order doesn't hold a brigade in place.
 - **Look for stranded towns.** A town behind enemy lines still counts as a target and pulls a brigade across the front. P'ihyon did this in `Save4`. Set it to 0, or put a unit there.
 - **Retaken towns become targets to defend.** In `Save4`, six ROK brigades were pulled away from the north and Pyongyang to retaken landing towns, five of them at priority 16. Towns at 15 near the front drew none, so we lowered the landing towns to 15. In the next playtest, only one extra battalion ended up there, instead of six brigades.
-- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it. A day later, three of the six were still there, and the other three had fallen back to a town further from the front. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades mostly don't get a new target by themselves. But in a later playtest, one that had taken its town got a defend order for a town well behind the front, with the flag still set. BMS doesn't count their town as covered either, so it may send a second brigade there.
+- **Scripted brigades keep capture orders only for places near the front.** Set flag `0x100` in the int32 at `0x27`; we use `0x12A` for the whole value on an active brigade. In `Save4`, brigades close to their target took it. A day later, three of the six were still there, and the other three had fallen back to a town further from the front. Eight PRC brigades with targets deeper behind the front did badly: seven never got near them, and six of those dug in close to where they started and were lost to the attack. Don't give scripted capture orders for a town that isn't near the front yet. Scripted brigades mostly don't get a new target by themselves. But in a later playtest, one that had taken its town got a defend order for a town well behind the front, with the flag still set. BMS doesn't count their town as covered either, so it may send a second brigade there. In a full playthrough, most of them also stopped for good after their first job: see "Shaping the ground war over a whole campaign".
+- **Infantry cost seems to decide the targets.** In a full `Save4` playthrough, armored brigades took targets that were too expensive by road but cheap on foot. To keep an army out of an area, raise the foot cost of its links as well. In `Save4`, that worked.
 - **Placeholder brigades can cover a city you can't lower.** This is for cities above 80 near the front that you don't want fought over. BMS may send each one a brigade to defend it and another to secure it, so it takes two: small, not scripted, placed far away, with orders 6 (defend) and 2 (secure) for that city. The city must belong to their side and be within about three objective links of the front (two for secure), or BMS replaces the orders. They don't help with towns that change hands, or with the spillover of an attack. `Save4` has four for Manp'o and Hyesan. In a 24-hour playtest they kept their orders, and no other brigade was sent to either city.
 - **A target doesn't have to be a town.** A scripted brigade took a port in `Save4`. Check the objective links first: a place next door on the map may only be reachable by a long way round.
 - **A brigade that loses its town gets a new one,** which can be far away. The longer the campaign runs, the less the starting orders matter, so shape the target list and not only the orders.
@@ -286,9 +287,67 @@ Set up in `Save0` to `Save3` on 30 December 2026, using what the Taegeukgi Spiri
 | Placeholder brigades | Worked for 24 hours |
 | Scripted orders for nearby targets | Worked |
 | Scripted orders for deep targets | Failed for seven of eight brigades |
-| Holding back part of the attackers | In `Save4` now, not playtested yet |
+| Holding back part of the attackers | Worked |
+| Closed links into the mountains, on foot too | Worked in part: about a quarter of the PRC's main-force battalions still got in along the Yalu. With nine more links closed there, it was about the same. |
+| Fixed orders for whole armies | They took Pyongyang, then stopped there. With standing orders, many first-wave brigades reached the river and then went into the mountains, so nine of them have a town each again (not playtested yet). |
 
 Details are in `Campaign/Save4.notes.md`.
+
+## Shaping the ground war over a whole campaign
+
+What the Taegeukgi Spirit 2016 playtests taught us, up to a full 14-day one on 1 January 2027. In that one, the PRC stayed on the road to Pyongyang and took it, as planned. Then both armies stopped around day 7. **The fixes for that are in `Save4`, but haven't been run in BMS yet.** They're marked *new* below.
+
+**Four things decide where an army goes**
+
+| Lever | What it does | Use it for |
+|---|---|---|
+| Closed links | Takes targets beyond them out of reach | Keeping an army out of a whole region |
+| Town priorities | Decide which towns count (section above) | Picking the axis |
+| Distance to the front | A brigade only gets targets it can reach cheaply | Choosing where reserves arrive |
+| Who has the initiative | Only the side on a full offensive gets orders to capture | Choosing who attacks, and when |
+
+Fixed orders are a fifth, for the few brigades that must do one particular job.
+
+**1. Close off the parts of the map you don't want fought over**
+- Each link between two objectives in `obj` is 16 bytes, and the first 8 are costs: none, foot, wheeled, tracked, low air, air, naval, rail. Set foot, wheeled and tracked to 255.
+- **Close foot too.** BMS seems to use the foot cost to pick targets, even for tanks. With only the vehicle costs at 255, brigades still went.
+- Close links in one direction only, so that units already inside can get out. Use two rows, because one leaves gaps.
+- It applies to both sides. In `Save4`, 50 closed links between the west coast and the mountains stopped part of the drift northeast. 13 of 59 PRC main-force battalions, and 16 of 56 in the next playtest, still went around them along the Yalu, so check every road around the edge. Priorities alone never did it. Nine more closed links along the Yalu didn't stop it either, and some brigades had targets beyond them. Don't count on closed links alone.
+- Afterwards, check that every brigade still has an open road to where you want it.
+
+**2. Put reserves where the front is in reach**
+- **For fixed orders, count the road cost first.** In `Save4`, brigades whose town cost about 470 or less (tracked) set off at once, even through enemy land. From 490 up, they stood still for days. Move the arrival closer instead of changing the order. One brigade at 432 never moved, and we don't know why.
+- **No road, no attack:** the two beachheads in `Save4` had no link between them, so neither could help the other. We added one, in one direction only (not playtested yet). A new link is 16 more bytes in the objective's record, and its link count goes up by one.
+- A target has to cost 500 or less to reach, and be within about four objective links of enemy land. Brigades that arrive further back sit still for the whole campaign.
+- In `Save4`, reserves in China and in the far south never moved. The same brigades moved once they arrived within about 400 of the front. A fresh army covered about 100 km to the front in 6 to 12 hours.
+- Bring an army in when the front has reached its area, with `#ACTIVATE_UNITS` and a check on who holds the ground.
+- *New:* if the front can be in two very different places, put a second inactive copy of the unit at the other place, with its own ids, and only ever activate one of the two.
+
+**3. Fixed or standing orders?**
+- **Standing orders** (no `0x100` flag at `0x27`): BMS picks a target, and another one when it's taken or lost. Brigades pull back, recover their morale and go again. This is the right choice for nearly everything.
+- **Fixed orders** (`0x100` set): the brigade goes for the one place you gave it, if the front is near. Then it's finished. It stays there, gets no new target and doesn't recover its morale. Triggers can't clear the flag.
+- On day 15, 45 of 92 PRC battalions and 24 of 86 U-ROK ones with fixed orders in the west had morale under 20. Of those with standing orders, it was 1 of 50 and none of 39. From day 7, at most one of the roughly 160 fixed ones moved 5 km or more in a day. The one PRC army with standing orders that arrived on day 11 attacked at once.
+- In the playtest to day 8, standing orders let first-wave brigades drift into the mountains after about two days. For a first wave that should hold what it takes, one town each is better.
+- Garrisons need them. In `Save4`, eight PRC brigades at the landing lost their fixed orders in one playtest and were gone by +35 hours. With them, six of the eight were alive at +60.
+- So use fixed orders for garrisons, for a first assault that must go to one city, and for blocking a road. Give them to a few brigades, not to an army.
+- **If you want an army to carry on after its first objective, it needs standing orders.** That means the region has to be closed off first (step 1), or it will drift.
+
+**4. Decide who attacks**
+- Only a side on a full offensive gets orders to capture. That needs an initiative of about 60. BMS resets it every hour from the balance of forces, so a single `#SHIFT_INITIATIVE` fades.
+- To hold it, repeat a small shift with a limit: `#IF_INITIATIVE 5 <= 65`, then `#SHIFT_INITIATIVE 2 5 10`. Put it behind an event, so that you can hand the initiative over.
+- Offensives seem to run for 12 hours, with a 4-hour pause.
+- *New:* `Save4` keeps the attacker on the offensive until it is beaten or stalls, measured by its share of ground vehicles (`#IF_FORCE_RATIO GND`) and by who holds the key cities. Only then does the other side get its turn, with fresh divisions.
+- Triggers can't ask how long ago something happened. We count with a row of events instead: a check every 12 hours sets the next one, and all are reset if the city changes hands.
+
+**5. Check the teams you aren't using**
+- In `Save4`, teams 6 and 7 are fleets at war with U-ROK, with no army. They started with initiatives of 100 and 50, which BMS never recalculated. They kept declaring ground offensives on paper, and U-ROK was on the defensive in all eight saves we checked, even with an initiative of 94.
+- We think the one caused the other, because U-ROK's defensive periods started at the same hours as the fleets' offensives. We haven't seen it in the program. *New:* both now start at 0.
+- **Yalu Fire may have the same problem.** In `Save0` and `Save1`, team 6 starts at 100 and is at war with U-ROK. We only looked at the starting settings. If U-ROK never counterattacks there, try 0 (int16 at `2 + 0x322*t + 0x32` in `tea`).
+
+**6. Check that units can move at all**
+- One landing battalion stood in the sea for the whole campaign: its square was water, with no land next to it. Check the terrain under every unit you place.
+
+**After a playtest,** compare the saves for each brigade: has it moved, what are its order and target, and what is its morale? An army that stops with good supply usually has fixed orders, no target in reach, or a side that isn't on the offensive.
 
 ## Editing saves directly
 

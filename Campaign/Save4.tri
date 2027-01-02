@@ -1,15 +1,15 @@
 //////////////////////////////////////////////////////////////////////////////
 // TAEGEUKGI SPIRIT 2016
-// Win:       U-ROK (2) holds Pyongyang (2122) and Seoul (3228) when the 20 days
+// Win:       U-ROK (2) holds Pyongyang (2122) and Seoul (3228) when the 14 days
 //            are up, and has cleared the PRC landing: it holds Kwail (2094) and
 //            Ryonngnam Port (2060). Ends early if it also holds Sinuiju (1210).
-// Stalemate: U-ROK keeps both cities for 20 days, but the landing is not cleared.
-// Lose:      the PRC (5) holds either city when the 20 days are up, or both cities
+// Stalemate: U-ROK keeps both cities for 14 days, but the landing is not cleared.
+// Lose:      the PRC (5) holds either city when the 14 days are up, or both cities
 //            at any time.
-// The first day is day 1, so day 21 means 20 full days have passed.
+// The first day is day 1, so day 15 means 14 full days have passed.
 //////////////////////////////////////////////////////////////////////////////
 // Required. Raise this if you use event numbers above 21.
-#TOTAL_EVENTS 140
+#TOTAL_EVENTS 251
 
 #SET_TEMPO 150
 
@@ -37,8 +37,8 @@
 // Onch'on, Kwail (2094) the landing, Kusong (1834) the coast from Sinuiju to
 // Pakchon, Sunch'on (1382) Anju, and Sariwon (1500) Hwangju. Every other area is
 // set so that BMS does not pick its own. In the northeast, GND is 0 to keep brigades away.
-// AIR there is 10 for U-ROK (5 north of the Yalu) and 15 to 30 for the PRC. Areas in
-// Japan and Russia are left out.
+// AIR there is 10 for U-ROK (5 north of the Yalu) and 15 to 30 for the PRC. For those
+// two sides, areas in Japan and Russia are left out.
 //////////////////////////////////////////////////////////////////////////////
 #IF_EVENT_PLAYED 12
 	#DO_EVENT 9
@@ -59,6 +59,61 @@
 	#DO_EVENT 125
 	#DO_EVENT 126
 	#DO_EVENT 127
+#ENDIF
+// Japan (3) stays near home: Hofu (81), Hiroshima (69), Tsushima (53) and Matsue South (22)
+// at 100, every other area at 0. Set once, at the start only. Never repeat these lines: each
+// one moves the schedule of Japan's squadrons ahead. MissionData_04.xml blocks its attacks,
+// and its E-2C squadron (2837) is held back. #ACTIVATE_UNITS 2837 brings it in.
+#IF_EVENT_PLAYED 12
+	#SET_PAK_PRIORITY 3 81 100
+	#SET_PAK_PRIORITY 3 69 100
+	#SET_PAK_PRIORITY 3 53 100
+	#SET_PAK_PRIORITY 3 22 100
+	#SET_PAK_PRIORITY 3 3570 0
+	#SET_PAK_PRIORITY 3 3228 0
+	#SET_PAK_PRIORITY 3 3196 0
+	#SET_PAK_PRIORITY 3 2606 0
+	#SET_PAK_PRIORITY 3 2520 0
+	#SET_PAK_PRIORITY 3 2500 0
+	#SET_PAK_PRIORITY 3 2180 0
+	#SET_PAK_PRIORITY 3 2158 0
+	#SET_PAK_PRIORITY 3 2122 0
+	#SET_PAK_PRIORITY 3 2094 0
+	#SET_PAK_PRIORITY 3 2016 0
+	#SET_PAK_PRIORITY 3 2004 0
+	#SET_PAK_PRIORITY 3 1990 0
+	#SET_PAK_PRIORITY 3 1936 0
+	#SET_PAK_PRIORITY 3 1912 0
+	#SET_PAK_PRIORITY 3 1868 0
+	#SET_PAK_PRIORITY 3 1862 0
+	#SET_PAK_PRIORITY 3 1850 0
+	#SET_PAK_PRIORITY 3 1840 0
+	#SET_PAK_PRIORITY 3 1834 0
+	#SET_PAK_PRIORITY 3 1744 0
+	#SET_PAK_PRIORITY 3 1508 0
+	#SET_PAK_PRIORITY 3 1500 0
+	#SET_PAK_PRIORITY 3 1488 0
+	#SET_PAK_PRIORITY 3 1382 0
+	#SET_PAK_PRIORITY 3 1344 0
+	#SET_PAK_PRIORITY 3 1340 0
+	#SET_PAK_PRIORITY 3 1338 0
+	#SET_PAK_PRIORITY 3 1336 0
+	#SET_PAK_PRIORITY 3 1334 0
+	#SET_PAK_PRIORITY 3 1318 0
+	#SET_PAK_PRIORITY 3 1312 0
+	#SET_PAK_PRIORITY 3 1302 0
+	#SET_PAK_PRIORITY 3 1278 0
+	#SET_PAK_PRIORITY 3 1218 0
+	#SET_PAK_PRIORITY 3 1176 0
+	#SET_PAK_PRIORITY 3 518 0
+	#SET_PAK_PRIORITY 3 466 0
+	#SET_PAK_PRIORITY 3 252 0
+	#SET_PAK_PRIORITY 3 247 0
+	#SET_PAK_PRIORITY 3 245 0
+	#SET_PAK_PRIORITY 3 240 0
+	#SET_PAK_PRIORITY 3 237 0
+	#SET_PAK_PRIORITY 3 223 0
+	#SET_PAK_PRIORITY 3 134 0
 #ENDIF
 // Fixed areas, in 10 groups (events 51 to 60), U-ROK (2) first and then the PRC (5)
 #IF_EVENT_PLAYED 60
@@ -453,7 +508,8 @@
 //   #9 forward: Sunch'on and Anju         #6 Anju (1386) or Sunch'on (1382) lost: Pyongyang
 //   #7 Pyongyang (2122) lost: Sariwon     #8 Sariwon (1500) lost too: Seoul
 // The values also set what U-ROK retakes first when it attacks: the deepest loss,
-// then the landing (90), then the north.
+// then the landing (90), then the north. On U-ROK's turns to attack (event 172), GND puts
+// Sariwon and Pyongyang first while they're lost, and Anju and Sunch'on first once they're back.
 //////////////////////////////////////////////////////////////////////////////
 #IF_CONTROLLED 5 AND 2122 1500
 	#IF_NOT_EVENT_PLAYED 8
@@ -469,11 +525,19 @@
 		#DO_MONOLOG U-ROK falls back to Seoul
 	#ENDIF
 	#IF_EVENT_PLAYED 62
-		#SET_PAK_PRIORITY_GND 2 1382 20
-		#SET_PAK_PRIORITY_GND 2 2122 70
-		#SET_PAK_PRIORITY_GND 2 1500 96
-		#SET_PAK_PRIORITY_GND 2 1488 97
-		#SET_PAK_PRIORITY_GND 2 3228 98
+		#IF_EVENT_PLAYED 172
+			#SET_PAK_PRIORITY_GND 2 1382 40
+			#SET_PAK_PRIORITY_GND 2 2122 98
+			#SET_PAK_PRIORITY_GND 2 1500 100
+			#SET_PAK_PRIORITY_GND 2 1488 60
+			#SET_PAK_PRIORITY_GND 2 3228 50
+		#ELSE
+			#SET_PAK_PRIORITY_GND 2 1382 20
+			#SET_PAK_PRIORITY_GND 2 2122 70
+			#SET_PAK_PRIORITY_GND 2 1500 96
+			#SET_PAK_PRIORITY_GND 2 1488 97
+			#SET_PAK_PRIORITY_GND 2 3228 98
+		#ENDIF
 	#ENDIF
 	#IF_EVENT_PLAYED 126
 		#SET_PAK_PRIORITY_AIR 2 1382 20
@@ -498,11 +562,19 @@
 			#DO_MONOLOG U-ROK falls back to Sariwon
 		#ENDIF
 		#IF_EVENT_PLAYED 62
-			#SET_PAK_PRIORITY_GND 2 1382 40
-			#SET_PAK_PRIORITY_GND 2 2122 96
-			#SET_PAK_PRIORITY_GND 2 1500 98
-			#SET_PAK_PRIORITY_GND 2 1488 80
-			#SET_PAK_PRIORITY_GND 2 3228 90
+			#IF_EVENT_PLAYED 172
+				#SET_PAK_PRIORITY_GND 2 1382 60
+				#SET_PAK_PRIORITY_GND 2 2122 100
+				#SET_PAK_PRIORITY_GND 2 1500 96
+				#SET_PAK_PRIORITY_GND 2 1488 40
+				#SET_PAK_PRIORITY_GND 2 3228 50
+			#ELSE
+				#SET_PAK_PRIORITY_GND 2 1382 40
+				#SET_PAK_PRIORITY_GND 2 2122 96
+				#SET_PAK_PRIORITY_GND 2 1500 98
+				#SET_PAK_PRIORITY_GND 2 1488 80
+				#SET_PAK_PRIORITY_GND 2 3228 90
+			#ENDIF
 		#ENDIF
 		#IF_EVENT_PLAYED 126
 			#SET_PAK_PRIORITY_AIR 2 1382 40
@@ -527,11 +599,19 @@
 				#DO_MONOLOG U-ROK holds at Pyongyang
 			#ENDIF
 			#IF_EVENT_PLAYED 62
-				#SET_PAK_PRIORITY_GND 2 1382 80
-				#SET_PAK_PRIORITY_GND 2 2122 98
-				#SET_PAK_PRIORITY_GND 2 1500 92
-				#SET_PAK_PRIORITY_GND 2 1488 30
-				#SET_PAK_PRIORITY_GND 2 3228 60
+				#IF_EVENT_PLAYED 172
+					#SET_PAK_PRIORITY_GND 2 1382 98
+					#SET_PAK_PRIORITY_GND 2 2122 96
+					#SET_PAK_PRIORITY_GND 2 1500 60
+					#SET_PAK_PRIORITY_GND 2 1488 20
+					#SET_PAK_PRIORITY_GND 2 3228 30
+				#ELSE
+					#SET_PAK_PRIORITY_GND 2 1382 80
+					#SET_PAK_PRIORITY_GND 2 2122 98
+					#SET_PAK_PRIORITY_GND 2 1500 92
+					#SET_PAK_PRIORITY_GND 2 1488 30
+					#SET_PAK_PRIORITY_GND 2 3228 60
+				#ENDIF
 			#ENDIF
 			#IF_EVENT_PLAYED 126
 				#SET_PAK_PRIORITY_AIR 2 1382 80
@@ -555,11 +635,19 @@
 				#DO_MONOLOG U-ROK holds at Sunch'on and Anju
 			#ENDIF
 			#IF_EVENT_PLAYED 62
-				#SET_PAK_PRIORITY_GND 2 1382 95
-				#SET_PAK_PRIORITY_GND 2 2122 94
-				#SET_PAK_PRIORITY_GND 2 1500 92
-				#SET_PAK_PRIORITY_GND 2 1488 20
-				#SET_PAK_PRIORITY_GND 2 3228 50
+				#IF_EVENT_PLAYED 172
+					#SET_PAK_PRIORITY_GND 2 1382 98
+					#SET_PAK_PRIORITY_GND 2 2122 94
+					#SET_PAK_PRIORITY_GND 2 1500 60
+					#SET_PAK_PRIORITY_GND 2 1488 20
+					#SET_PAK_PRIORITY_GND 2 3228 30
+				#ELSE
+					#SET_PAK_PRIORITY_GND 2 1382 95
+					#SET_PAK_PRIORITY_GND 2 2122 94
+					#SET_PAK_PRIORITY_GND 2 1500 92
+					#SET_PAK_PRIORITY_GND 2 1488 20
+					#SET_PAK_PRIORITY_GND 2 3228 50
+				#ENDIF
 			#ENDIF
 			#IF_EVENT_PLAYED 126
 				#SET_PAK_PRIORITY_AIR 2 1382 95
@@ -588,6 +676,12 @@
 	#IF_EVENT_PLAYED 63
 		#SET_PAK_PRIORITY_GND 2 2094 20
 		#SET_PAK_PRIORITY_GND 2 1834 60
+		// On U-ROK's turns, with Pyongyang and Anju in hand: on to the Yalu
+		#IF_EVENT_PLAYED 172
+			#IF_CONTROLLED 2 AND 2122 1386
+				#SET_PAK_PRIORITY_GND 2 1834 97
+			#ENDIF
+		#ENDIF
 	#ENDIF
 #ELSE
 	#IF_EVENT_PLAYED 3
@@ -601,6 +695,12 @@
 	#IF_EVENT_PLAYED 63
 		#SET_PAK_PRIORITY_GND 2 2094 90
 		#SET_PAK_PRIORITY_GND 2 1834 30
+		// On U-ROK's turns, with Pyongyang and Anju in hand: on to the Yalu
+		#IF_EVENT_PLAYED 172
+			#IF_CONTROLLED 2 AND 2122 1386
+				#SET_PAK_PRIORITY_GND 2 1834 97
+			#ENDIF
+		#ENDIF
 	#ENDIF
 #ENDIF
 
@@ -729,15 +829,20 @@
 // PRC AIR RESERVES, called in by losses (events 81 to 95, once each)
 // #IF_FORCE_RATIO AIR 5 3 gives the PRC's share of its own and Japan's fighters, attack jets
 // and bombers together, in percent. Japan stays out of the war, so its 42 never change:
-// 58.9 means 60 or fewer PRC jets are left, and 53.4 means 48 or fewer. BMS counts once an
+// 72.4 means 110 or fewer jets are left, 58.9 means 60 and 53.4 means 48. BMS counts once an
 // hour. Work both out again if Japan gets other squadrons, or if its jets start to fight.
 // - Carrier: the J-15 squadrons 10, 11, 12 and 16 replace the Liaoning's losses. A squadron's
 //   arrival time in Save4.cam (+14, +26, +38 and +50 hours) brings it in if losses don't.
-// - Reserves: 11 squadrons. Losses are checked every 6 hours from +27 to +99, then every 12
-//   hours to +243 (events 100 to 124), and each check calls in one squadron at most. Those
-//   not called arrive by themselves, one every 12 hours from +252. No squadron of either
-//   side arrives in an hour with a check, because new jets would hide the losses.
-// - Event 99 means a check is due. It covers U-ROK's loaned jets too (events 131 to 136).
+// - Reserves: 15 squadrons, in the order 194 to 196, 85 to 95 and 197. Losses are checked every 6 hours from +27 to +99, then every 12
+//   hours to +327 (events 100 to 124, then 187 to 193), and each check calls in one squadron
+//   at most for each side. The first seven join on day 5 anyway, and nothing else brings the
+//   other eight in: their hour in Save4.cam is
+//   9999. No squadron of either side arrives in an hour with a check, because new jets would
+//   hide the losses.
+// - Event 99 means a check is due. It covers U-ROK's loaned jets too (events 131 to 136 and
+//   183 to 186).
+// - Four more PRC squadrons join when Pyongyang or Sariwon falls, and two of U-ROK's loaned
+//   ones when Pyongyang falls (events 198, 199, 185 and 186, after the checks).
 //////////////////////////////////////////////////////////////////////////////
 
 // Event #81 J-15s, squadron 10, from +8 hours
@@ -781,6 +886,59 @@
 			#DO_EVENT 84
 			#DO_MONOLOG PRC air losses: J-15s of squadron 16 join the carrier
 		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Day 5: the first seven reserve squadrons (142 of 290 jets) join one at a time from +97 to +116
+// hours, unless losses brought them in before. They use the same events as the loss checks, so
+// the checks go on with the next one in the order. None of these hours has a check.
+#IF_NOT_EVENT_PLAYED 194
+	#IF_REINFORCEMENT 5 >= 97
+		#ACTIVATE_UNITS 1603
+		#DO_EVENT 194
+		#DO_MONOLOG PRC reinforcements: squadron 2 (J-10A) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 195
+	#IF_REINFORCEMENT 5 >= 100
+		#ACTIVATE_UNITS 1621
+		#DO_EVENT 195
+		#DO_MONOLOG PRC reinforcements: squadron 62 (J-7G) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 196
+	#IF_REINFORCEMENT 5 >= 103
+		#ACTIVATE_UNITS 1639
+		#DO_EVENT 196
+		#DO_MONOLOG PRC reinforcements: squadron 35 (J-8I) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 85
+	#IF_REINFORCEMENT 5 >= 106
+		#ACTIVATE_UNITS 1225
+		#DO_EVENT 85
+		#DO_MONOLOG PRC reinforcements: squadron 8 (J-10A) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 86
+	#IF_REINFORCEMENT 5 >= 109
+		#ACTIVATE_UNITS 1329
+		#DO_EVENT 86
+		#DO_MONOLOG PRC reinforcements: squadron 83 (JH-7A) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 87
+	#IF_REINFORCEMENT 5 >= 113
+		#ACTIVATE_UNITS 1285
+		#DO_EVENT 87
+		#DO_MONOLOG PRC reinforcements: squadron 40 (J-11B) joins on day 5
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 88
+	#IF_REINFORCEMENT 5 >= 116
+		#ACTIVATE_UNITS 1323
+		#DO_EVENT 88
+		#DO_MONOLOG PRC reinforcements: squadron 9 (J-10A) joins on day 5
 	#ENDIF
 #ENDIF
 
@@ -936,9 +1094,80 @@
 	#ENDIF
 #ENDIF
 
-// One squadron for each check, in the order 85 to 95 (listed backwards, so that only one comes)
+#IF_NOT_EVENT_PLAYED 187
+	#IF_REINFORCEMENT 5 >= 255
+		#DO_EVENT 187
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 188
+	#IF_REINFORCEMENT 5 >= 267
+		#DO_EVENT 188
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 189
+	#IF_REINFORCEMENT 5 >= 279
+		#DO_EVENT 189
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 190
+	#IF_REINFORCEMENT 5 >= 291
+		#DO_EVENT 190
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 191
+	#IF_REINFORCEMENT 5 >= 303
+		#DO_EVENT 191
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 192
+	#IF_REINFORCEMENT 5 >= 315
+		#DO_EVENT 192
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 193
+	#IF_REINFORCEMENT 5 >= 327
+		#DO_EVENT 193
+		#DO_EVENT 99
+	#ENDIF
+#ENDIF
+
+// Is a side low? 48 or fewer jets up to +63 hours. After that, 60 or fewer for U-ROK and 110
+// or fewer for the PRC. Event 180 is U-ROK and event 181 is the PRC, both only for this pass.
 #IF_EVENT_PLAYED 99
+	#IF_FORCE_RATIO AIR 2 3 <= 53.4
+		#DO_EVENT 180
+	#ENDIF
 	#IF_FORCE_RATIO AIR 5 3 <= 53.4
+		#DO_EVENT 181
+	#ENDIF
+	#IF_REINFORCEMENT 5 >= 66
+		#IF_FORCE_RATIO AIR 2 3 <= 58.9
+			#DO_EVENT 180
+		#ENDIF
+		#IF_FORCE_RATIO AIR 5 3 <= 72.4
+			#DO_EVENT 181
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// One squadron for each check, in the order 194 to 196, 85 to 95 and 197 (listed backwards, so
+// that only one comes)
+#IF_EVENT_PLAYED 99
+	#IF_EVENT_PLAYED 181
+		// H-6, 107
+		#IF_NOT_EVENT_PLAYED 197
+			#IF_EVENT_PLAYED 95
+				#ACTIVATE_UNITS 1565
+				#DO_EVENT 197
+				#DO_MONOLOG PRC air losses: reserve squadron 107 (H-6) joins
+			#ENDIF
+		#ENDIF
 		// J-10A, 131
 		#IF_NOT_EVENT_PLAYED 95
 			#IF_EVENT_PLAYED 94
@@ -1021,15 +1250,70 @@
 		#ENDIF
 		// J-10A, 8
 		#IF_NOT_EVENT_PLAYED 85
-			#ACTIVATE_UNITS 1225
-			#DO_EVENT 85
-			#DO_MONOLOG PRC air losses: reserve squadron 8 (J-10A) joins
+			#IF_EVENT_PLAYED 196
+				#ACTIVATE_UNITS 1225
+				#DO_EVENT 85
+				#DO_MONOLOG PRC air losses: reserve squadron 8 (J-10A) joins
+			#ENDIF
+		#ENDIF
+		// J-8I, 35
+		#IF_NOT_EVENT_PLAYED 196
+			#IF_EVENT_PLAYED 195
+				#ACTIVATE_UNITS 1639
+				#DO_EVENT 196
+				#DO_MONOLOG PRC air losses: reserve squadron 35 joins
+			#ENDIF
+		#ENDIF
+		// J-7G, 62
+		#IF_NOT_EVENT_PLAYED 195
+			#IF_EVENT_PLAYED 194
+				#ACTIVATE_UNITS 1621
+				#DO_EVENT 195
+				#DO_MONOLOG PRC air losses: reserve squadron 62 joins
+			#ENDIF
+		#ENDIF
+		// J-10A, 2
+		#IF_NOT_EVENT_PLAYED 194
+			#ACTIVATE_UNITS 1603
+			#DO_EVENT 194
+			#DO_MONOLOG PRC air losses: reserve squadron 2 (J-10A) joins
 		#ENDIF
 	#ENDIF
-	// U-ROK's loaned jets, one squadron for each check, in the order 131 to 136 (also backwards).
-	// 53.4 means 48 or fewer U-ROK fighters and attack jets are left, against Japan's 42.
-	// Those not called arrive by themselves, one every 36 hours from +156.
-	#IF_FORCE_RATIO AIR 2 3 <= 53.4
+	// U-ROK's loaned jets, one squadron for each check, in the order 131 to 136, then 183 to
+	// 186 (also backwards). Nothing else brings them in: their hour in Save4.cam is 9999.
+	#IF_EVENT_PLAYED 180
+		// F-4EJ from Japan, 189
+		#IF_NOT_EVENT_PLAYED 186
+			#IF_EVENT_PLAYED 185
+				#ACTIVATE_UNITS 1659
+				#DO_EVENT 186
+				#DO_MONOLOG U-ROK air losses: squadron 189 joins with F-4EJ jets on loan from Japan
+			#ENDIF
+		#ENDIF
+		// F-16C from the US, 103
+		#IF_NOT_EVENT_PLAYED 185
+			#IF_EVENT_PLAYED 184
+				#ACTIVATE_UNITS 1657
+				#DO_EVENT 185
+				#DO_MONOLOG U-ROK air losses: squadron 103 joins with F-16C jets on loan from the US
+			#ENDIF
+		#ENDIF
+		// F-4EJ from Japan, 151
+		#IF_NOT_EVENT_PLAYED 184
+			#IF_EVENT_PLAYED 183
+				#ACTIVATE_UNITS 1655
+				#DO_EVENT 184
+				#DO_MONOLOG U-ROK air losses: squadron 151 joins with F-4EJ jets on loan from Japan
+			#ENDIF
+		#ENDIF
+		// F-16C from the US, 203
+		#IF_NOT_EVENT_PLAYED 183
+			#IF_EVENT_PLAYED 136
+				#ACTIVATE_UNITS 1653
+				#DO_EVENT 183
+				#DO_MONOLOG U-ROK air losses: squadron 203 joins with F-16C jets on loan from the US
+			#ENDIF
+		#ENDIF
 		// F-4EJ from Japan, 115
 		#IF_NOT_EVENT_PLAYED 136
 			#IF_EVENT_PLAYED 135
@@ -1077,7 +1361,41 @@
 			#DO_MONOLOG U-ROK air losses: squadron 121 joins with F-16C jets on loan from the US
 		#ENDIF
 	#ENDIF
+	#RESET_EVENT 180
+	#RESET_EVENT 181
 	#RESET_EVENT 99
+#ENDIF
+
+//////////////////////////////////////////////////////////////////////////////
+// AIR STRENGTH THAT FOLLOWS THE GROUND WAR (events 198 and 199, once each)
+//   #198 the PRC holds Pyongyang (2122): the 55th and 15th join the PRC. The 103rd and 189th
+//        join U-ROK with jets on loan, unless losses brought them in before (185 and 186).
+//   #199 the PRC holds Sariwon (1500): the 176th and 19th join the PRC
+// Squadrons stay once they're in. No area priorities here, so no squadron schedule moves.
+//////////////////////////////////////////////////////////////////////////////
+#IF_NOT_EVENT_PLAYED 198
+	#IF_CONTROLLED 5 AND 2122
+		#ACTIVATE_UNITS 1643 1635
+		#DO_EVENT 198
+		#DO_MONOLOG Pyongyang lost: PRC squadrons 55 and 15 join
+		#IF_NOT_EVENT_PLAYED 185
+			#ACTIVATE_UNITS 1657
+			#DO_EVENT 185
+			#DO_MONOLOG Pyongyang lost: squadron 103 joins U-ROK with F-16C jets on loan from the US
+		#ENDIF
+		#IF_NOT_EVENT_PLAYED 186
+			#ACTIVATE_UNITS 1659
+			#DO_EVENT 186
+			#DO_MONOLOG Pyongyang lost: squadron 189 joins U-ROK with F-4EJ jets on loan from Japan
+		#ENDIF
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 199
+	#IF_CONTROLLED 5 AND 1500
+		#ACTIVATE_UNITS 1361 943
+		#DO_EVENT 199
+		#DO_MONOLOG Sariwon lost: PRC squadrons 176 and 19 join
+	#ENDIF
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
@@ -1100,6 +1418,10 @@
 //   main enemy, and that has to be the PRC.
 // - The vanguard's and the reserve's loads need 75%, the main forces' loads 50%.
 //////////////////////////////////////////////////////////////////////////////
+
+// The 2nd, 19th and 21st Mechanized attack the southern beach together from Sinchon at
+// +10 hours, and the 27th Infantry follows at +36 hours. Their hours are in Save4.cam, so they
+// need no event. Event 200, which used to bring in the 21st, is free.
 
 // Event #46 U-ROK's 51st Infantry (1 K200, 1 tank) comes in near Sariwon, with orders for
 // Pipa-got, once U-ROK holds Okang-ch'on (1406) and the PRC still holds Pipa-got (1410)
@@ -1431,50 +1753,738 @@
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
-// Events #69 to #72 U-ROK's deep reserves. Each comes in once.
-//   #69 Pyongyang (2122) lost: the last Seoul reserves block the road at Sariwon
-//   #70 Pyongyang lost: brigades from Daegu, Busan and the other southern cities
-//       drive north to hold Kaesong and the roads around it
-//   #71 Sariwon (1500) or Kaesong (1488) lost, so Seoul is threatened: the 11th
-//       Mechanized Division comes from Busan and Ulsan to hold the roads into Seoul
-//   #72 from day 8, U-ROK holds Seoul (3228) and has cleared the landing (Kwail 2094 and
-//       Ryonngnam Port 2060): the 20th and 26th Mechanized Divisions come from Daegu,
-//       Daejeon and Gwangju for a counterattack, and the 11th too if it hasn't yet
+// GROUND RESERVES AND WHO ATTACKS (events 69 to 72, 141 to 160, 162 to 176 and 201 to 229)
+// Each wave comes in once. #IF_FORCE_RATIO GND 5 2 gives the PRC's share of both sides' active
+// ground vehicles, in percent, without air defense. BMS counts once an hour.
+// Most brigades here get their targets from the game. The PRC's 138th, 139th, 165th and
+// 166th Divisions, its 26th Group Army, its 55th Armored and a few guards have fixed orders.
+//
+// PRC, to Pyongyang:
+//   #201 26th at Chongju: the Ch'ongch'on crossed (events 231 to 250), from +30, or from +72 if
+//        the PRC only holds Chongju
+//   #202 54th at Kusong: Sunan (1400) taken, from +72, or from +96 anyway
+// PRC, the drive to Seoul, once it holds Pyongyang (2122):
+//   #164 20th at Sunan: Pyongyang and Sunan taken
+//   #165 12th south of Pyongyang: Hwangju (1454) taken too, or 24 hours after Pyongyang fell
+//   #166 1st at Hwangju: Sariwon (1500) taken too, or 48 hours after Pyongyang fell
+//   #163 27th at Chongju: Sariwon taken, or 48 hours after Pyongyang fell
+//   The 12th and 1st stay out while the PRC has more than 62%.
+// The PRC keeps the initiative, with no time limit, until its drive falters (below).
+//
+// U-ROK, for defense:
+//   #69 and #70 Seoul reserves and southern brigades: the PRC holds Sariwon or Kaesong (1488)
+//   #71 and #72 11th, 20th and 26th Mechanized: the PRC holds Pyongyang, Sariwon or Kaesong
+//
+// THE CLOCK. Every 12 hours from +60 to +324 (events 174 to 176, then 141 to 160), event 162
+// marks a check. Three counters run on it, one event further at each check:
+//   203 to 207  the PRC holds Pyongyang. 205 means 24 hours or more, 207 48 or more.
+//   208 to 216  the same, and U-ROK has held Kaesong and Seoul throughout. 216 means 96 or more.
+//   219 to 228  since the U-ROK counteroffensive started. 220 is 24 hours, 224 72 and 228 120.
+//
+// #217 THE U-ROK COUNTEROFFENSIVE starts at a check, and only once, if U-ROK holds Seoul (3228) and
+//   Pyongyang is lost, and the PRC is beaten: 50% or less, 24 hours or more after it fell
+//     (48 if the 12th Group Army hasn't joined)
+//   Pyongyang is lost, and the PRC is stalled: 55% or less, and U-ROK has held Kaesong for 96 hours
+//   Pyongyang was never lost, or is back (event 218): 45% or less from +120, 50% or less from +168
+// If none of these happens, there is no counteroffensive.
+//
+// Then the two sides take turns. #172 means it's U-ROK's turn:
+//   U-ROK 72 hours: #168 81st to 84th Divisions at once, #170 85th and 86th after 24 hours
+//   PRC   48 hours: #167 31st, and #163 27th if it isn't in yet, both at Chongju (1374)
+//   U-ROK to the end: #171 87th and 88th
+//   Event 229 holds back PRC armies that aren't in yet during U-ROK's first turn.
+//   #173 the PRC's 47th comes in at Dandong to defend the Yalu, when U-ROK takes Chongju or Kusong
+// The 81st to 88th are in Save4.cam twice, and only one copy of each ever comes in. If U-ROK holds
+// Chunghwa (1446), Hwangju and Sariwon, they arrive there (campaign ids 8600 to 8719), close enough
+// to reach the Yalu. If not, they arrive around Kaesong (8448 to 8567). Event 169 records a wave
+// that arrived in the north.
 //////////////////////////////////////////////////////////////////////////////
+
+// Event #69 and #70 Seoul is threatened
 #IF_NOT_EVENT_PLAYED 69
-	#IF_CONTROLLED 5 AND 2122
+	#IF_CONTROLLED 5 OR 1500 1488
 		#ACTIVATE_UNITS 2125 2133 2139 2303 2313
 		#DO_EVENT 69
-		#DO_MONOLOG Pyongyang lost: U-ROK reserves from Seoul block the road at Sariwon
+		#DO_MONOLOG Seoul is threatened: the last Seoul reserves block the road behind Sariwon
 	#ENDIF
 #ENDIF
-
 #IF_NOT_EVENT_PLAYED 70
-	#IF_CONTROLLED 5 AND 2122
+	#IF_CONTROLLED 5 OR 1500 1488
 		#ACTIVATE_UNITS 2739 2727 2729 2733 2723 2725 2735 2741
 		#DO_EVENT 70
-		#DO_MONOLOG U-ROK reserves leave Daegu, Busan and the south for Kaesong
+		#DO_MONOLOG Seoul is threatened: the southern U-ROK brigades move up from the Seoul area
 	#ENDIF
 #ENDIF
 
-#IF_NOT_EVENT_PLAYED 71
-	#IF_CONTROLLED 5 OR 1500 1488
-		#ACTIVATE_UNITS 8191 8195 8199 8203 8237
-		#DO_EVENT 71
-		#DO_MONOLOG Seoul is threatened: the 11th Mechanized Division leaves Busan and Ulsan
+// Has the PRC crossed the Ch'ongch'on? Events 231 to 246 are checks every 3 hours from +24 to
+// +69 hours. A check counts if the PRC holds Chongju (1374) and any one of Anju (1386), Sinanju
+// (1388), Mundok (1392) or Sin-ni (1390). Event 247 means a check is due, 248 and 249 that one
+// or two in a row have counted, and 250 that three have: the crossing is complete, at +30 hours
+// at the earliest. A check that doesn't count starts the row again. Only the PRC's 26th Group
+// Army uses this. U-ROK's reserves don't.
+#IF_NOT_EVENT_PLAYED 201
+	#IF_NOT_EVENT_PLAYED 231
+		#IF_REINFORCEMENT 5 >= 24
+			#DO_EVENT 231
+			#DO_EVENT 247
+		#ENDIF
 	#ENDIF
-#ENDIF
-
-#IF_NOT_EVENT_PLAYED 72
-	#IF_CAMPAIGN_DAY >= 8
-		#IF_CONTROLLED 2 AND 3228 2094 2060
-			#ACTIVATE_UNITS 8207 8211 8215 8219 8222 8226 8230 8234
-			#DO_EVENT 72
-			#DO_MONOLOG U-ROK's 20th and 26th Mechanized Divisions move up for a counterattack
-			#IF_NOT_EVENT_PLAYED 71
-				#ACTIVATE_UNITS 8191 8195 8199 8203 8237
-				#DO_EVENT 71
+	#IF_NOT_EVENT_PLAYED 232
+		#IF_REINFORCEMENT 5 >= 27
+			#DO_EVENT 232
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 233
+		#IF_REINFORCEMENT 5 >= 30
+			#DO_EVENT 233
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 234
+		#IF_REINFORCEMENT 5 >= 33
+			#DO_EVENT 234
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 235
+		#IF_REINFORCEMENT 5 >= 36
+			#DO_EVENT 235
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 236
+		#IF_REINFORCEMENT 5 >= 39
+			#DO_EVENT 236
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 237
+		#IF_REINFORCEMENT 5 >= 42
+			#DO_EVENT 237
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 238
+		#IF_REINFORCEMENT 5 >= 45
+			#DO_EVENT 238
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 239
+		#IF_REINFORCEMENT 5 >= 48
+			#DO_EVENT 239
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 240
+		#IF_REINFORCEMENT 5 >= 51
+			#DO_EVENT 240
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 241
+		#IF_REINFORCEMENT 5 >= 54
+			#DO_EVENT 241
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 242
+		#IF_REINFORCEMENT 5 >= 57
+			#DO_EVENT 242
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 243
+		#IF_REINFORCEMENT 5 >= 60
+			#DO_EVENT 243
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 244
+		#IF_REINFORCEMENT 5 >= 63
+			#DO_EVENT 244
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 245
+		#IF_REINFORCEMENT 5 >= 66
+			#DO_EVENT 245
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_NOT_EVENT_PLAYED 246
+		#IF_REINFORCEMENT 5 >= 69
+			#DO_EVENT 246
+			#DO_EVENT 247
+		#ENDIF
+	#ENDIF
+	#IF_EVENT_PLAYED 247
+		#RESET_EVENT 247
+		#IF_CONTROLLED 5 AND 1374
+			#IF_CONTROLLED 5 OR 1386 1388 1392 1390
+				#IF_EVENT_PLAYED 249
+					#DO_EVENT 250
+				#ELSE
+					#IF_EVENT_PLAYED 248
+						#DO_EVENT 249
+					#ELSE
+						#DO_EVENT 248
+					#ENDIF
+				#ENDIF
+			#ELSE
+				#RESET_EVENT 248
+				#RESET_EVENT 249
 			#ENDIF
+		#ELSE
+			#RESET_EVENT 248
+			#RESET_EVENT 249
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #201 the 26th Group Army, once the crossing is complete, or from +72 hours if the PRC
+// holds Chongju
+#IF_NOT_EVENT_PLAYED 201
+	#IF_EVENT_PLAYED 250
+		#ACTIVATE_UNITS 8121 8126 8131 8136 8141 8146 8151
+		#DO_EVENT 201
+		#DO_MONOLOG PRC reinforcements: the 26th Group Army follows across the Ch'ongch'on
+	#ELSE
+		#IF_REINFORCEMENT 5 >= 72
+			#IF_CONTROLLED 5 AND 1374
+				#ACTIVATE_UNITS 8121 8126 8131 8136 8141 8146 8151
+				#DO_EVENT 201
+				#DO_MONOLOG PRC reinforcements: the 26th Group Army follows across the Ch'ongch'on
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #202
+#IF_NOT_EVENT_PLAYED 202
+	#IF_REINFORCEMENT 5 >= 72
+		#IF_CONTROLLED 5 AND 1400 1834
+			#ACTIVATE_UNITS 8156 8161 8166 8171 8176 8181 8186
+			#DO_EVENT 202
+			#DO_MONOLOG PRC reinforcements: the 54th Group Army attacks Pyongyang
+		#ELSE
+			#IF_REINFORCEMENT 5 >= 96
+				#IF_CONTROLLED 5 AND 1834
+					#ACTIVATE_UNITS 8156 8161 8166 8171 8176 8181 8186
+					#DO_EVENT 202
+					#DO_MONOLOG PRC reinforcements: the 54th Group Army attacks Pyongyang
+				#ENDIF
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #164 the 20th Group Army, once Pyongyang is taken
+#IF_NOT_EVENT_PLAYED 164
+	#IF_CONTROLLED 5 AND 2122 1400
+		#ACTIVATE_UNITS 8273 8278 8283 8288 8293 8298 8303
+		#DO_EVENT 164
+		#DO_MONOLOG PRC reinforcements: the 20th Group Army attacks toward Sariwon
+	#ENDIF
+#ENDIF
+
+// Event #165 the 12th Group Army, once Hwangju is taken too, or 24 hours after Pyongyang fell
+#IF_NOT_EVENT_PLAYED 165
+	#IF_EVENT_PLAYED 164
+		#IF_NOT_EVENT_PLAYED 229
+		#IF_FORCE_RATIO GND 5 2 <= 62
+			#IF_CONTROLLED 5 AND 2122 1446
+				#IF_CONTROLLED 5 AND 1454
+					#DO_EVENT 165
+				#ENDIF
+				#IF_EVENT_PLAYED 205
+					#DO_EVENT 165
+				#ENDIF
+				#IF_EVENT_PLAYED 165
+					#ACTIVATE_UNITS 8308 8313 8318 8323 8328 8333 8338
+					#DO_MONOLOG PRC reinforcements: the 12th Group Army joins the drive to Seoul
+				#ENDIF
+			#ENDIF
+		#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #166 the 1st Group Army, once Sariwon is taken too, or 48 hours after Pyongyang fell
+#IF_NOT_EVENT_PLAYED 166
+	#IF_EVENT_PLAYED 164
+		#IF_NOT_EVENT_PLAYED 229
+		#IF_FORCE_RATIO GND 5 2 <= 62
+			#IF_CONTROLLED 5 AND 2122 1454
+				#IF_CONTROLLED 5 AND 1500
+					#DO_EVENT 166
+				#ENDIF
+				#IF_EVENT_PLAYED 207
+					#DO_EVENT 166
+				#ENDIF
+				#IF_EVENT_PLAYED 166
+					#ACTIVATE_UNITS 8343 8348 8353 8358 8363 8368 8373
+					#DO_MONOLOG PRC reinforcements: the 1st Group Army joins the drive to Seoul
+				#ENDIF
+			#ENDIF
+		#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #163 the 27th Group Army, once Sariwon is taken, 48 hours after Pyongyang fell, or on the PRC's turn
+#IF_NOT_EVENT_PLAYED 163
+	#IF_NOT_EVENT_PLAYED 229
+	#IF_CONTROLLED 5 AND 1374
+		#IF_CONTROLLED 5 AND 2122 1500
+			#DO_EVENT 163
+		#ENDIF
+		#IF_EVENT_PLAYED 207
+			#DO_EVENT 163
+		#ENDIF
+		#IF_EVENT_PLAYED 224
+			#DO_EVENT 163
+		#ENDIF
+		#IF_EVENT_PLAYED 163
+			#ACTIVATE_UNITS 8238 8243 8248 8253 8258 8263 8268
+			#DO_MONOLOG PRC reinforcements: the 27th Group Army arrives around Chongju
+		#ENDIF
+	#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #167 the 31st Group Army, on the PRC's turn
+#IF_NOT_EVENT_PLAYED 167
+	#IF_EVENT_PLAYED 224
+		#IF_CONTROLLED 5 AND 1374
+			#ACTIVATE_UNITS 8378 8383 8388 8393 8398 8403 8408
+			#DO_EVENT 167
+			#DO_MONOLOG PRC reinforcements: the 31st Group Army arrives around Chongju
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #173 the 47th Group Army, when the counteroffensive nears the Yalu
+#IF_NOT_EVENT_PLAYED 173
+	#IF_EVENT_PLAYED 217
+		#IF_CONTROLLED 2 OR 1374 1834
+			#IF_CONTROLLED 5 AND 1210
+				#ACTIVATE_UNITS 8413 8418 8423 8428 8433 8438 8443
+				#DO_EVENT 173
+				#DO_MONOLOG PRC reinforcements: the 47th Group Army defends the Yalu at Dandong
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// The clock: a check every 12 hours from +60 to +324
+#IF_NOT_EVENT_PLAYED 174
+	#IF_REINFORCEMENT 5 >= 60
+		#DO_EVENT 174
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 175
+	#IF_REINFORCEMENT 5 >= 72
+		#DO_EVENT 175
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 176
+	#IF_REINFORCEMENT 5 >= 84
+		#DO_EVENT 176
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 141
+	#IF_REINFORCEMENT 5 >= 96
+		#DO_EVENT 141
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 142
+	#IF_REINFORCEMENT 5 >= 108
+		#DO_EVENT 142
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 143
+	#IF_REINFORCEMENT 5 >= 120
+		#DO_EVENT 143
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 144
+	#IF_REINFORCEMENT 5 >= 132
+		#DO_EVENT 144
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 145
+	#IF_REINFORCEMENT 5 >= 144
+		#DO_EVENT 145
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 146
+	#IF_REINFORCEMENT 5 >= 156
+		#DO_EVENT 146
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 147
+	#IF_REINFORCEMENT 5 >= 168
+		#DO_EVENT 147
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 148
+	#IF_REINFORCEMENT 5 >= 180
+		#DO_EVENT 148
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 149
+	#IF_REINFORCEMENT 5 >= 192
+		#DO_EVENT 149
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 150
+	#IF_REINFORCEMENT 5 >= 204
+		#DO_EVENT 150
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 151
+	#IF_REINFORCEMENT 5 >= 216
+		#DO_EVENT 151
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 152
+	#IF_REINFORCEMENT 5 >= 228
+		#DO_EVENT 152
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 153
+	#IF_REINFORCEMENT 5 >= 240
+		#DO_EVENT 153
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 154
+	#IF_REINFORCEMENT 5 >= 252
+		#DO_EVENT 154
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 155
+	#IF_REINFORCEMENT 5 >= 264
+		#DO_EVENT 155
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 156
+	#IF_REINFORCEMENT 5 >= 276
+		#DO_EVENT 156
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 157
+	#IF_REINFORCEMENT 5 >= 288
+		#DO_EVENT 157
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 158
+	#IF_REINFORCEMENT 5 >= 300
+		#DO_EVENT 158
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 159
+	#IF_REINFORCEMENT 5 >= 312
+		#DO_EVENT 159
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+#IF_NOT_EVENT_PLAYED 160
+	#IF_REINFORCEMENT 5 >= 324
+		#DO_EVENT 160
+		#DO_EVENT 162
+	#ENDIF
+#ENDIF
+
+#IF_EVENT_PLAYED 162
+	// Since Pyongyang fell (203 to 207)
+	#IF_CONTROLLED 5 AND 2122
+		#IF_EVENT_PLAYED 206
+			#DO_EVENT 207
+		#ENDIF
+		#IF_EVENT_PLAYED 205
+			#DO_EVENT 206
+		#ENDIF
+		#IF_EVENT_PLAYED 204
+			#DO_EVENT 205
+		#ENDIF
+		#IF_EVENT_PLAYED 203
+			#DO_EVENT 204
+		#ENDIF
+		#DO_EVENT 203
+	#ELSE
+		#RESET_EVENT 203
+		#RESET_EVENT 204
+		#RESET_EVENT 205
+		#RESET_EVENT 206
+		#RESET_EVENT 207
+	#ENDIF
+	// Since then, with Kaesong and Seoul held by U-ROK (208 to 216)
+	#IF_CONTROLLED 5 AND 2122
+		#IF_CONTROLLED 2 AND 1488 3228
+			#IF_EVENT_PLAYED 215
+				#DO_EVENT 216
+			#ENDIF
+			#IF_EVENT_PLAYED 214
+				#DO_EVENT 215
+			#ENDIF
+			#IF_EVENT_PLAYED 213
+				#DO_EVENT 214
+			#ENDIF
+			#IF_EVENT_PLAYED 212
+				#DO_EVENT 213
+			#ENDIF
+			#IF_EVENT_PLAYED 211
+				#DO_EVENT 212
+			#ENDIF
+			#IF_EVENT_PLAYED 210
+				#DO_EVENT 211
+			#ENDIF
+			#IF_EVENT_PLAYED 209
+				#DO_EVENT 210
+			#ENDIF
+			#IF_EVENT_PLAYED 208
+				#DO_EVENT 209
+			#ENDIF
+			#DO_EVENT 208
+		#ELSE
+			#RESET_EVENT 208
+			#RESET_EVENT 209
+			#RESET_EVENT 210
+			#RESET_EVENT 211
+			#RESET_EVENT 212
+			#RESET_EVENT 213
+			#RESET_EVENT 214
+			#RESET_EVENT 215
+			#RESET_EVENT 216
+		#ENDIF
+	#ELSE
+		#RESET_EVENT 208
+		#RESET_EVENT 209
+		#RESET_EVENT 210
+		#RESET_EVENT 211
+		#RESET_EVENT 212
+		#RESET_EVENT 213
+		#RESET_EVENT 214
+		#RESET_EVENT 215
+		#RESET_EVENT 216
+	#ENDIF
+	// Since the counteroffensive started (219 to 228). This comes before the start below, so that
+	// the first check after it counts as 12 hours.
+	#IF_EVENT_PLAYED 217
+		#IF_EVENT_PLAYED 227
+			#DO_EVENT 228
+		#ENDIF
+		#IF_EVENT_PLAYED 226
+			#DO_EVENT 227
+		#ENDIF
+		#IF_EVENT_PLAYED 225
+			#DO_EVENT 226
+		#ENDIF
+		#IF_EVENT_PLAYED 224
+			#DO_EVENT 225
+		#ENDIF
+		#IF_EVENT_PLAYED 223
+			#DO_EVENT 224
+		#ENDIF
+		#IF_EVENT_PLAYED 222
+			#DO_EVENT 223
+		#ENDIF
+		#IF_EVENT_PLAYED 221
+			#DO_EVENT 222
+		#ENDIF
+		#IF_EVENT_PLAYED 220
+			#DO_EVENT 221
+		#ENDIF
+		#IF_EVENT_PLAYED 219
+			#DO_EVENT 220
+		#ENDIF
+		#DO_EVENT 219
+	#ENDIF
+	// Event #217 does the counteroffensive start?
+	#IF_NOT_EVENT_PLAYED 217
+		#IF_CONTROLLED 2 AND 3228
+			#IF_CONTROLLED 5 AND 2122
+				#IF_EVENT_PLAYED 205
+					#IF_FORCE_RATIO GND 5 2 <= 50
+						#IF_EVENT_PLAYED 165
+						#IF_NOT_EVENT_PLAYED 217
+							#DO_EVENT 217
+							#DO_EVENT 229
+							#DO_MONOLOG U-ROK counteroffensive starts: the PRC drive to Seoul is beaten
+						#ENDIF
+						#ENDIF
+						#IF_EVENT_PLAYED 207
+						#IF_NOT_EVENT_PLAYED 217
+							#DO_EVENT 217
+							#DO_EVENT 229
+							#DO_MONOLOG U-ROK counteroffensive starts: the PRC drive to Seoul is beaten
+						#ENDIF
+						#ENDIF
+					#ENDIF
+				#ENDIF
+				#IF_EVENT_PLAYED 216
+					#IF_FORCE_RATIO GND 5 2 <= 55
+						#IF_NOT_EVENT_PLAYED 217
+							#DO_EVENT 217
+							#DO_EVENT 229
+							#DO_MONOLOG U-ROK counteroffensive starts: the PRC drive to Seoul has stalled
+						#ENDIF
+					#ENDIF
+				#ENDIF
+			#ENDIF
+			#IF_CONTROLLED 2 AND 2122
+				#IF_REINFORCEMENT 5 >= 120
+					#IF_FORCE_RATIO GND 5 2 <= 45
+						#IF_NOT_EVENT_PLAYED 217
+							#DO_EVENT 217
+							#DO_EVENT 229
+							#DO_EVENT 218
+							#DO_MONOLOG U-ROK counteroffensive starts: the PRC is beaten before Pyongyang
+						#ENDIF
+					#ENDIF
+				#ENDIF
+				#IF_REINFORCEMENT 5 >= 168
+					#IF_FORCE_RATIO GND 5 2 <= 50
+						#IF_NOT_EVENT_PLAYED 217
+							#DO_EVENT 217
+							#DO_EVENT 229
+							#DO_EVENT 218
+							#DO_MONOLOG U-ROK counteroffensive starts: the PRC has stalled before Pyongyang
+						#ENDIF
+					#ENDIF
+				#ENDIF
+			#ENDIF
+		#ENDIF
+	#ENDIF
+	#RESET_EVENT 162
+#ENDIF
+
+// Event #172 whose turn it is, once the counteroffensive has started
+#IF_EVENT_PLAYED 217
+	#IF_EVENT_PLAYED 228
+		#IF_NOT_EVENT_PLAYED 172
+			#DO_EVENT 172
+			#DO_MONOLOG U-ROK attacks again
+		#ENDIF
+	#ELSE
+		#IF_EVENT_PLAYED 224
+			#IF_EVENT_PLAYED 172
+				#RESET_EVENT 172
+				#RESET_EVENT 229
+				#DO_MONOLOG The PRC strikes back
+			#ENDIF
+		#ELSE
+			#IF_NOT_EVENT_PLAYED 172
+				#DO_EVENT 172
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// The U-ROK waves. Each one waits until U-ROK holds the ground where it arrives.
+// Event #168 the 81st to 84th Divisions, as the counteroffensive starts
+#IF_NOT_EVENT_PLAYED 168
+	#IF_EVENT_PLAYED 217
+		#IF_CONTROLLED 2 AND 1446 1454 1500
+			#ACTIVATE_UNITS 8600 8604 8608 8612 8615 8619 8623 8627
+			#ACTIVATE_UNITS 8630 8634 8638 8642 8645 8649 8653 8657
+			#DO_EVENT 168
+			#DO_EVENT 169
+			#DO_MONOLOG U-ROK counteroffensive: the 81st to 84th Divisions arrive south of Pyongyang
+		#ELSE
+			#IF_CONTROLLED 2 AND 3228
+				#ACTIVATE_UNITS 8448 8452 8456 8460 8463 8467 8471 8475
+				#ACTIVATE_UNITS 8478 8482 8486 8490 8493 8497 8501 8505
+				#DO_EVENT 168
+				#DO_MONOLOG U-ROK counteroffensive: the 81st to 84th Divisions arrive around Kaesong
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #170 the 85th and 86th, 24 hours later
+#IF_NOT_EVENT_PLAYED 170
+	#IF_EVENT_PLAYED 220
+		#IF_CONTROLLED 2 AND 1446 1454 1500
+			#ACTIVATE_UNITS 8660 8664 8668 8672 8675 8679 8683 8687
+			#DO_EVENT 170
+			#DO_EVENT 169
+			#DO_MONOLOG U-ROK counteroffensive: the 85th and 86th Divisions arrive south of Pyongyang
+		#ELSE
+			#IF_CONTROLLED 2 AND 3228 1488
+				#ACTIVATE_UNITS 8508 8512 8516 8520 8523 8527 8531 8535
+				#DO_EVENT 170
+				#DO_MONOLOG U-ROK counteroffensive: the 85th and 86th Divisions arrive around Kaesong
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Event #171 the 87th and 88th, on U-ROK's second turn
+#IF_NOT_EVENT_PLAYED 171
+	#IF_EVENT_PLAYED 228
+		#IF_CONTROLLED 2 AND 1446 1454 1500
+			#ACTIVATE_UNITS 8690 8694 8698 8702 8705 8709 8713 8717
+			#DO_EVENT 171
+			#DO_EVENT 169
+			#DO_MONOLOG U-ROK counteroffensive: the 87th and 88th Divisions arrive south of Pyongyang
+		#ELSE
+			#IF_CONTROLLED 2 AND 3228 1488
+				#ACTIVATE_UNITS 8538 8542 8546 8550 8553 8557 8561 8565
+				#DO_EVENT 171
+				#DO_MONOLOG U-ROK counteroffensive: the 87th and 88th Divisions arrive around Kaesong
+			#ENDIF
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Events #71 and #72 the 11th, 20th and 26th Mechanized Divisions, for defense
+#IF_NOT_EVENT_PLAYED 71
+	#IF_CONTROLLED 5 OR 2122 1500 1488
+		#IF_CONTROLLED 2 AND 3228
+			#ACTIVATE_UNITS 8191 8195 8199 8203 8237
+			#ACTIVATE_UNITS 8207 8211 8215 8219 8222 8226 8230 8234
+			#DO_EVENT 71
+			#DO_EVENT 72
+			#DO_MONOLOG U-ROK defense: the 11th, 20th and 26th Mechanized Divisions move up
+		#ENDIF
+	#ENDIF
+#ENDIF
+
+// Who attacks. BMS resets the initiative every hour, so this repeats. From +90 hours, the PRC has
+// it, except on U-ROK's turns (event 172). Teams 6 and 7 (the landing fleets) must stay at 0 in
+// Save4.cam: with more, they declare offensives of their own, and U-ROK never attacks.
+#IF_EVENT_PLAYED 172
+	#IF_INITIATIVE 2 <= 65
+		#SHIFT_INITIATIVE 5 2 10
+	#ENDIF
+#ELSE
+	#IF_REINFORCEMENT 5 >= 90
+		#IF_INITIATIVE 5 <= 65
+			#SHIFT_INITIATIVE 2 5 10
 		#ENDIF
 	#ENDIF
 #ENDIF
@@ -1502,24 +2512,24 @@
 #ENDIF
 
 //////////////////////////////////////////////////////////////////////////////
-// The 20 days are up: #14 loss, #17 win or #15 stalemate, decided on day 21
+// The 14 days are up: #14 loss, #17 win or #15 stalemate, decided on day 15
 //////////////////////////////////////////////////////////////////////////////
 #IF_NOT_EVENT_PLAYED 14
 	#IF_NOT_EVENT_PLAYED 17
-		#IF_CAMPAIGN_DAY >= 21
+		#IF_CAMPAIGN_DAY >= 15
 			#IF_CONTROLLED 5 OR 2122 3228
 				#DO_EVENT 14
 				#END_GAME 14
-				#DO_MONOLOG 20 days are up, a city is lost -> END GAME
+				#DO_MONOLOG 14 days are up, a city is lost -> END GAME
 			#ELSE
 				#IF_CONTROLLED 2 AND 2122 3228 2094 2060
 					#DO_EVENT 17
 					#END_GAME 17
-					#DO_MONOLOG 20 days are up, cities held and landing cleared -> END GAME
+					#DO_MONOLOG 14 days are up, cities held and landing cleared -> END GAME
 				#ELSE
 					#DO_EVENT 15
 					#END_GAME 15
-					#DO_MONOLOG 20 days are up, the landing is still there -> END GAME
+					#DO_MONOLOG 14 days are up, the landing is still there -> END GAME
 				#ENDIF
 			#ENDIF
 		#ENDIF
