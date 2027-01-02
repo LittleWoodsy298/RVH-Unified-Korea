@@ -1190,11 +1190,11 @@ auxaero {
     num_pod_hardpoints: 0
     hardpoint_grp: "0"
     hardpoint_grp: "generic-aim"
-    hardpoint_grp: "nopylon-left"
-    hardpoint_grp: "nopylon-left"
-    hardpoint_grp: "nopylon-left"
-    hardpoint_grp: "nopylon-right"
-    hardpoint_grp: "nopylon-right"
+    hardpoint_grp: "f5e-pylon-left"
+    hardpoint_grp: "f5e-pylon-left"
+    hardpoint_grp: "f5e-pylon-left"
+    hardpoint_grp: "f5e-pylon-right"
+    hardpoint_grp: "f5e-pylon-right"
     hardpoint_grp: "generic-aim"
     hardpoint_grp: "0"
     hardpoint_grp: "0"
@@ -1960,9 +1960,9 @@ auxaero {
     rkt_popup_alt_ft: 0
   } 
   bomb_bays {
-    assign_bays: false
+    assign_bays: true
     assign_cur_weap_to_bay {
-      values: [-1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1]
+      values: [-1, 1, 2, 2, 2, 2, 2, 1, -1, -1, -1, -1]
     } 
     max_bay_angle_deg {
       values: [90, 90, 90, 90, 90]

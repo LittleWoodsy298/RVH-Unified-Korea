@@ -3671,7 +3671,7 @@
         <MaxSpeed>1070</MaxSpeed>
         <RadarIdx>24</RadarIdx>
         <NumberOfCrew>1</NumberOfCrew>
-        <RackFlags>108</RackFlags>
+        <RackFlags>124</RackFlags>
         <VisibleFlags>254</VisibleFlags>
         <CallsignIdx>51</CallsignIdx>
         <CallsignSlots>10</CallsignSlots>

@@ -14,18 +14,18 @@ AFGearUp                              -2.01136  0.982895 -1.079838    28  117   
 AFGearDown                            -2.01136  0.982895 -1.079838    28  118   2 
 AFAlternateGear                       -1.85000  1.140000 -1.285000    24  321   1 
 AFAlternateGearReset                  -1.85000  1.140000 -1.285000    24  314   2 
-SimReticleSwitchDown                  -2.15489  0.135526 -0.638097    16  125   2 w
-SimReticleSwitchUp                    -2.15489  0.135526 -0.638097    16  125   1 w
-SimSymWheelDn                         -2.15965  0.022368 -0.639642    16  116   2 w
-SimSymWheelUp                         -2.15965  0.022368 -0.639642    16  116   1 w
-SimRetDn                              -2.17063 -0.125000 -0.605855    16  116   2 w
-SimRetUp                              -2.17063 -0.125000 -0.605855    16  116   1 w
-SimInstrumentLightCCW                 -2.08302  0.164474 -0.794597    16  115   2 w
-SimInstrumentLightCW                  -2.08302  0.164474 -0.794597    16  115   1 w
-SimICPNav                             -2.18777  0.198684 -0.650164    14  122   1 
-SimICPAA                              -2.19875  0.190789 -0.616377    14  122   1 
-SimICPAA                              -2.20404  0.109211 -0.600108    14  122   1 
-SimICPAG                              -2.18777  0.069737 -0.650164    14  122   1 
+SimReticleSwitchDown                  -1.85730  0.135526 -0.469905    16  125   2 w
+SimReticleSwitchUp                    -1.85730  0.135526 -0.469905    16  125   1 w
+SimSymWheelDn                         -1.86206  0.022368 -0.471450    16  116   2 w
+SimSymWheelUp                         -1.86206  0.022368 -0.471450    16  116   1 w
+SimRetDn                              -1.87304 -0.125000 -0.437662    16  116   2 w
+SimRetUp                              -1.87304 -0.125000 -0.437662    16  116   1 w
+SimInstrumentLightCCW                 -1.78542  0.164474 -0.626405    16  115   2 w
+SimInstrumentLightCW                  -1.78542  0.164474 -0.626405    16  115   1 w
+SimICPNav                             -1.89018  0.198684 -0.481972    14  122   1 
+SimICPAA                              -1.90116  0.190789 -0.448184    14  122   1 
+SimICPAA                              -1.90645  0.109211 -0.431916    14  122   1 
+SimICPAG                              -1.89018  0.069737 -0.481972    14  122   1 
 SimHUDBrightnessDown                  -2.13020  0.150000 -0.869420    15  116   2 w
 SimHUDBrightnessUp                    -2.13020  0.150000 -0.869420    15  116   1 w
 SimCBEOSB_GAINDOWN_L                  -2.00598  0.135000 -1.251745    15  116   2 w
@@ -56,9 +56,11 @@ BombIntervalIncrement                 -2.04444  0.959211 -1.363135    14  122   
 BombIntervalDecrement                 -2.04444  0.959211 -1.363135    14  122   2 
 SimMasterArmDown                      -2.02117  0.750000 -1.308536    20  311   2 
 SimMasterArmUp                        -2.02117  0.750000 -1.308536    20  311   1 
-SimICPAG                              -2.07209  0.609211 -1.278040    14  122   1 
-SimICPNav                             -2.07615  0.543421 -1.265526    14  122   1 
-SimICPAG                              -2.07209  0.467105 -1.278040    14  122   1 
+SimICPAG                              -2.02280  0.542105 -1.303530    20  122   1 
+SimICPAA                              -2.02280  0.542105 -1.303530    20  122   2 
+SimICPAG                              -2.05796  0.598684 -1.276217    20  122   1 
+SimICPNav                             -2.06365  0.543421 -1.258697    20  122   1 
+SimICPAA                              -2.05796  0.482895 -1.276217    20  122   1 
 BombRippleIncrement                   -2.05989  0.618421 -1.315582    14  122   1 
 BombRippleDecrement                   -2.05989  0.618421 -1.315582    14  122   2 
 SimLeftHptOff                         -1.99722  0.925000 -1.430802    18  311   2 
@@ -75,7 +77,8 @@ SimRightHptOff                        -1.99722  0.594737 -1.430802    18  311   
 SimRightHptOn                         -1.99722  0.594737 -1.430802    18  311   1 
 SimRightHptOff                        -1.99722  0.527632 -1.430802    18  311   2 
 SimRightHptOn                         -1.99722  0.527632 -1.430802    18  311   1 
-SimEmergencyJettison                  -2.04194  0.334211 -1.293149    24  123   1 
+SimEmergencyJettison                  -2.04194  0.334211 -1.293149    40  123   1 p
+SimGndJettOn                          -2.04194  0.334211 -1.293149    40  311   2 
 SimStepMissileVolumeDown              -1.98051  1.013158 -1.433675    20  116   2 w
 SimStepMissileVolumeUp                -1.98051  1.013158 -1.433675    20  116   1 w
 SimLandingLightDec                    -1.95656  1.052632 -1.555941    18  311   2 

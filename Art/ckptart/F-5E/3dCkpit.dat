@@ -70,14 +70,22 @@ movementlimit_aft        0.3;
 
 // canopy bow mirrors
 mirrors distance_ft: 1.50 tilt_deg: -1.0 texture_size: 600 draw_ownship_geometry: true offset_ft { right: 0.0 up: 1.5 } fov_multiplier: 1.0
-// left mirror: one straight piece
+// left mirror: one curved piece
 mirror_group
-mirror_stencil center { forward: 0.0 right: 0.0000 up: 0.0000 } scale { wide: 0.0375 tall: 0.1860 } rotation_deg: 133.98 shape: STENCIL_SHAPE_SQUARE;
-mirror_group_end op { scale { wide: 1.0 tall: 1.0 } } op { rotate { yaw_deg: -13.0 } } op { translate { forward: 1.4640 left: 0.7862 down: 0.0810 } }
-// right mirror: one straight piece
+mirror_stencil center { forward: 0.0 right: 0.1084 up: 0.1679 } scale { wide: 0.0320 tall: 0.0515 } rotation_deg: 142.14 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 right: 0.0483 up: 0.0873 } scale { wide: 0.0410 tall: 0.0512 } rotation_deg: 145.92 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 left: 0.0059 up: 0.0033 } scale { wide: 0.0410 tall: 0.0511 } rotation_deg: 149.74 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 left: 0.0542 down: 0.0840 } scale { wide: 0.0410 tall: 0.0512 } rotation_deg: 153.56 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 left: 0.0967 down: 0.1746 } scale { wide: 0.0320 tall: 0.0515 } rotation_deg: 157.35 shape: STENCIL_SHAPE_SQUARE;
+mirror_group_end op { scale { wide: 1.0 tall: 1.0 } } op { rotate { yaw_deg: -13.0 } } op { translate { forward: 1.4054 left: 0.8075 down: 0.2535 } }
+// right mirror: one curved piece
 mirror_group
-mirror_stencil center { forward: 0.0 right: 0.0000 up: 0.0000 } scale { wide: 0.0375 tall: 0.1860 } rotation_deg: -133.98 shape: STENCIL_SHAPE_SQUARE;
-mirror_group_end op { scale { wide: 1.0 tall: 1.0 } } op { rotate { yaw_deg: 13.0 } } op { translate { forward: 1.4640 right: 0.7862 down: 0.0810 } }
+mirror_stencil center { forward: 0.0 left: 0.1084 up: 0.1679 } scale { wide: 0.0320 tall: 0.0515 } rotation_deg: -142.14 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 left: 0.0483 up: 0.0873 } scale { wide: 0.0410 tall: 0.0512 } rotation_deg: -145.92 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 right: 0.0059 up: 0.0033 } scale { wide: 0.0410 tall: 0.0511 } rotation_deg: -149.74 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 right: 0.0542 down: 0.0840 } scale { wide: 0.0410 tall: 0.0512 } rotation_deg: -153.56 shape: STENCIL_SHAPE_SQUARE;
+mirror_stencil center { forward: 0.0 right: 0.0967 down: 0.1746 } scale { wide: 0.0320 tall: 0.0515 } rotation_deg: -157.35 shape: STENCIL_SHAPE_SQUARE;
+mirror_group_end op { scale { wide: 1.0 tall: 1.0 } } op { rotate { yaw_deg: 13.0 } } op { translate { forward: 1.4054 right: 0.8075 down: 0.2535 } }
 
 
 6dof_ready 1;
