@@ -1,0 +1,11 @@
+{
+  "Materials": [
+    {
+      "Name": "F5E_Sight",
+      "Template": {
+        "File": "BML",
+        "Material": "BML-VCOCK_DISPLAYS_RAW"
+      }
+    }
+  ]
+}

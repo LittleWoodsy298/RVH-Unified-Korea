@@ -1,0 +1,5 @@
+Dimensions       = 2.431999 2.058553 2.208823 -0.120150 0.551316 0.831325 1.180547
+TextureSets      = 1
+Switches         = 255
+Dofs             = 255
+AddLOD           = Model_0.bml 600000

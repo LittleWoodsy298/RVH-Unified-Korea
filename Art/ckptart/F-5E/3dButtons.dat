@@ -1,0 +1,270 @@
+---- F-5E cockpit hotspots ----
+SimAltPressDec                        -2.10805  0.772368 -1.037927    16  116   2 w
+SimAltPressInc                        -2.10805  0.772368 -1.037927    16  116   1 w
+SimHsiHeadingDec                      -2.10587  0.506579 -1.031685    18  116   2 w
+SimHsiHeadingInc                      -2.10587  0.506579 -1.031685    18  116   1 w
+SimHsiCourseDec                       -2.10912  0.311842 -1.021674    18  116   2 w
+SimHsiCourseInc                       -2.10912  0.311842 -1.021674    18  116   1 w
+AFDragChute                           -2.14346  0.903947 -0.786566    26  313   1 
+SimHookDown                           -2.14766  0.828947 -0.967787    20  310   1 
+SimHookUp                             -2.14766  0.828947 -0.967787    20  310   2 
+AFEmergencyGearHandleUnlock           -2.06655  0.910526 -1.136508    15  322   1 
+SimSilenceHorn                        -2.06886  1.048684 -1.135875    15  314   1 
+AFGearUp                              -2.01136  0.982895 -1.079838    28  117   1 
+AFGearDown                            -2.01136  0.982895 -1.079838    28  118   2 
+AFAlternateGear                       -1.85000  1.140000 -1.285000    24  321   1 
+AFAlternateGearReset                  -1.85000  1.140000 -1.285000    24  314   2 
+SimReticleSwitchDown                  -2.15489  0.135526 -0.638097    16  125   2 w
+SimReticleSwitchUp                    -2.15489  0.135526 -0.638097    16  125   1 w
+SimSymWheelDn                         -2.15965  0.022368 -0.639642    16  116   2 w
+SimSymWheelUp                         -2.15965  0.022368 -0.639642    16  116   1 w
+SimRetDn                              -2.17063 -0.125000 -0.605855    16  116   2 w
+SimRetUp                              -2.17063 -0.125000 -0.605855    16  116   1 w
+SimInstrumentLightCCW                 -2.08302  0.164474 -0.794597    16  115   2 w
+SimInstrumentLightCW                  -2.08302  0.164474 -0.794597    16  115   1 w
+SimICPNav                             -2.18777  0.198684 -0.650164    14  122   1 
+SimICPAA                              -2.19875  0.190789 -0.616377    14  122   1 
+SimICPAA                              -2.20404  0.109211 -0.600108    14  122   1 
+SimICPAG                              -2.18777  0.069737 -0.650164    14  122   1 
+SimHUDBrightnessDown                  -2.13020  0.150000 -0.869420    15  116   2 w
+SimHUDBrightnessUp                    -2.13020  0.150000 -0.869420    15  116   1 w
+SimCBEOSB_GAINDOWN_L                  -2.00598  0.135000 -1.251745    15  116   2 w
+SimCBEOSB_GAINUP_L                    -2.00598  0.135000 -1.251745    15  116   1 w
+SimCBEOSB_BRTDOWN_L                   -2.02761 -0.197000 -1.185171    15  116   2 w
+SimCBEOSB_BRTUP_L                     -2.02761 -0.197000 -1.185171    15  116   1 w
+SimRWRSetPriority                     -2.21973 -0.277632 -0.700669    16  318   1 
+SimRWRSetSearch                       -2.21973 -0.334211 -0.700669    16  318   1 
+SimRWRHandoff                         -2.21973 -0.390789 -0.700669    16  318   1 
+SimRWRLaunch                          -2.21973 -0.447368 -0.700669    16  318   1 
+SimRWRSetGroundPriority               -2.21973 -0.503947 -0.700669    16  318   1 
+SimRWRSetTargetSep                    -2.19900 -0.277632 -0.764490    16  318   1 
+SimRWRSysTest                         -2.19900 -0.334211 -0.764490    16  318   1 
+SimRWRSetUnknowns                     -2.19900 -0.390789 -0.764490    16  318   1 
+SimRwrPower                           -2.19900 -0.447368 -0.764490    16  318   1 
+SimRwrPower                           -2.19900 -0.503947 -0.764490    16  318   1 
+SimStepThreatVolumeDown               -2.21090 -0.556579 -0.701951    15  116   2 w
+SimStepThreatVolumeUp                 -2.21090 -0.556579 -0.701951    15  116   1 w
+SimRWRBrightnessDown                  -2.19057 -0.556579 -0.764521    15  116   2 w
+SimRWRBrightnessUp                    -2.19057 -0.556579 -0.764521    15  116   1 w
+SimRWRBrightnessDown                  -2.16888 -0.351316 -0.818346    16  116   2 w
+SimRWRBrightnessUp                    -2.16888 -0.351316 -0.818346    16  116   1 w
+SimGMeterReset                        -2.05614 -0.348684 -1.200916    14  316   1 
+ExtinguishMasterCaution               -2.10051 -0.538158 -1.132322    24  127   1 
+BombIntervalIncrement                 -2.06314  0.967105 -1.305571    14  122   1 
+BombIntervalDecrement                 -2.06314  0.967105 -1.305571    14  122   2 
+BombIntervalIncrement                 -2.04444  0.959211 -1.363135    14  122   1 
+BombIntervalDecrement                 -2.04444  0.959211 -1.363135    14  122   2 
+SimMasterArmDown                      -2.02117  0.750000 -1.308536    20  311   2 
+SimMasterArmUp                        -2.02117  0.750000 -1.308536    20  311   1 
+SimICPAG                              -2.07209  0.609211 -1.278040    14  122   1 
+SimICPNav                             -2.07615  0.543421 -1.265526    14  122   1 
+SimICPAG                              -2.07209  0.467105 -1.278040    14  122   1 
+BombRippleIncrement                   -2.05989  0.618421 -1.315582    14  122   1 
+BombRippleDecrement                   -2.05989  0.618421 -1.315582    14  122   2 
+SimLeftHptOff                         -1.99722  0.925000 -1.430802    18  311   2 
+SimLeftHptOn                          -1.99722  0.925000 -1.430802    18  311   1 
+SimLeftHptOff                         -1.99722  0.857895 -1.430802    18  311   2 
+SimLeftHptOn                          -1.99722  0.857895 -1.430802    18  311   1 
+SimLeftHptOff                         -1.99722  0.793421 -1.430802    18  311   2 
+SimLeftHptOn                          -1.99722  0.793421 -1.430802    18  311   1 
+SimSMSOff                             -1.99722  0.726316 -1.430802    18  311   2 
+SimSMSOn                              -1.99722  0.726316 -1.430802    18  311   1 
+SimRightHptOff                        -1.99722  0.660526 -1.430802    18  311   2 
+SimRightHptOn                         -1.99722  0.660526 -1.430802    18  311   1 
+SimRightHptOff                        -1.99722  0.594737 -1.430802    18  311   2 
+SimRightHptOn                         -1.99722  0.594737 -1.430802    18  311   1 
+SimRightHptOff                        -1.99722  0.527632 -1.430802    18  311   2 
+SimRightHptOn                         -1.99722  0.527632 -1.430802    18  311   1 
+SimEmergencyJettison                  -2.04194  0.334211 -1.293149    24  123   1 
+SimStepMissileVolumeDown              -1.98051  1.013158 -1.433675    20  116   2 w
+SimStepMissileVolumeUp                -1.98051  1.013158 -1.433675    20  116   1 w
+SimLandingLightDec                    -1.95656  1.052632 -1.555941    18  311   2 
+SimLandingLightInc                    -1.95656  1.052632 -1.555941    18  311   1 
+SimJfsStartInc                        -1.97475  0.953947 -1.545250    20  124   1 
+SimJfsStartDec                        -1.97475  0.953947 -1.545250    20  124   2 
+SimJfsStartInc                        -1.97475  0.868421 -1.545250    20  124   1 
+SimJfsStartDec                        -1.97475  0.868421 -1.545250    20  124   2 
+SimMasterFuelOff                      -1.91220  1.080263 -1.643908    20  311   2 
+SimMasterFuelOn                       -1.91220  1.080263 -1.643908    20  311   1 
+SimMasterFuelOff                      -1.91220  1.017105 -1.643908    20  311   2 
+SimMasterFuelOn                       -1.91220  1.017105 -1.643908    20  311   1 
+SimInteriorLightCCW                   -1.91208  0.894737 -1.660470    20  115   2 w
+SimInteriorLightCW                    -1.91208  0.894737 -1.660470    20  115   1 w
+SimDecAirSource                       -2.02117 -0.282895 -1.308536    20  311   2 
+SimIncAirSource                       -2.02117 -0.282895 -1.308536    20  311   1 
+SimProbeHeatMoveDown                  -1.99600 -0.418421 -1.434556    18  311   2 
+SimProbeHeatMoveUp                    -1.99600 -0.418421 -1.434556    18  311   1 
+SimAntiIceDec                         -1.99600 -0.528947 -1.434556    18  311   2 
+SimAntiIceInc                         -1.99600 -0.528947 -1.434556    18  311   1 
+SimFuelTransWing                      -2.05008 -0.646053 -1.268121    18  311   2 
+SimFuelTransNorm                      -2.05008 -0.646053 -1.268121    18  311   1 
+SimFuelTransNorm                      -2.05008 -0.743421 -1.268121    18  311   2 
+SimFuelTransWing                      -2.05008 -0.743421 -1.268121    18  311   1 
+SimDecFuelPump                        -2.02243 -0.664474 -1.353216    18  124   2 
+SimIncFuelPump                        -2.02243 -0.664474 -1.353216    18  124   1 
+SimDecFuelPump                        -2.01673 -0.760526 -1.370735    18  124   2 
+SimIncFuelPump                        -2.01673 -0.760526 -1.370735    18  124   1 
+SimDecFuelPump                        -2.02243 -0.865789 -1.353216    18  124   2 
+SimIncFuelPump                        -2.02243 -0.865789 -1.353216    18  124   1 
+SimDecFuelPump                        -2.02812 -0.976316 -1.335696    18  311   2 
+SimIncFuelPump                        -2.02812 -0.976316 -1.335696    18  311   1 
+SimAntennaSelectDec                   -1.94680 -0.225000 -1.585974    18  311   2 
+SimAntennaSelectInc                   -1.94680 -0.225000 -1.585974    18  311   1 
+SimMainPowerDec                       -1.94599 -0.839474 -1.588477    18  310   2 
+SimMainPowerInc                       -1.94599 -0.839474 -1.588477    18  310   1 
+SimMainPowerDec                       -1.92240 -0.827632 -1.661058    18  310   2 
+SimMainPowerInc                       -1.92240 -0.827632 -1.661058    18  310   1 
+SimMainPowerDec                       -1.92240 -0.890789 -1.661058    18  310   2 
+SimMainPowerInc                       -1.92240 -0.890789 -1.661058    18  310   1 
+SimDecRadioChannel                    -2.02676 -0.114474 -1.326952    18  125   2 w
+SimCycleRadioChannel                  -2.02676 -0.114474 -1.326952    18  125   1 w
+SimBupUhfFreq1Dec                     -2.00020  0.160526 -1.415167    16  125   2 w
+SimBupUhfFreq1Inc                     -2.00020  0.160526 -1.415167    16  125   1 w
+SimBupUhfFreq2Dec                     -2.00020  0.094737 -1.415167    16  125   2 w
+SimBupUhfFreq2Inc                     -2.00020  0.094737 -1.415167    16  125   1 w
+SimBupUhfFreq3Dec                     -2.00020  0.026316 -1.415167    16  125   2 w
+SimBupUhfFreq3Inc                     -2.00020  0.026316 -1.415167    16  125   1 w
+SimBupUhfFreq4Dec                     -2.00020 -0.042105 -1.415167    16  125   2 w
+SimBupUhfFreq4Inc                     -2.00020 -0.042105 -1.415167    16  125   1 w
+SimBupUhfFreq5Dec                     -2.00020 -0.117105 -1.415167    16  125   2 w
+SimBupUhfFreq5Inc                     -2.00020 -0.117105 -1.415167    16  125   1 w
+SimBupUhfFuncDec                      -1.96874  0.122368 -1.499025    18  124   2 w
+SimBupUhfFuncInc                      -1.96874  0.122368 -1.499025    18  124   1 w
+SimBupUhfModeDec                      -1.96874 -0.082895 -1.499025    18  124   2 w
+SimBupUhfModeInc                      -1.96874 -0.082895 -1.499025    18  124   1 w
+SimStepComm1VolumeDown                -1.97689  0.022368 -1.493371    16  116   2 w
+SimStepComm1VolumeUp                  -1.97689  0.022368 -1.493371    16  116   1 w
+SimAud1Com1Gd                         -1.97364 -0.026316 -1.503382    14  311   2 
+SimAud1Com1Sql                        -1.97364 -0.026316 -1.503382    14  311   1 
+SimDecLeftAuxComDigit                 -1.92891  0.140789 -1.641035    12  125   2 w
+SimCycleLeftAuxComDigit               -1.92891  0.140789 -1.641035    12  125   1 w
+SimDecCenterAuxComDigit               -1.92891  0.098684 -1.641035    12  125   2 w
+SimCycleCenterAuxComDigit             -1.92891  0.098684 -1.641035    12  125   1 w
+SimDecRightAuxComDigit                -1.92891  0.046053 -1.641035    12  125   2 w
+SimCycleRightAuxComDigit              -1.92891  0.046053 -1.641035    12  125   1 w
+SimCycleBandAuxComDigit               -1.92891  0.003947 -1.641035    12  125   2 w
+SimCycleBandAuxComDigit               -1.92891  0.003947 -1.641035    12  125   1 w
+SimILSDown                            -1.94789 -0.051316 -1.589095    15  116   2 w
+SimILSUp                              -1.94789 -0.051316 -1.589095    15  116   1 w
+SimTACANAATR                          -1.92566 -0.098684 -1.651046    17  115   2 
+SimTACANTR                            -1.92566 -0.098684 -1.651046    17  115   1 
+SimHSIModeDec                         -1.88362  0.032895 -1.748067    20  125   2 w
+SimHSIModeInc                         -1.88362  0.032895 -1.748067    20  125   1 w
+SimHSINav                             -1.93087  0.082895 -1.719148    14  125   1 
+SimHSITcn                             -1.93087 -0.027632 -1.719148    14  125   1 
+AFBrakesToggle                        -1.28577  0.800000 -1.493003    16  311   1 
+SimTransmitCom1                       -1.26320  0.800000 -1.621028    16  311   1 
+SimTransmitCom2                       -1.26320  0.800000 -1.621028    16  311   2 
+SimToggleMissileCage                  -1.28404  0.965000 -1.502851    16  311   1 
+SimThrottleIdleDetent                 -0.83193  0.825000 -1.784864    26  314   1 
+AFDecFlap                             -0.85500  1.141447 -1.797997    18  311   1 
+AFIncFlap                             -0.76500  1.141447 -1.797997    18  311   1 
+SimFCROff                             -0.32500  0.832538 -1.892867    20  311   2 
+SimFCROn                              -0.32500  0.832538 -1.892867    20  311   1 
+SimFCROff                             -0.36485  0.892344 -1.930352    11  122   1 
+SimRFSilent                           -0.38489  0.854370 -1.932631    11  122   1 
+SimRFNorm                             -0.38326  0.809388 -1.935330    11  122   1 
+SimRadarElevationDown                 -0.59000  1.096563 -1.801890    16  116   2 w
+SimRadarElevationUp                   -0.59000  1.096563 -1.801890    16  116   1 w
+SimTMSUp                              -0.50500  0.933357 -1.836728    17  122   1 
+SimTMSDown                            -0.50500  0.933357 -1.836728    17  122   2 
+SimRadarRangeStepDown                 -0.48000  0.822556 -1.893466    20  125   2 w
+SimRadarRangeStepUp                   -0.48000  0.822556 -1.893466    20  125   1 w
+SimF15PitchDec                        -0.08500  1.137889 -1.889573    18  311   2 
+SimF15PitchInc                        -0.08500  1.137889 -1.889573    18  311   1 
+SimF15YawDec                          -0.08500  1.048051 -1.894963    18  311   2 
+SimF15YawInc                          -0.08500  1.048051 -1.894963    18  311   1 
+SimTrimYawLeft                        -0.08000  0.890734 -1.894384    18  116   1 
+SimTrimYawRight                       -0.08000  0.834834 -1.897738    18  116   1 
+SimEWSChaffOff                         0.19200  1.107344 -1.881387    18  125   2 
+SimEWSChaffOn                          0.19200  1.107344 -1.881387    18  125   1 
+SimEWSFlareOff                         0.19200  0.927667 -1.892168    18  125   2 
+SimEWSFlareOn                          0.19200  0.927667 -1.892168    18  125   1 
+SimEWSModeOff                          0.16444  1.161985 -1.914174    11  122   1 
+SimEWSModeStby                         0.16444  1.161985 -1.914174    11  122   2 
+SimEWSModeByp                          0.14314  1.130667 -1.916053    11  122   1 
+SimEWSModeMan                          0.14379  1.086316 -1.918714    11  122   1 
+SimEWSModeAuto                         0.14379  1.086316 -1.918714    11  122   2 
+SimEWSProgInc                          0.16600  1.055903 -1.920539    11  122   1 
+SimEWSProgDec                          0.16600  1.055903 -1.920539    11  122   2 
+SimEWSModeOff                          0.15858  0.977233 -1.925259    11  122   1 
+SimEWSModeStby                         0.15858  0.977233 -1.925259    11  122   2 
+SimEWSModeByp                          0.14000  0.929823 -1.928103    11  122   1 
+SimEWSModeMan                          0.15858  0.882414 -1.930948    11  122   1 
+SimEWSModeAuto                         0.15858  0.882414 -1.930948    11  122   2 
+SimEwsJettOff                          0.20500  0.798499 -1.909936    18  311   2 
+SimEwsJettOn                           0.20500  0.798499 -1.909936    18  311   1 
+SimFCCOn                               0.79848  1.103616 -1.901647    14  115   1 
+SimFCCOff                              0.79848  1.103616 -1.901647    14  115   2 
+SimMFDOn                               0.93372  1.103616 -1.901647    14  115   1 
+SimMFDOff                              0.93372  1.103616 -1.901647    14  115   2 
+SimUFCOn                               0.79848  0.831605 -1.917968    14  115   1 
+SimUFCOff                              0.79848  0.831605 -1.917968    14  115   2 
+SimINSInc                              0.86610  1.103616 -1.901647    14  115   1 
+SimINSDec                              0.86610  1.103616 -1.901647    14  115   2 
+SimICPNext                             0.86610  0.831605 -1.917968    14  115   1 
+SimICPPrevious                         0.86610  0.831605 -1.917968    14  115   2 
+SimAuxComUFC                           0.52898  1.119936 -1.900668    14  115   1 
+SimAuxComBackup                        0.52898  1.119936 -1.900668    14  115   2 
+SimOxySupplyOff                       -1.62200 -1.132898 -1.889872    18  311   2 
+SimOxySupplyOn                        -1.62200 -1.132898 -1.889872    18  311   1 
+SimIFFMasterDec                       -1.07500 -1.097063 -1.876995    20  124   2 w
+SimIFFMasterInc                       -1.07500 -1.097063 -1.876995    20  124   1 w
+SimIFFCodeSwitchZero                  -1.07500 -0.797601 -1.894963    20  311   2 
+SimIFFCodeSwitchHold                  -1.07500 -0.797601 -1.894963    20  311   1 
+SimIFFMode4MonitorOff                 -0.96000 -0.763562 -1.912032    16  115   2 
+SimIFFMode4MonitorAud                 -0.96000 -0.763562 -1.912032    16  115   1 
+SimIFFEnableOff                       -0.96000 -0.848410 -1.906941    18  311   2 
+SimIFFEnableM1M3                      -0.96000 -0.848410 -1.906941    18  311   1 
+SimF15IFFM2Dec                        -0.96000 -0.920280 -1.902629    18  311   2 
+SimF15IFFM2Inc                        -0.96000 -0.920280 -1.902629    18  311   1 
+SimIFFEnableOff                       -0.96000 -0.992151 -1.898317    18  311   2 
+SimIFFEnableM1M3                      -0.96000 -0.992151 -1.898317    18  311   1 
+SimIFFEnableOff                       -0.96000 -1.064022 -1.894005    18  311   2 
+SimIFFEnableM3MS                      -0.96000 -1.064022 -1.894005    18  311   1 
+SimIFFMode4ReplyDec                   -0.83500 -0.763562 -1.912032    18  311   2 
+SimIFFMode4ReplyInc                   -0.83500 -0.763562 -1.912032    18  311   1 
+SimIFFBackupM1Digit1Dec               -0.81800 -0.864581 -1.926007    13  312   1 
+SimIFFBackupM1Digit1Inc               -0.85700 -0.864581 -1.926007    13  312   1 
+SimIFFBackupM1Digit2Dec               -0.81800 -0.904509 -1.923611    13  312   1 
+SimIFFBackupM1Digit2Inc               -0.85700 -0.904509 -1.923611    13  312   1 
+SimIFFBackupM3Digit1Dec               -0.81800 -0.969392 -1.919718    13  312   1 
+SimIFFBackupM3Digit1Inc               -0.85700 -0.969392 -1.919718    13  312   1 
+SimIFFBackupM3Digit2Dec               -0.81800 -1.009320 -1.917323    13  312   1 
+SimIFFBackupM3Digit2Inc               -0.85700 -1.009320 -1.917323    13  312   1 
+SimInteriorLightCCW                   -0.47500 -0.807403 -1.891369    22  115   2 w
+SimInteriorLightCW                    -0.47500 -0.807403 -1.891369    22  115   1 w
+SimInstrumentLightCCW                 -0.47500 -0.947152 -1.882985    22  115   2 w
+SimInstrumentLightCW                  -0.47500 -0.947152 -1.882985    22  115   1 w
+SimInstrumentLightCCW                 -0.30500 -0.947152 -1.882985    22  115   2 w
+SimInstrumentLightCW                  -0.30500 -0.947152 -1.882985    22  115   1 w
+SimInteriorLightCCW                   -0.13500 -0.947152 -1.882985    22  115   2 w
+SimInteriorLightCW                    -0.13500 -0.947152 -1.882985    22  115   1 w
+SimWingLightDec                       -0.47500 -1.116847 -1.872803    22  115   2 w
+SimWingLightInc                       -0.47500 -1.116847 -1.872803    22  115   1 w
+SimLightsFlash                        -0.42300 -1.164401 -1.914029    13  115   1 
+SimLightsSteady                       -0.42300 -1.164401 -1.914029    13  115   2 
+SimStepFormationLightsDown            -0.30500 -1.116847 -1.872803    22  115   2 w
+SimStepFormationLightsUp              -0.30500 -1.116847 -1.872803    22  115   1 w
+SimAntiCollOff                        -0.13500 -1.117925 -1.890771    18  311   2 
+SimAntiCollOn                         -0.13500 -1.117925 -1.890771    18  311   1 
+SimMalIndLights                       -0.14500 -0.808481 -1.909337    20  312   1 p
+SimEWSRWROn                            0.67390 -0.967066 -1.909840    14  115   1 
+SimEWSRWROff                           0.67390 -0.967066 -1.909840    14  115   2 
+SimExtlMasterInc                       0.67390 -0.828885 -1.918131    14  115   1 
+SimExtlMasterDec                       0.67390 -0.828885 -1.918131    14  115   2 
+SimStepComm2VolumeUp                   0.67390 -1.101984 -1.901745    14  116   1 
+SimStepComm2VolumeDown                 0.67390 -1.101984 -1.901745    14  116   2 
+SimStepIntercomVolumeUp                0.60824 -1.101984 -1.901745    14  116   1 
+SimStepIntercomVolumeDown              0.60824 -1.101984 -1.901745    14  116   2 
+SimFuelSwitchNorm                     -0.30000 -1.134600 -1.712000    16  311   2 
+SimFuelSwitchTest                     -0.30000 -1.134600 -1.712000    16  311   1 
+SimEject                              -0.31630  0.430000 -2.141847    30  117   1 
+SimSeatDown                           -0.66537 -0.470000 -2.194482    14  311   2 
+SimSeatUp                             -0.66537 -0.470000 -2.194482    14  311   1 
+SimSeatOn                             -0.53578 -0.470000 -2.225992    14  315   1 
+SimSeatOff                            -0.53578 -0.470000 -2.225992    14  315   2 
+SimEject                              -0.31630 -0.430000 -2.141847    30  117   1 
+AFCanopyLockToggle                    -1.20615 -1.161863 -1.580483    18  322   1 
+AFCanopyOpen                          -0.86224 -1.003385 -1.291462    26  322   1 
+AFCanopyClose                         -0.86224 -1.003385 -1.291462    26  322   2 

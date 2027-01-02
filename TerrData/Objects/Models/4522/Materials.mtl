@@ -1,0 +1,21 @@
+{
+  "Materials": [
+    {
+      "Name": "F5E_Display",
+      "Template": {
+        "File": "BML",
+        "Material": "BML-VCOCK_DISPLAYS_RAW"
+      },
+      "Samplers": [
+        {
+          "Slot": 0,
+          "Filter": "LINEAR_MIP_POINT",
+          "Address": "CLAMP",
+          "MinLOD": 0,
+          "MaxLOD": 0.5,
+          "MipLODBias": -0.7
+        }
+      ]
+    }
+  ]
+}

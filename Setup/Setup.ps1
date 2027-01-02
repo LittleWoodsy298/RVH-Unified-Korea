@@ -16,12 +16,20 @@ if ((Split-Path $root -Leaf) -ne 'Add-On Unified Korea' -or -not (Test-Path -Lit
 }
 if (Get-Process | Where-Object { $_.Name -like 'Falcon BMS*' -and $_.Name -notlike '*Launcher*' }) { Write-Host 'Close Falcon BMS first, then run this again.' -ForegroundColor Red; exit 1 }
 
-# each line: SHA256 <tab> path
+# each line: SHA256 <tab> path, or size in bytes <tab> path where no SHA256 was recorded
+function Test-Default($path, $mark) { if ($mark.Length -eq 64) { (Get-Sha $path) -eq $mark } else { (Get-Item -LiteralPath $path -Force).Length -eq [long]$mark } }
+# for files listed by size, also compare with the file in your own BMS install
+function Test-Changed($f) {
+    $mine = "$root\$($f.Path)"; $stock = "$data\$($f.Path)"
+    if (-not (Test-Path -LiteralPath $mine)) { return $false }
+    if (-not (Test-Default $mine $f.Sha)) { return $true }
+    return ($f.Sha.Length -ne 64 -and (Test-Path -LiteralPath $stock) -and (Get-Sha $mine) -ne (Get-Sha $stock))
+}
 $files = foreach ($l in [IO.File]::ReadAllLines($list, $utf8)) { if ($l) { $p = $l.Split("`t"); [pscustomobject]@{ Sha = $p[0]; Path = $p[1]; Line = $l } } }
 
 if ($Check) {
     Write-Host 'Checking the default files...'
-    $changed = @($files | Where-Object { (Test-Path -LiteralPath "$root\$($_.Path)") -and (Get-Sha "$root\$($_.Path)") -ne $_.Sha })
+    $changed = @($files | Where-Object { Test-Changed $_ })
     if (-not $changed.Count) { Write-Host 'No default files have been changed. Nothing to include.' -ForegroundColor Green; exit 0 }
     $add = @(foreach ($c in $changed) { if ((Read-Host "Changed: $($c.Path)`n  Include it in the project? (y/n)") -eq 'y') { $c } })
     if ($add.Count) {
@@ -40,7 +48,7 @@ foreach ($f in $files) {
     if (-not (Test-Path -LiteralPath $from)) { $missing += $f.Path; continue }
     $dir = Split-Path $to; if (-not (Test-Path -LiteralPath $dir)) { [void][IO.Directory]::CreateDirectory($dir) }
     [IO.File]::Copy($from, $to); $copied++
-    if ((Get-Sha $to) -ne $f.Sha) { $different += $f.Path }
+    if (-not (Test-Default $to $f.Sha)) { $different += $f.Path }
 }
 [void][IO.Directory]::CreateDirectory("$root\TerrData\Objects\ParentStatistics")
 Write-Host "  $copied copied, $($files.Count - $copied - $missing.Count) already there."

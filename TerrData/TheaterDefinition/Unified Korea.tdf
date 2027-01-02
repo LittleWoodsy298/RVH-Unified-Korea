@@ -30,6 +30,9 @@ tileset POLAK
 # Where art is loaded from
 artdir Add-On Unified Korea
 
+# Cockpits: stock ones copied in by Setup, plus our F-5E
+cockpitdir Add-On Unified Korea\Art\ckptart
+
 # Loading screens
 splashdir Add-On Unified Korea\Art\Splash
 

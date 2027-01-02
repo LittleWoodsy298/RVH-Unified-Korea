@@ -1,3 +1,506 @@
+399233	Art\ckptart\16_Ckpit.dat
+4100	Art\ckptart\16_Plock.dat
+1494	Art\ckptart\3Bbuttons_Dev_Notes.txt
+35156	Art\ckptart\3dButtons.dat
+10546	Art\ckptart\3dCkpit.dat
+2890	Art\ckptart\3dFont\10x7Font.gif
+4568	Art\ckptart\3dFont\10x7Font.rct
+3316	Art\ckptart\3dFont\10x7Font_d.gif
+3500	Art\ckptart\3dFont\10x7Font_d.rct
+3006	Art\ckptart\3dFont\12Warn_Font.gif
+4664	Art\ckptart\3dFont\12Warn_Font.rct
+3349	Art\ckptart\3dFont\12x9Font.gif
+4583	Art\ckptart\3dFont\12x9Font.rct
+3006	Art\ckptart\3dFont\16Warn_Font.gif
+4664	Art\ckptart\3dFont\16Warn_Font.rct
+3339	Art\ckptart\3dFont\16x12Font.gif
+4782	Art\ckptart\3dFont\16x12Font.rct
+2213	Art\ckptart\3dFont\6x4Font.gif
+4299	Art\ckptart\3dFont\6x4Font.rct
+2511	Art\ckptart\3dFont\8x6Font.gif
+4551	Art\ckptart\3dFont\8x6Font.rct
+3489	Art\ckptart\3dFont\8x6Font_d.gif
+3559	Art\ckptart\3dFont\8x6Font_d.rct
+5185	Art\ckptart\3dFont\AV8B_HUD.gif
+4726	Art\ckptart\3dFont\AV8B_HUD.rct
+12498	Art\ckptart\3dFont\AV8B_HUD_1024.gif
+4768	Art\ckptart\3dFont\AV8B_HUD_1024.rct
+5370	Art\ckptart\3dFont\AV8B_MFD.gif
+4726	Art\ckptart\3dFont\AV8B_MFD.rct
+13105	Art\ckptart\3dFont\AV8B_MFD_1024.gif
+4768	Art\ckptart\3dFont\AV8B_MFD_1024.rct
+2890	Art\ckptart\3dFont\Ded_Font.gif
+4573	Art\ckptart\3dFont\Ded_Font.rct
+2284	Art\ckptart\3dFont\Ded_Font_d.gif
+5317	Art\ckptart\3dFont\Ded_Font_d.rct
+37854	Art\ckptart\3dFont\F15FontA.gif
+5253	Art\ckptart\3dFont\F15FontA.rct
+37222	Art\ckptart\3dFont\F15JHMCS.gif
+5253	Art\ckptart\3dFont\F15JHMCS.rct
+9991	Art\ckptart\3dFont\F15NCI.gif
+5253	Art\ckptart\3dFont\F15NCI.rct
+2890	Art\ckptart\3dFont\Hms_Bigger_Font.gif
+4568	Art\ckptart\3dFont\Hms_Bigger_Font.rct
+2076	Art\ckptart\3dFont\Hms_Bigger_Font_d.gif
+5287	Art\ckptart\3dFont\Hms_Bigger_Font_d.rct
+2511	Art\ckptart\3dFont\Hms_Font.gif
+4551	Art\ckptart\3dFont\Hms_Font.rct
+1858	Art\ckptart\3dFont\Hms_Font_d.gif
+5036	Art\ckptart\3dFont\Hms_Font_d.rct
+3346	Art\ckptart\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\3dFont\Hud_Bigger_Font.rct
+2437	Art\ckptart\3dFont\Hud_Bigger_Font_d.gif
+5298	Art\ckptart\3dFont\Hud_Bigger_Font_d.rct
+2886	Art\ckptart\3dFont\Hud_Font.gif
+4573	Art\ckptart\3dFont\Hud_Font.rct
+2076	Art\ckptart\3dFont\Hud_Font_d.gif
+5287	Art\ckptart\3dFont\Hud_Font_d.rct
+9864	Art\ckptart\3dFont\Hud_Font_d_Cyrillic.gif
+5287	Art\ckptart\3dFont\Hud_Font_d_Cyrillic.rct
+1925	Art\ckptart\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\3dFont\Hud_Warn_Font.rct
+2224	Art\ckptart\3dFont\Hud_Warn_Font_d.gif
+1108	Art\ckptart\3dFont\Hud_Warn_Font_d.rct
+1925	Art\ckptart\3dFont\Mfd_Bigger_Font.gif
+4253	Art\ckptart\3dFont\Mfd_Bigger_Font.rct
+2484	Art\ckptart\3dFont\Mfd_Bigger_Font_d.gif
+4998	Art\ckptart\3dFont\Mfd_Bigger_Font_d.rct
+2901	Art\ckptart\3dFont\Mfd_Font.gif
+4573	Art\ckptart\3dFont\Mfd_Font.rct
+1848	Art\ckptart\3dFont\Mfd_Font_d.gif
+5284	Art\ckptart\3dFont\Mfd_Font_d.rct
+2517	Art\ckptart\3dFont\Mfd_Smaller_Font.gif
+4551	Art\ckptart\3dFont\Mfd_Smaller_Font.rct
+1743	Art\ckptart\3dFont\Mfd_Smaller_Font_d.gif
+5286	Art\ckptart\3dFont\Mfd_Smaller_Font_d.rct
+7972	Art\ckptart\3dFont\MonoLCD64.gif
+1084	Art\ckptart\3dFont\MonoLCD64.rct
+3349	Art\ckptart\3dFont\Rwr_Bigger_Font.gif
+4583	Art\ckptart\3dFont\Rwr_Bigger_Font.rct
+1715	Art\ckptart\3dFont\Rwr_Bigger_Font_d.gif
+5460	Art\ckptart\3dFont\Rwr_Bigger_Font_d.rct
+2890	Art\ckptart\3dFont\Rwr_Font.gif
+4568	Art\ckptart\3dFont\Rwr_Font.rct
+1198	Art\ckptart\3dFont\Rwr_Font_d.gif
+5695	Art\ckptart\3dFont\Rwr_Font_d.rct
+6521	Art\ckptart\3dFont\UFC_Font.gif
+5577	Art\ckptart\3dFont\UFC_Font.rct
+1925	Art\ckptart\3dFont\Warn_Font.gif
+4253	Art\ckptart\3dFont\Warn_Font.rct
+939	Art\ckptart\6_Caution.gif
+123	Art\ckptart\6_Click.gif
+329	Art\ckptart\6_Cursor.dat
+122	Art\ckptart\6_Default.gif
+104	Art\ckptart\6_E.gif
+168	Art\ckptart\6_Eject.gif
+110	Art\ckptart\6_N.gif
+112	Art\ckptart\6_NE.gif
+110	Art\ckptart\6_NW.gif
+891	Art\ckptart\6_Pull.gif
+110	Art\ckptart\6_S.gif
+114	Art\ckptart\6_SE.gif
+114	Art\ckptart\6_SW.gif
+138	Art\ckptart\6_Turn.gif
+110	Art\ckptart\6_Unk.gif
+103	Art\ckptart\6_W.gif
+917	Art\ckptart\6_Warning.gif
+15370	Art\ckptart\A-10\3dButtons.dat
+5294	Art\ckptart\A-10\3dCkpit.dat
+2890	Art\ckptart\AutoFont\10x7Font.gif
+4568	Art\ckptart\AutoFont\10x7Font.rct
+3006	Art\ckptart\AutoFont\12Warn_Font.gif
+4664	Art\ckptart\AutoFont\12Warn_Font.rct
+3349	Art\ckptart\AutoFont\12x9Font.gif
+4583	Art\ckptart\AutoFont\12x9Font.rct
+3006	Art\ckptart\AutoFont\16Warn_Font.gif
+4664	Art\ckptart\AutoFont\16Warn_Font.rct
+3339	Art\ckptart\AutoFont\16x12Font.gif
+4782	Art\ckptart\AutoFont\16x12Font.rct
+2213	Art\ckptart\AutoFont\6x4Font.gif
+4299	Art\ckptart\AutoFont\6x4Font.rct
+2511	Art\ckptart\AutoFont\8x6Font.gif
+4551	Art\ckptart\AutoFont\8x6Font.rct
+1925	Art\ckptart\AutoFont\Warn_Font.gif
+4253	Art\ckptart\AutoFont\Warn_Font.rct
+24224	Art\ckptart\AV-8\3dButtons.dat
+9759	Art\ckptart\AV-8\3dCkpit.dat
+13859	Art\ckptart\CF-188A\3dButtons.dat
+7105	Art\ckptart\CF-188A\3dCkpit.dat
+2900	Art\ckptart\CF-188A\3dFont\Ded_Font.gif
+4573	Art\ckptart\CF-188A\3dFont\Ded_Font.rct
+2892	Art\ckptart\CF-188A\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\CF-188A\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\CF-188A\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\CF-188A\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\CF-188A\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\CF-188A\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\CF-188A\3dFont\Hud_Font.gif
+4573	Art\ckptart\CF-188A\3dFont\Hud_Font.rct
+1992	Art\ckptart\CF-188A\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\CF-188A\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\CF-188A\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\CF-188A\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\CF-188A\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\CF-188A\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\CF-188A\3dFont\Mfd_Font.gif
+4573	Art\ckptart\CF-188A\3dFont\Mfd_Font.rct
+3526	Art\ckptart\CF-188A\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\CF-188A\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\CF-188A\3dFont\Rwr_Font.gif
+4568	Art\ckptart\CF-188A\3dFont\Rwr_Font.rct
+2141	Art\ckptart\CF-188A\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\CF-188A\3dFont\Rwr_Font_d.rct
+27437	Art\ckptart\EA-18G RAAF\3dButtons.dat
+8624	Art\ckptart\EA-18G RAAF\3dCkpit.dat
+2900	Art\ckptart\EA-18G RAAF\3dFont\Ded_Font.gif
+4573	Art\ckptart\EA-18G RAAF\3dFont\Ded_Font.rct
+2892	Art\ckptart\EA-18G RAAF\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\EA-18G RAAF\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\EA-18G RAAF\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\EA-18G RAAF\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\EA-18G RAAF\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\EA-18G RAAF\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\EA-18G RAAF\3dFont\Hud_Font.gif
+4573	Art\ckptart\EA-18G RAAF\3dFont\Hud_Font.rct
+1992	Art\ckptart\EA-18G RAAF\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\EA-18G RAAF\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\EA-18G RAAF\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\EA-18G RAAF\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\EA-18G RAAF\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\EA-18G RAAF\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\EA-18G RAAF\3dFont\Mfd_Font.gif
+4573	Art\ckptart\EA-18G RAAF\3dFont\Mfd_Font.rct
+3526	Art\ckptart\EA-18G RAAF\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\EA-18G RAAF\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\EA-18G RAAF\3dFont\Rwr_Font.gif
+4568	Art\ckptart\EA-18G RAAF\3dFont\Rwr_Font.rct
+2141	Art\ckptart\EA-18G RAAF\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\EA-18G RAAF\3dFont\Rwr_Font_d.rct
+27437	Art\ckptart\EA-18G\3dButtons.dat
+7065	Art\ckptart\EA-18G\3dCkpit.dat
+2900	Art\ckptart\EA-18G\3dFont\Ded_Font.gif
+4573	Art\ckptart\EA-18G\3dFont\Ded_Font.rct
+2892	Art\ckptart\EA-18G\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\EA-18G\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\EA-18G\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\EA-18G\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\EA-18G\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\EA-18G\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\EA-18G\3dFont\Hud_Font.gif
+4573	Art\ckptart\EA-18G\3dFont\Hud_Font.rct
+1992	Art\ckptart\EA-18G\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\EA-18G\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\EA-18G\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\EA-18G\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\EA-18G\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\EA-18G\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\EA-18G\3dFont\Mfd_Font.gif
+4573	Art\ckptart\EA-18G\3dFont\Mfd_Font.rct
+3526	Art\ckptart\EA-18G\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\EA-18G\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\EA-18G\3dFont\Rwr_Font.gif
+4568	Art\ckptart\EA-18G\3dFont\Rwr_Font.rct
+2141	Art\ckptart\EA-18G\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\EA-18G\3dFont\Rwr_Font_d.rct
+26996	Art\ckptart\EF-18M\3dButtons.dat
+8563	Art\ckptart\EF-18M\3dCkpit.dat
+2900	Art\ckptart\EF-18M\3dFont\Ded_Font.gif
+4573	Art\ckptart\EF-18M\3dFont\Ded_Font.rct
+2892	Art\ckptart\EF-18M\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\EF-18M\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\EF-18M\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\EF-18M\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\EF-18M\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\EF-18M\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\EF-18M\3dFont\Hud_Font.gif
+4573	Art\ckptart\EF-18M\3dFont\Hud_Font.rct
+1992	Art\ckptart\EF-18M\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\EF-18M\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\EF-18M\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\EF-18M\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\EF-18M\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\EF-18M\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\EF-18M\3dFont\Mfd_Font.gif
+4573	Art\ckptart\EF-18M\3dFont\Mfd_Font.rct
+3526	Art\ckptart\EF-18M\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\EF-18M\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\EF-18M\3dFont\Rwr_Font.gif
+4568	Art\ckptart\EF-18M\3dFont\Rwr_Font.rct
+2141	Art\ckptart\EF-18M\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\EF-18M\3dFont\Rwr_Font_d.rct
+17811	Art\ckptart\F-104\3dButtons.dat
+2680	Art\ckptart\F-104\3dCkpit.dat
+29148	Art\ckptart\F-15AB\3dButtons.dat
+7762	Art\ckptart\F-15AB\3dCkpit.dat
+29148	Art\ckptart\F-15C AGRS\3dButtons.dat
+7762	Art\ckptart\F-15C AGRS\3dCkpit.dat
+29148	Art\ckptart\F-15C-type\3dButtons.dat
+7727	Art\ckptart\F-15C-type\3dCkpit.dat
+29148	Art\ckptart\F-15C\3dButtons.dat
+7762	Art\ckptart\F-15C\3dCkpit.dat
+24294	Art\ckptart\F-15E-type\3dButtons.dat
+2978	Art\ckptart\F-15E-type\3dCkpit.dat
+37063	Art\ckptart\F-16A-15 IAF\3dButtons.dat
+10360	Art\ckptart\F-16A-15 IAF\3dCkpit.dat
+37059	Art\ckptart\F-16A-15\3dButtons.dat
+10473	Art\ckptart\F-16A-15\3dCkpit.dat
+38837	Art\ckptart\F-16AM BAC\3dButtons.dat
+10543	Art\ckptart\F-16AM BAC\3dCkpit.dat
+40033	Art\ckptart\F-16AM RDAF\3dButtons.dat
+10516	Art\ckptart\F-16AM RDAF\3dCkpit.dat
+38838	Art\ckptart\F-16AM RJAF\3dButtons.dat
+10475	Art\ckptart\F-16AM RJAF\3dCkpit.dat
+40034	Art\ckptart\F-16AM RNLAF\3dButtons.dat
+10543	Art\ckptart\F-16AM RNLAF\3dCkpit.dat
+40034	Art\ckptart\F-16AM RNoAF\3dButtons.dat
+10516	Art\ckptart\F-16AM RNoAF\3dCkpit.dat
+36892	Art\ckptart\F-16B-15 IAF\3dButtons.dat
+10363	Art\ckptart\F-16B-15 IAF\3dCkpit.dat
+36888	Art\ckptart\F-16B-15\3dButtons.dat
+10409	Art\ckptart\F-16B-15\3dCkpit.dat
+37059	Art\ckptart\F-16C-25\3dButtons.dat
+10471	Art\ckptart\F-16C-25\3dCkpit.dat
+37064	Art\ckptart\F-16C-30 AGRS\3dButtons.dat
+10294	Art\ckptart\F-16C-30 AGRS\3dCkpit.dat
+36966	Art\ckptart\F-16C-30 IAF\3dButtons.dat
+10300	Art\ckptart\F-16C-30 IAF\3dCkpit.dat
+37059	Art\ckptart\F-16C-30\3dButtons.dat
+10469	Art\ckptart\F-16C-30\3dCkpit.dat
+37064	Art\ckptart\F-16C-32 AGRS\3dButtons.dat
+10398	Art\ckptart\F-16C-32 AGRS\3dCkpit.dat
+36030	Art\ckptart\F-16C-32 EAF\3dButtons.dat
+10359	Art\ckptart\F-16C-32 EAF\3dCkpit.dat
+35187	Art\ckptart\F-16C-32 ROKAF\3dButtons.dat
+10545	Art\ckptart\F-16C-32 ROKAF\3dCkpit.dat
+37059	Art\ckptart\F-16C-32\3dButtons.dat
+10472	Art\ckptart\F-16C-32\3dCkpit.dat
+36061	Art\ckptart\F-16C-40 EAF\3dButtons.dat
+10262	Art\ckptart\F-16C-40 EAF\3dCkpit.dat
+35940	Art\ckptart\F-16C-40 IAF\3dButtons.dat
+10300	Art\ckptart\F-16C-40 IAF\3dCkpit.dat
+33744	Art\ckptart\F-16C-50 PXII\3dbuttons.dat
+10542	Art\ckptart\F-16C-50 PXII\3dckpit.dat
+33424	Art\ckptart\F-16C-52 PXIII\3dButtons.dat
+10546	Art\ckptart\F-16C-52 PXIII\3dCkpit.dat
+35187	Art\ckptart\F-16C-52 ROKAF\3dButtons.dat
+10545	Art\ckptart\F-16C-52 ROKAF\3dCkpit.dat
+36024	Art\ckptart\F-16C-52+ EAF\3dButtons.dat
+10400	Art\ckptart\F-16C-52+ EAF\3dckpit.dat
+33464	Art\ckptart\F-16C-52+ PXIV\3dButtons.dat
+10551	Art\ckptart\F-16C-52+ PXIV\3dCkpit.dat
+35187	Art\ckptart\F-16CM-40\3dButtons.dat
+10632	Art\ckptart\F-16CM-40\3dCkpit.dat
+35187	Art\ckptart\F-16CM-42\3dButtons.dat
+10631	Art\ckptart\F-16CM-42\3dCkpit.dat
+35189	Art\ckptart\F-16CM-50\3dButtons.dat
+10551	Art\ckptart\F-16CM-50\3dCkpit.dat
+35187	Art\ckptart\F-16CM-52 TB\3dButtons.dat
+10545	Art\ckptart\F-16CM-52 TB\3dCkpit.dat
+35187	Art\ckptart\F-16CM-52\3dButtons.dat
+10550	Art\ckptart\F-16CM-52\3dCkpit.dat
+37403	Art\ckptart\F-16D-52+ RSAF\3dButtons.dat
+10365	Art\ckptart\F-16D-52+ RSAF\3dCkpit.dat
+36907	Art\ckptart\F-16DG-30 IAF\3dButtons.dat
+10264	Art\ckptart\F-16DG-30 IAF\3dCkpit.dat
+35940	Art\ckptart\F-16DG-40 IAF\3dButtons.dat
+10262	Art\ckptart\F-16DG-40 IAF\3dCkpit.dat
+37397	Art\ckptart\F-16DM-40\3dButtons.dat
+10310	Art\ckptart\F-16DM-40\3dCkpit.dat
+37347	Art\ckptart\F-16DM-52\3dButtons.dat
+10408	Art\ckptart\F-16DM-52\3dCkpit.dat
+36736	Art\ckptart\F-16I-52+\3dButtons.dat
+10552	Art\ckptart\F-16I-52+\3dCkpit.dat
+13859	Art\ckptart\F-18A-type\3dButtons.dat
+9449	Art\ckptart\F-18A-type\3dCkpit.dat
+2900	Art\ckptart\F-18A-type\3dFont\Ded_Font.gif
+4573	Art\ckptart\F-18A-type\3dFont\Ded_Font.rct
+2892	Art\ckptart\F-18A-type\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\F-18A-type\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18A-type\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18A-type\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18A-type\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18A-type\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18A-type\3dFont\Hud_Font.gif
+4573	Art\ckptart\F-18A-type\3dFont\Hud_Font.rct
+1992	Art\ckptart\F-18A-type\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\F-18A-type\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18A-type\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\F-18A-type\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18A-type\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\F-18A-type\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18A-type\3dFont\Mfd_Font.gif
+4573	Art\ckptart\F-18A-type\3dFont\Mfd_Font.rct
+3526	Art\ckptart\F-18A-type\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\F-18A-type\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18A-type\3dFont\Rwr_Font.gif
+4568	Art\ckptart\F-18A-type\3dFont\Rwr_Font.rct
+2141	Art\ckptart\F-18A-type\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\F-18A-type\3dFont\Rwr_Font_d.rct
+13859	Art\ckptart\F-18B\3dButtons.dat
+7018	Art\ckptart\F-18B\3dCkpit.dat
+2900	Art\ckptart\F-18B\3dFont\Ded_Font.gif
+4573	Art\ckptart\F-18B\3dFont\Ded_Font.rct
+2892	Art\ckptart\F-18B\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\F-18B\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18B\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18B\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18B\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18B\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18B\3dFont\Hud_Font.gif
+4573	Art\ckptart\F-18B\3dFont\Hud_Font.rct
+1992	Art\ckptart\F-18B\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\F-18B\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18B\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\F-18B\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18B\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\F-18B\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18B\3dFont\Mfd_Font.gif
+4573	Art\ckptart\F-18B\3dFont\Mfd_Font.rct
+3526	Art\ckptart\F-18B\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\F-18B\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18B\3dFont\Rwr_Font.gif
+4568	Art\ckptart\F-18B\3dFont\Rwr_Font.rct
+2141	Art\ckptart\F-18B\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\F-18B\3dFont\Rwr_Font_d.rct
+13858	Art\ckptart\F-18C RAAF\3dButtons.dat
+6993	Art\ckptart\F-18C RAAF\3dCkpit.dat
+2900	Art\ckptart\F-18C RAAF\3dFont\Ded_Font.gif
+4573	Art\ckptart\F-18C RAAF\3dFont\Ded_Font.rct
+2892	Art\ckptart\F-18C RAAF\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\F-18C RAAF\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18C RAAF\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18C RAAF\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18C RAAF\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18C RAAF\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18C RAAF\3dFont\Hud_Font.gif
+4573	Art\ckptart\F-18C RAAF\3dFont\Hud_Font.rct
+1992	Art\ckptart\F-18C RAAF\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\F-18C RAAF\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18C RAAF\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\F-18C RAAF\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18C RAAF\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\F-18C RAAF\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18C RAAF\3dFont\Mfd_Font.gif
+4573	Art\ckptart\F-18C RAAF\3dFont\Mfd_Font.rct
+3526	Art\ckptart\F-18C RAAF\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\F-18C RAAF\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18C RAAF\3dFont\Rwr_Font.gif
+4568	Art\ckptart\F-18C RAAF\3dFont\Rwr_Font.rct
+2141	Art\ckptart\F-18C RAAF\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\F-18C RAAF\3dFont\Rwr_Font_d.rct
+31326	Art\ckptart\F-18C\3dButtons.dat
+9549	Art\ckptart\F-18C\3dCkpit.dat
+2900	Art\ckptart\F-18C\3dFont\Ded_Font.gif
+4345	Art\ckptart\F-18C\3dFont\Ded_Font.rct
+3311	Art\ckptart\F-18C\3dFont\Ded_Font_d.gif
+3336	Art\ckptart\F-18C\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18C\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18C\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18C\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18C\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18C\3dFont\Hud_Font.gif
+4345	Art\ckptart\F-18C\3dFont\Hud_Font.rct
+3311	Art\ckptart\F-18C\3dFont\Hud_Font_d.gif
+3336	Art\ckptart\F-18C\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18C\3dFont\Hud_Warn_Font.gif
+4028	Art\ckptart\F-18C\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18C\3dFont\Hud_Warn_Font_d.gif
+4460	Art\ckptart\F-18C\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18C\3dFont\Mfd_Font.gif
+4345	Art\ckptart\F-18C\3dFont\Mfd_Font.rct
+3311	Art\ckptart\F-18C\3dFont\Mfd_Font_d.gif
+3336	Art\ckptart\F-18C\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18C\3dFont\Rwr_Font.gif
+4340	Art\ckptart\F-18C\3dFont\Rwr_Font.rct
+3311	Art\ckptart\F-18C\3dFont\Rwr_Font_d.gif
+3336	Art\ckptart\F-18C\3dFont\Rwr_Font_d.rct
+13858	Art\ckptart\F-18D\3dButtons.dat
+9429	Art\ckptart\F-18D\3dCkpit.dat
+2900	Art\ckptart\F-18D\3dFont\Ded_Dont.gif
+4573	Art\ckptart\F-18D\3dFont\Ded_Dont.rct
+2892	Art\ckptart\F-18D\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\F-18D\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18D\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18D\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18D\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18D\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18D\3dFont\Hud_Font.gif
+4573	Art\ckptart\F-18D\3dFont\Hud_Font.rct
+1992	Art\ckptart\F-18D\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\F-18D\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18D\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\F-18D\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18D\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\F-18D\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18D\3dFont\Mfd_Font.gif
+4573	Art\ckptart\F-18D\3dFont\Mfd_Font.rct
+3526	Art\ckptart\F-18D\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\F-18D\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18D\3dFont\Rwr_Font.gif
+4568	Art\ckptart\F-18D\3dFont\Rwr_Font.rct
+2141	Art\ckptart\F-18D\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\F-18D\3dFont\Rwr_Font_d.rct
+13858	Art\ckptart\F-18E-type\3dButtons.dat
+9433	Art\ckptart\F-18E-type\3dCkpit.dat
+2900	Art\ckptart\F-18E-type\3dFont\Ded_Font.gif
+4573	Art\ckptart\F-18E-type\3dFont\Ded_Font.rct
+2892	Art\ckptart\F-18E-type\3dFont\Ded_Font_d.gif
+3516	Art\ckptart\F-18E-type\3dFont\Ded_Font_d.rct
+2462	Art\ckptart\F-18E-type\3dFont\Hud_Bigger_Font.gif
+4583	Art\ckptart\F-18E-type\3dFont\Hud_Bigger_Font.rct
+2314	Art\ckptart\F-18E-type\3dFont\Hud_Bigger_Font_d.gif
+1976	Art\ckptart\F-18E-type\3dFont\Hud_Bigger_Font_d.rct
+2031	Art\ckptart\F-18E-type\3dFont\Hud_Font.gif
+4573	Art\ckptart\F-18E-type\3dFont\Hud_Font.rct
+1992	Art\ckptart\F-18E-type\3dFont\Hud_Font_d.gif
+1969	Art\ckptart\F-18E-type\3dFont\Hud_Font_d.rct
+1068	Art\ckptart\F-18E-type\3dFont\Hud_Warn_Font.gif
+4253	Art\ckptart\F-18E-type\3dFont\Hud_Warn_Font.rct
+2244	Art\ckptart\F-18E-type\3dFont\Hud_Warn_Font_d.gif
+4685	Art\ckptart\F-18E-type\3dFont\Hud_Warn_Font_d.rct
+2025	Art\ckptart\F-18E-type\3dFont\Mfd_Font.gif
+4573	Art\ckptart\F-18E-type\3dFont\Mfd_Font.rct
+3526	Art\ckptart\F-18E-type\3dFont\Mfd_Font_d.gif
+3501	Art\ckptart\F-18E-type\3dFont\Mfd_Font_d.rct
+2016	Art\ckptart\F-18E-type\3dFont\Rwr_Font.gif
+4568	Art\ckptart\F-18E-type\3dFont\Rwr_Font.rct
+2141	Art\ckptart\F-18E-type\3dFont\Rwr_Font_d.gif
+2029	Art\ckptart\F-18E-type\3dFont\Rwr_Font_d.rct
+35129	Art\ckptart\F-2A\3dButtons.dat
+10552	Art\ckptart\F-2A\3dCkpit.dat
+27621	Art\ckptart\F-4\3dButtons.dat
+7090	Art\ckptart\F-4\3dCkpit.dat
+35830	Art\ckptart\F-CK-1C\3dButtons.dat
+10337	Art\ckptart\F-CK-1C\3dCkpit.dat
+35830	Art\ckptart\F-CK-1D\3dButtons.dat
+10337	Art\ckptart\F-CK-1D\3dCkpit.dat
+19985	Art\ckptart\Menu.dat
+20602	Art\ckptart\MiG-29\3dButtons.dat
+9858	Art\ckptart\MiG-29\3dCkpit.dat
+17889	Art\ckptart\Mirage 2000-5-type\3dButtons.dat
+5278	Art\ckptart\Mirage 2000-5-type\3dCkpit.dat
+19714	Art\ckptart\Mirage 2000C-type\3dButtons.dat
+7826	Art\ckptart\Mirage 2000C-type\3dCkpit.dat
+22206	Art\ckptart\Mirage 2000D\3dButtons.dat
+5271	Art\ckptart\Mirage 2000D\3dCkpit.dat
+44739404	Art\ckptart\MovingMap\COLOR_DEM_Map.dds
+178957132	Art\ckptart\MovingMap\GNC_Map.dds
+178957132	Art\ckptart\MovingMap\GRAYSCALE_DEM_Map.dds
+178957132	Art\ckptart\MovingMap\HILLSHADE_Map.dds
+178957132	Art\ckptart\MovingMap\SATELLITE_Map.dds
+1066	Art\ckptart\OtwFonts.dat
+21389	Art\ckptart\Saab 37\3dButtons.dat
+9741	Art\ckptart\Saab 37\3dCkpit.dat
+14781	Art\ckptart\Tornado ECR G\3dButtons.dat
+10019	Art\ckptart\Tornado ECR G\3dCkpit.dat
+14781	Art\ckptart\Tornado ECR I\3dButtons.dat
+10019	Art\ckptart\Tornado ECR I\3dCkpit.dat
+14781	Art\ckptart\Tornado IDS G\3dButtons.dat
+10021	Art\ckptart\Tornado IDS G\3dCkpit.dat
+14781	Art\ckptart\Tornado IDS I\3dButtons.dat
+10019	Art\ckptart\Tornado IDS I\3dCkpit.dat
+14781	Art\ckptart\Tornado\3dButtons.dat
+9963	Art\ckptart\Tornado\3dCkpit.dat
 FE2D9FAFEF6047E202B23DBD15A42FDBD6534343CD0FC3F1BBB455CE56A6D7CE	Art\Resource\Select.irc
 B92582472C309016F1A72CB65125DBB464966A3CD6049E000CFA3292DD73B096	Art\Splash\Enter0_16x10.jpg
 BDA45A307F5216E803EBE77B28FD7919E72EC4C2077764F4BE18343D706F3CA2	Art\Splash\Enter0_16x9.jpg
@@ -253,7 +756,6 @@ D10984CD9C027CE115CE7EDDF1D4A1F5EA6CCE450FDA0289D0C036373079964E	Sim\Acdata\F-4F
 B768248A8DD4DF2867499A7587E8FC37BE736CA42C66F4E1086F126127299F8D	Sim\Acdata\F-4G.txtpb
 14B284F682DECBA61FFBAAEB9E0876CD91DF106FA1EF15A48DA1EA9531E8E5EC	Sim\Acdata\F-4M RAF.txtpb
 B9FAD4EDBD15247AA6FB40A60FF5F88C5E0DE386E0FC3489973F956978BC4FBF	Sim\Acdata\F-5A.txtpb
-35FCB9B9E98C8AA6F1A1CA00F13D964C22621D3BAD427B95D2028B1E27A54580	Sim\Acdata\F-5E.txtpb
 9DEC4267E3A49F3B9F2D940A7C0467A52C0DDD8DA7F6323F9A818DC1DEB5C2C1	Sim\Acdata\F-CK-1C.txtpb
 C1D89316B4F31F9F89D80361DF8F91A16CE92F772EBCE76063F5AF3616E90D06	Sim\Acdata\F-CK-1D.txtpb
 C24AACEB00C92E861D6AB82D98186A148BC974D22B0ACD23EBDCE4E42B0E3D0E	Sim\Acdata\FA-2.txtpb

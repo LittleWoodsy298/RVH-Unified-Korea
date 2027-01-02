@@ -1,0 +1,342 @@
+{
+  "Materials": [
+    {
+      "Name": "F5E_Panel",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightInstrumentsCallback": 1.0,
+            "floodInstrumentsCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Panel_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Panel_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Panel_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Panel_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_Panel_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Parts",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightInstrumentsCallback": 1.0,
+            "floodInstrumentsCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Parts_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Parts_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Parts_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Parts_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_Parts_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Console",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightPrimaryConsoleCallback": 1.0,
+            "floodConsoleCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Parts_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Parts_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Parts_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Parts_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_Parts_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_ConTop",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightPrimaryConsoleCallback": 1.0,
+            "floodConsoleCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_ConTop_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_ConTop_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_ConTop_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_ConTop_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_ConTop_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Body",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "floodInstrumentsCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Body_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Body_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Body_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Body_Flood.dds",
+          "Slot": 16
+        }
+      ]
+    },
+    {
+      "Name": "F5E_BodyC",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "floodConsoleCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Body_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Body_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Body_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Body_Flood.dds",
+          "Slot": 16
+        }
+      ]
+    }
+  ]
+}

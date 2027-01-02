@@ -1,0 +1,313 @@
+{
+  "Materials": [
+    {
+      "Name": "F5E_Parts",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightInstrumentsCallback": 1.0,
+            "floodInstrumentsCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Parts_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Parts_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Parts_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Parts_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_Parts_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Console",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "backlightPrimaryConsoleCallback": 1.0,
+            "floodConsoleCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Parts_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Parts_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Parts_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Parts_Flood.dds",
+          "Slot": 16
+        },
+        {
+          "File": "F5E_Parts_Emission.dds",
+          "Slot": 17
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Lights",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "PixelShader": {
+        "GenMask": 1
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "emissionIntensity": 0.8
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-DefaultAlpha"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Lights.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Lights.dds",
+          "Slot": 3
+        },
+        {
+          "File": "F5E_Lights_ARMW.dds",
+          "Slot": 1
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Move",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "floodInstrumentsCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Move_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Move_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Move_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Move_Flood.dds",
+          "Slot": 16
+        }
+      ]
+    },
+    {
+      "Name": "F5E_MoveC",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "ShaderParams": [
+        {
+          "Constants": {
+            "floodConsoleCallback": 1.0,
+            "floodMutualIntensity": 0.05
+          },
+          "Layout": "PBR1",
+          "Slot": 3,
+          "Unit": [
+            "PS"
+          ]
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Cockpit-Flood-Light"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Move_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Move_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Move_Normal.dds",
+          "Slot": 2
+        },
+        {
+          "File": "F5E_Move_Flood.dds",
+          "Slot": 16
+        }
+      ]
+    },
+    {
+      "Name": "F5E_Glass",
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 0,
+        "SlopeScaledDepthBias": 0
+      },
+      "Samplers": [
+        {
+          "Address": "WRAP",
+          "Filter": "ANISOTROPIC",
+          "MaxAnisotropy": 16,
+          "Slot": 0,
+          "Unit": "PS"
+        }
+      ],
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR-Glass-ARMW"
+      },
+      "Textures": [
+        {
+          "File": "F5E_Glass_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "F5E_Glass_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "F5E_Glass_Normal.dds",
+          "Slot": 2
+        }
+      ]
+    }
+  ]
+}
