@@ -330,15 +330,15 @@ The ship mixes are eight unit types of our own in the shared database. They only
 
 | Group (object id) | `Falcon4_CT.xml` | `Falcon4_UCD.xml` | Team |
 |---|---|---|---|
-| Liaoning group (7101) | 5428 | 663 | PRC |
-| Barrier west and centre (7102, 7103) | 5429 | 664 | PRC |
+| Liaoning group (7101) | 5467 | 682 | PRC |
+| Barrier west and centre (7102, 7103) | 5468 | 683 | PRC |
 | Barrier east and northern blocking force (7104, 7105) | 5408, Woody's Type 054A pair | 655 | PRC |
-| Vanguard (7106) and reserve (7109), landing ships | 5431 | 666 | Fleet A, fleet B |
-| Main force 1 (7107) and 2 (7108), landing ships | 5432 | 667 | Fleet A, fleet B |
-| Vanguard escorts (8460) | 5430 | 665 | PRC |
-| Main force 1 escorts (8461) | 5433 | 668 | PRC |
-| Main force 2 escorts (8462) | 5435 | 674 | PRC |
-| Reserve escorts (8463) | 5436 | 675 | PRC |
+| Vanguard (7106) and reserve (7109), landing ships | 5470 | 685 | Fleet A, fleet B |
+| Main force 1 (7107) and 2 (7108), landing ships | 5471 | 686 | Fleet A, fleet B |
+| Vanguard escorts (8460) | 5469 | 684 | PRC |
+| Main force 1 escorts (8461) | 5472 | 687 | PRC |
+| Main force 2 escorts (8462) | 5474 | 693 | PRC |
+| Reserve escorts (8463) | 5475 | 694 | PRC |
 
 Landing ships and escorts need separate types, because BMS refills a group to its full type when a campaign starts. The three-ship escort groups differ only in the name of their Sovremenny.
 
@@ -410,14 +410,14 @@ They belong to team 4 (CIS), which is this campaign's neutral side. Until 31 Dec
 - **Team:** 4, like the merchant ships, so nobody should attack them. The PRC team would make them targets.
 - **Maritime border:** 21 boats were moved by hand in Mission Commander to keep them on the PRC side, and boats near the border only roam west of it. The scripts use an estimated border, worked out from where the boats were left.
 - **Movement:** each boat wanders within about 13 km of its start. BMS will probably replace that with its own patrol box, as it does for the warships.
-- **Database:** two unit types of our own, one boat each: `Falcon4_CT.xml` 5437 (small) and 5438 (large), `Falcon4_UCD.xml` 670 and 671. Woody's own fishing boat groups are pairs, so they aren't used here.
+- **Database:** two unit types of our own, one boat each: `Falcon4_CT.xml` 5476 (small) and 5477 (large), `Falcon4_UCD.xml` 689 and 690. Woody's own fishing boat groups are pairs, so they aren't used here.
 
 ## Neutral side
 
 Set up on 30 December 2026. The CIS team (4) is this campaign's neutral side. It was the NATO team (7) until 31 December 2026: see "Why the neutral side is team 4" below.
 
 - **Relations:** friendly (2) with every other team, both ways. In a test with copies of a played save, the U-ROK and PRC saw the cargo ships on the 2D map only when the neutral side was friendly or allied.
-- **Trawlers:** `UnitIcon` is 0 instead of 10106 for our two entries in `Falcon4_UCD.xml` (670 and 671), which should keep them off the map for every side. In the old Falcon source code, icon 0 means no icon. BMS may differ. They are still there in 3D.
+- **Trawlers:** `UnitIcon` is 0 instead of 10106 for our two entries in `Falcon4_UCD.xml` (689 and 690), which should keep them off the map for every side. In the old Falcon source code, icon 0 means no icon. BMS may differ. They are still there in 3D.
 - **Former Russian territory:** all 59 places around Vladivostok belong to the neutral side. The neutral side is both their current and their first owner.
 - **Name:** `Neutral`, in both places the campaign file stores it: at `0x1C5` in the team's `tea` record and at `0x3FA` in `cmp`. The shared text still calls team 7 "Neutral" and team 4 "CIS" in all six campaigns, so a screen that uses it would show the wrong name here. It's in `TXT_COUNTRY_7` and `TXT_TEAM_7` in both copies of `Theater.irc`, and lines 47, 3707, 3717, 3960 to 3962 and 3964 in `Campaign/Strings.txt`. The other campaign files still have `NATO` stored inside them.
 - **Flag:** solid gray since 1 January 2027, green before (not seen in BMS yet). The flag number is 0, at `0x1C2` in the `tea` record and `0x3F8` in `cmp`. BMS has a fixed list of eight flags: 0 Swiss, 1 US, 2 ROK, 3 Japan, 4 CIS, 5 PRC, 6 DPRK, 7 NATO. We recolored the four Swiss flag pictures (`OOB_FLAGS_SWISS`, `_DRK`, `_HRZ` and `SMFLGS_SWISS`) in `Art/_FHD/Main.rsc`. That file is shared, but no side in the other campaigns uses flag 0, apart from the unused team 0. The low-resolution menus use default Korea's pictures, so they would show the Swiss flag.
@@ -473,7 +473,7 @@ How it is set up:
 - **700th Commando Regiment:** both battalions stay active, because they are in two separate places.
 - **Split brigades:** a brigade and its battalions have to share the same inactive marking. So each of the ten brigades with a token battalion is now two units with the same name: one active, and one inactive with the rest (ids 8380 to 8389). The 71st (id 8390) and the brigades split around Seoul (ids 8391 to 8396) are set up in the same way.
 - **Arrivals:** in the old FreeFalcon source, a battalion only arrives if its own side holds the nearest objective within 25 km.
-- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5434 and `Falcon4_UCD.xml` 669. It started as a copy of no. 239 without its M48A5 tanks. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
+- **K200 battalion:** 50 of the battalions use a new type in the shared database, "ROK Mech (K200)", `Falcon4_CT.xml` 5473 and `Falcon4_UCD.xml` 688. It started as a copy of no. 239 without its M48A5 tanks. Only this campaign uses the type. `Save4.cam` needs it, so always share the save and both files together.
 - **K200 battalion, TOWs:** it has 33 M113, 3 K263, 3 M106, 6 HMMWV TOW and 3 HEMTT. Three TOWs were added after the fifth playtest, because the Dragons on the M113s reach 1 km and the TOWs 4 km. A first version added trucks instead of TOWs and cut three M113s. It was corrected later on 30 December 2026: `VehicleCtIdx_14` is 29 (M113) and `VehicleCtIdx_15` is 535 (HMMWV TOW). All 16 vehicle slots are full, so any further vehicle has to replace another. The vehicle counts in the save didn't change.
 - **Air defense battalions:** the four of them stand alone with the order default Korea uses for its air defense sites, so they will probably stay where they are.
 
@@ -493,7 +493,7 @@ Installed after the sixth playtest, on 30 December 2026. The ROK had too much ar
 | 92nd Mechanized | 7247 | Town changed from Sinanju to Mundok. Routes unchanged. |
 
 - **Pyongyang North, not Pyongyang,** for the 16th: four other brigades already have Pyongyang as their town.
-- **Air assault battalions:** `Falcon4_UCD.xml` 673 has two extra TOW slots (680) and one extra AT-3 slot (567), three squads each. Its tracked and wheeled hit scores went from 15 to 25 and its tracked range from 3 to 4, like the stock infantry battalion 229, which also has TOWs. All ten battalions then in `Save4.cam` had their vehicle count raised to match (`0x3FFFFFFF` at `0x23`). Only this campaign uses the type, but the file is shared.
+- **Air assault battalions:** `Falcon4_UCD.xml` 692 has two extra TOW slots (680) and one extra AT-3 slot (567), three squads each. Its tracked and wheeled hit scores went from 15 to 25 and its tracked range from 3 to 4, like the stock infantry battalion 229, which also has TOWs. All ten battalions then in `Save4.cam` had their vehicle count raised to match (`0x3FFFFFFF` at `0x23`). Only this campaign uses the type, but the file is shared.
 
 ## PRC ground forces in the north
 
@@ -513,7 +513,7 @@ How it is set up:
 The brigades, orders, landing hours and equipment are in the PRC plan. Placed on 30 December 2026. Object ids are 8405 to 8443 for the ground units and 8444 for the helicopter squadron.
 
 - **Later landings:** the +12 and +18 battalions appear south of Onch'on, the others near the river mouth.
-- **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5439, copied from the ZBD-86A), ZTD-05 (vehicle 5440, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5441 and 5442.
+- **New database entries**, shared by all six campaigns: ZBD-05 (vehicle 5478, copied from the ZBD-86A), ZTD-05 (vehicle 5479, copied from the PT-76, with the 105 mm gun's ammunition and the M60A3's combat values), and the battalions 5480 and 5481.
 - **Fixed orders:** all 14 brigade records had them (`0x12A`), and the last two lost them after the sixth playtest, because the landing towns have priority 15 or less and BMS could send the brigades elsewhere. We don't know yet whether they work for brigades that arrive later.
 - **Helicopters:** 11 Mi-28s at Kwail Airbase, half the database's 22, standing in for the Z-10. The squadron number, 7, is a placeholder. **BMS will probably refill it to 22:** the Liaoning's Mi-8 squadron is set to 12 in this file, but had 21 about three hours into a playtest. Keeping it at 11 would need a separate squadron type in the database.
 - **Division numbers:** 101 for the 1st and 5th Amphibious and 124 for the 124th and 125th, standing for the two old amphibious divisions. 101 is used because the engineers around Dandong already have division 1. The Marines have none.

@@ -967,12 +967,12 @@ auxaero {
     damage_no_restart_threshold: 3
     damage_hit_threshold: 40
     complex_nozzle: 1
-    anim_exh_noz_idle: 5
-    anim_exh_noz_min: 19
-    anim_exh_noz_max: 5
-    anim_exh_noz_ab: 15
-    anim_exh_noz_abmax: 15
-    anim_exh_noz_rate: 50
+    anim_exh_noz_idle: 0
+    anim_exh_noz_min: 14.2
+    anim_exh_noz_max: 0
+    anim_exh_noz_ab: 0
+    anim_exh_noz_abmax: 0
+    anim_exh_noz_rate: 10
     prop_engine_switch_states: 0
     anim_engine_rpm_mult: 975
     heat_blur_shift: 4
@@ -1247,9 +1247,9 @@ auxaero {
     static_aar_probe: true
     receiver_refuel_service: REFUEL_DROGUE
     refuel_location {
-      x: 24.5
-      y: 3.3
-      z: -2.6
+      x: 24.62
+      y: 3.01
+      z: -2.53
     } 
     refuel_speed_kts: 315
     refuel_altitude_ft: 20000
@@ -1302,7 +1302,7 @@ auxaero {
     avionics_radar_vs_mode: true
     avionics_radar_lrs_mode: true
     avionics_radar_uls_mode: true
-    avionics_color_mfd: true
+    avionics_color_mfd: false
     avionics_gray_scale_gm: true
     avionics_activate_mfd_boot: 1
     avionics_mmc_upgrade: true
@@ -1565,7 +1565,7 @@ auxaero {
     hardpoint_grp: "J-10A_centre"
     hardpoint_grp: "J-10A_body"
     hardpoint_grp: "J-10A_inner"
-    hardpoint_grp: "J-10A_mid"
+    hardpoint_grp: "J-10A_midR"
     hardpoint_grp: "J-10A_tip"
     hardpoint_grp: "J-10A_podL"
     hardpoint_grp: "J-10A_podR"

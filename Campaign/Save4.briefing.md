@@ -112,12 +112,12 @@ Don't reopen these unless your user asks.
 
   | File | Our entries | For |
   |---|---|---|
-  | `Falcon4_CT.xml` | 5428 to 5442 | Naval groups, K200 battalion, fishing boats, landing force |
-  | `Falcon4_VCD.xml` | 488 and 489 | ZBD-05 and ZTD-05 |
-  | `Falcon4_UCD.xml` | 663 to 675 | The units in `Falcon4_CT.xml` |
+  | `Falcon4_CT.xml` | 5467 to 5481 | Naval groups, K200 battalion, fishing boats, landing force |
+  | `Falcon4_VCD.xml` | 507 and 508 | ZBD-05 and ZTD-05 |
+  | `Falcon4_UCD.xml` | 682 to 694 | The units in `Falcon4_CT.xml` |
 
-- **Our numbers changed on 30 and again on 31 December 2026,** when `main` was merged, because Woody's new units use the old ones. New entries go at the end of each file. Before the next merge, check whether `main` has added entries with the same numbers.
-- **Playtest saves from before the latest merge (31 December, 5428 to 5442) may crash on load.** Start a new campaign instead.
+- **Our numbers changed on 30 and 31 December 2026 and again on 1 January 2027,** when `main` was merged, because Woody's new units use the old ones. New entries go at the end of each file. Before the next merge, check whether `main` has added entries with the same numbers.
+- **Playtest saves from before the latest merge (1 January 2027, 5467 to 5481) may crash on load.** Start a new campaign instead.
 - **Shared files need Woody's agreement.** Tell your user when a change touches one.
 - **Commit, push or merge only when your user asks,** and leave out playtest saves (`Save-Day ...`, `Auto Save...`, `Neutral test ...`, `Landing test ...`).
 - **The repository is public.** No names, email addresses or folder paths from anyone's PC.

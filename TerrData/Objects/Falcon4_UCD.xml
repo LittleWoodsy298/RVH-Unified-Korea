@@ -54892,7 +54892,1166 @@
         <UnitIcon>10141</UnitIcon>
     </UCD>
     <UCD Num="663">
-        <CtIdx>5428</CtIdx>
+        <CtIdx>5430</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5429</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Avante</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="664">
+        <CtIdx>5432</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5431</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Porter</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="665">
+        <CtIdx>5434</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5433</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Coach Bus</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="666">
+        <CtIdx>5436</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5435</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Car 2</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="667">
+        <CtIdx>5438</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5437</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Avante Black</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="668">
+        <CtIdx>5440</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5439</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Avante Silver</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="669">
+        <CtIdx>5442</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5441</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Avante Red</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="670">
+        <CtIdx>5444</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5443</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Avante Blue</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="671">
+        <CtIdx>5446</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5445</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Car 2 Silver</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="672">
+        <CtIdx>5448</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5447</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Car 2 White</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="673">
+        <CtIdx>5450</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5449</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Car 2 Black</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="674">
+        <CtIdx>5452</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5451</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Car 2 Blue</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="675">
+        <CtIdx>5454</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5453</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Coach Bus Blue</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="676">
+        <CtIdx>5456</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5455</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Coach Bus Red</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="677">
+        <CtIdx>5458</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5457</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Coach Bus Green</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="678">
+        <CtIdx>5460</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5459</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Porter Blue</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="679">
+        <CtIdx>5462</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5461</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Porter Brown</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="680">
+        <CtIdx>5464</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5463</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Porter Silver</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="681">
+        <CtIdx>5466</CtIdx>
+        <ElementCount_0>1</ElementCount_0>
+        <VehicleCtIdx_0>5465</VehicleCtIdx_0>
+        <Flags>12</Flags>
+        <Name>Hyundai Porter Black</Name>
+        <MoveType>2</MoveType>
+        <MoveSpeed>60</MoveSpeed>
+        <MaxRange>0</MaxRange>
+        <Fuel>0</Fuel>
+        <FuelRate>0</FuelRate>
+        <PtDataIdx>0</PtDataIdx>
+        <RoleScore_0>100</RoleScore_0>
+        <MainRole>0</MainRole>
+        <Hit_NoMove>0</Hit_NoMove>
+        <Hit_Foot>0</Hit_Foot>
+        <Hit_Wheeled>0</Hit_Wheeled>
+        <Hit_Tracked>0</Hit_Tracked>
+        <Hit_LowAir>0</Hit_LowAir>
+        <Hit_Air>0</Hit_Air>
+        <Hit_Naval>0</Hit_Naval>
+        <Hit_Rail>0</Hit_Rail>
+        <Str_NoMove>0</Str_NoMove>
+        <Str_Foot>0</Str_Foot>
+        <Str_Wheeled>0</Str_Wheeled>
+        <Str_Tracked>0</Str_Tracked>
+        <Str_LowAir>0</Str_LowAir>
+        <Str_Air>0</Str_Air>
+        <Str_Naval>0</Str_Naval>
+        <Str_Rail>0</Str_Rail>
+        <Rng_NoMove>0</Rng_NoMove>
+        <Rng_Foot>0</Rng_Foot>
+        <Rng_Wheeled>0</Rng_Wheeled>
+        <Rng_Tracked>0</Rng_Tracked>
+        <Rng_LowAir>0</Rng_LowAir>
+        <Rng_Air>0</Rng_Air>
+        <Rng_Naval>0</Rng_Naval>
+        <Rng_Rail>0</Rng_Rail>
+        <Det_NoMove>20.0</Det_NoMove>
+        <Det_Foot>1.0</Det_Foot>
+        <Det_Wheeled>3.0</Det_Wheeled>
+        <Det_Tracked>2.0</Det_Tracked>
+        <Det_LowAir>3.0</Det_LowAir>
+        <Det_Air>5.0</Det_Air>
+        <Det_Naval>4.0</Det_Naval>
+        <Det_Rail>3.0</Det_Rail>
+        <Dam_None>0</Dam_None>
+        <Dam_Penetration>30</Dam_Penetration>
+        <Dam_HighExplosive>30</Dam_HighExplosive>
+        <Dam_Heave>0</Dam_Heave>
+        <Dam_Incendairy>30</Dam_Incendairy>
+        <Dam_Proximity>30</Dam_Proximity>
+        <Dam_Kinetic>30</Dam_Kinetic>
+        <Dam_Hydrostatic>0</Dam_Hydrostatic>
+        <Dam_Chemical>30</Dam_Chemical>
+        <Dam_Nuclear>30</Dam_Nuclear>
+        <Dam_Other>0</Dam_Other>
+        <RadarVehicle>255</RadarVehicle>
+        <SquadronStoresIdx>0</SquadronStoresIdx>
+        <UnitIcon>10158</UnitIcon>
+    </UCD>
+    <UCD Num="682">
+        <CtIdx>5467</CtIdx>
         <ElementName_0>CV-16 Liaoning</ElementName_0>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
@@ -54973,8 +56132,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10100</UnitIcon>
     </UCD>
-    <UCD Num="664">
-        <CtIdx>5429</CtIdx>
+    <UCD Num="683">
+        <CtIdx>5468</CtIdx>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
         <ElementCount_2>1</ElementCount_2>
@@ -55042,8 +56201,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10101</UnitIcon>
     </UCD>
-    <UCD Num="665">
-        <CtIdx>5430</CtIdx>
+    <UCD Num="684">
+        <CtIdx>5469</CtIdx>
         <ElementName_0>Hangzhou</ElementName_0>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
@@ -55114,8 +56273,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10101</UnitIcon>
     </UCD>
-    <UCD Num="666">
-        <CtIdx>5431</CtIdx>
+    <UCD Num="685">
+        <CtIdx>5470</CtIdx>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
         <ElementCount_2>1</ElementCount_2>
@@ -55195,8 +56354,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10104</UnitIcon>
     </UCD>
-    <UCD Num="667">
-        <CtIdx>5432</CtIdx>
+    <UCD Num="686">
+        <CtIdx>5471</CtIdx>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
         <ElementCount_2>1</ElementCount_2>
@@ -55273,8 +56432,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10104</UnitIcon>
     </UCD>
-    <UCD Num="668">
-        <CtIdx>5433</CtIdx>
+    <UCD Num="687">
+        <CtIdx>5472</CtIdx>
         <ElementName_0>Taizhou</ElementName_0>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
@@ -55348,8 +56507,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10101</UnitIcon>
     </UCD>
-    <UCD Num="669">
-        <CtIdx>5434</CtIdx>
+    <UCD Num="688">
+        <CtIdx>5473</CtIdx>
         <ElementCount_0>3</ElementCount_0>
         <ElementCount_1>3</ElementCount_1>
         <ElementCount_2>3</ElementCount_2>
@@ -55443,8 +56602,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10009</UnitIcon>
     </UCD>
-    <UCD Num="670">
-        <CtIdx>5437</CtIdx>
+    <UCD Num="689">
+        <CtIdx>5476</CtIdx>
         <ElementCount_0>1</ElementCount_0>
         <VehicleCtIdx_0>5405</VehicleCtIdx_0>
         <Description>PRC Fishing Boat, Small</Description>
@@ -55506,8 +56665,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>0</UnitIcon>
     </UCD>
-    <UCD Num="671">
-        <CtIdx>5438</CtIdx>
+    <UCD Num="690">
+        <CtIdx>5477</CtIdx>
         <ElementCount_0>1</ElementCount_0>
         <VehicleCtIdx_0>5397</VehicleCtIdx_0>
         <Description>PRC Fishing Boat, Large</Description>
@@ -55569,8 +56728,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>0</UnitIcon>
     </UCD>
-    <UCD Num="672">
-        <CtIdx>5441</CtIdx>
+    <UCD Num="691">
+        <CtIdx>5480</CtIdx>
         <ElementCount_0>3</ElementCount_0>
         <ElementCount_1>3</ElementCount_1>
         <ElementCount_2>3</ElementCount_2>
@@ -55583,17 +56742,17 @@
         <ElementCount_9>3</ElementCount_9>
         <ElementCount_10>3</ElementCount_10>
         <ElementCount_11>2</ElementCount_11>
-        <VehicleCtIdx_0>5439</VehicleCtIdx_0>
-        <VehicleCtIdx_1>5439</VehicleCtIdx_1>
-        <VehicleCtIdx_2>5439</VehicleCtIdx_2>
-        <VehicleCtIdx_3>5439</VehicleCtIdx_3>
-        <VehicleCtIdx_4>5439</VehicleCtIdx_4>
-        <VehicleCtIdx_5>5439</VehicleCtIdx_5>
-        <VehicleCtIdx_6>5439</VehicleCtIdx_6>
-        <VehicleCtIdx_7>5439</VehicleCtIdx_7>
-        <VehicleCtIdx_8>5439</VehicleCtIdx_8>
-        <VehicleCtIdx_9>5440</VehicleCtIdx_9>
-        <VehicleCtIdx_10>5440</VehicleCtIdx_10>
+        <VehicleCtIdx_0>5478</VehicleCtIdx_0>
+        <VehicleCtIdx_1>5478</VehicleCtIdx_1>
+        <VehicleCtIdx_2>5478</VehicleCtIdx_2>
+        <VehicleCtIdx_3>5478</VehicleCtIdx_3>
+        <VehicleCtIdx_4>5478</VehicleCtIdx_4>
+        <VehicleCtIdx_5>5478</VehicleCtIdx_5>
+        <VehicleCtIdx_6>5478</VehicleCtIdx_6>
+        <VehicleCtIdx_7>5478</VehicleCtIdx_7>
+        <VehicleCtIdx_8>5478</VehicleCtIdx_8>
+        <VehicleCtIdx_9>5479</VehicleCtIdx_9>
+        <VehicleCtIdx_10>5479</VehicleCtIdx_10>
         <VehicleCtIdx_11>741</VehicleCtIdx_11>
         <Description>PLA amphibious mechanized battalion, ZBD-05</Description>
         <Flags>12</Flags>
@@ -55656,8 +56815,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10009</UnitIcon>
     </UCD>
-    <UCD Num="673">
-        <CtIdx>5442</CtIdx>
+    <UCD Num="692">
+        <CtIdx>5481</CtIdx>
         <ElementCount_0>3</ElementCount_0>
         <ElementCount_1>3</ElementCount_1>
         <ElementCount_2>3</ElementCount_2>
@@ -55748,8 +56907,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10017</UnitIcon>
     </UCD>
-    <UCD Num="674">
-        <CtIdx>5435</CtIdx>
+    <UCD Num="693">
+        <CtIdx>5474</CtIdx>
         <ElementName_0>Ningbo</ElementName_0>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>
@@ -55820,8 +56979,8 @@
         <SquadronStoresIdx>0</SquadronStoresIdx>
         <UnitIcon>10101</UnitIcon>
     </UCD>
-    <UCD Num="675">
-        <CtIdx>5436</CtIdx>
+    <UCD Num="694">
+        <CtIdx>5475</CtIdx>
         <ElementName_0>Fuzhou</ElementName_0>
         <ElementCount_0>1</ElementCount_0>
         <ElementCount_1>1</ElementCount_1>

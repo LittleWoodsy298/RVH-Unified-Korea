@@ -1,0 +1,31 @@
+{
+  "Materials": [
+    {
+      "Name": "4533-Car2",
+      "Textures": [
+        {
+          "File": "Car2_Albedo.dds",
+          "Slot": 0
+        },
+        {
+          "File": "Car2_ARMW.dds",
+          "Slot": 1
+        },
+        {
+          "File": "Car2_Normal.dds",
+          "Slot": 2
+        }
+      ],
+      "Flags": {
+        "Cull": "BACK",
+        "DepthBias": 0,
+        "ShadowCaster": 1,
+        "SlopeScaledDepthBias": 0
+      },
+      "Template": {
+        "File": "PBR",
+        "Material": "PBR"
+      }
+    }
+  ]
+}
