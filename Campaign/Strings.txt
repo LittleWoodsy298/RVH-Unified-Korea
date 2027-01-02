@@ -43,7 +43,7 @@
 44	CIS
 45	PRC
 46	U-DPRK
-47	NATO
+47	Neutral
 50	#0:#1:#2
 51	#0 km #1 of #2
 52	#0 nm #1 of #2
@@ -2067,7 +2067,7 @@
 3704	CIS
 3705	PRC
 3706	U-DPRK
-3707	NATO
+3707	Neutral
 3710	XX
 3711	U.S.
 3712	U-ROK
@@ -2075,7 +2075,7 @@
 3714	CIS
 3715	PRC
 3716	U-DPRK
-3717	NATO
+3717	Neutral
 3800	the
 3803	the
 3806	the
@@ -2124,10 +2124,10 @@
 3949	U-DPRK
 3952	U-DPRK
 3955	U-DPRK
-3960	NATO
-3961	NATO
-3962	NATO
-3964	NATO
+3960	Neutral
+3961	Neutral
+3962	Neutral
+3964	Neutral
 4000	Mission failed: 
 4001	Mission partial failure: 
 4002	Mission partial success: 

@@ -59,7 +59,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -77,7 +77,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -103,7 +103,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -121,7 +121,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -191,7 +191,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -209,7 +209,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -341,7 +341,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -517,7 +517,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -605,7 +605,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -649,7 +649,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -693,7 +693,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -737,7 +737,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -781,7 +781,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -913,7 +913,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -957,7 +957,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1000,8 +1000,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1045,7 +1045,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1089,7 +1089,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -1133,7 +1133,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1309,7 +1309,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1353,7 +1353,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1397,7 +1397,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1484,8 +1484,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -1573,7 +1573,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1617,7 +1617,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -1661,7 +1661,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -1705,7 +1705,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -2261,7 +2261,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -2279,7 +2279,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -2305,7 +2305,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -2323,7 +2323,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -2393,7 +2393,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -2411,7 +2411,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -2543,7 +2543,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -2719,7 +2719,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -2807,7 +2807,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -2851,7 +2851,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -2895,7 +2895,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -2939,7 +2939,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -2983,7 +2983,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -3115,7 +3115,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3159,7 +3159,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3202,8 +3202,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3247,7 +3247,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3291,7 +3291,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -3335,7 +3335,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3511,7 +3511,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3555,7 +3555,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3599,7 +3599,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3686,8 +3686,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -3775,7 +3775,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3819,7 +3819,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -3863,7 +3863,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -3907,7 +3907,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -4463,7 +4463,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -4481,7 +4481,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -4507,7 +4507,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -4525,7 +4525,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -4595,7 +4595,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -4613,7 +4613,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -4745,7 +4745,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -4921,7 +4921,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -5009,7 +5009,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -5053,7 +5053,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5097,7 +5097,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -5141,7 +5141,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -5185,7 +5185,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -5317,7 +5317,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5361,7 +5361,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5404,8 +5404,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5449,7 +5449,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5493,7 +5493,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -5537,7 +5537,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5713,7 +5713,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5757,7 +5757,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5801,7 +5801,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -5888,8 +5888,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -5977,7 +5977,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -6021,7 +6021,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -6065,7 +6065,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -6109,7 +6109,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -6665,11 +6665,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-50</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -6683,7 +6683,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>70</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -6693,7 +6693,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303833601</Flags>
+            <Flags>303858177</Flags>
         </AMIS_BARCAP1>
         <AMIS_BARCAP2>
             <MisType>2</MisType>
@@ -6709,11 +6709,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-50</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -6727,7 +6727,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>70</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -6737,7 +6737,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303833601</Flags>
+            <Flags>303858177</Flags>
         </AMIS_BARCAP2>
         <AMIS_HAVCAP>
             <MisType>3</MisType>
@@ -6797,11 +6797,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-37</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -6815,7 +6815,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>70</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -6947,7 +6947,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -6957,7 +6957,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>0</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>301990145</Flags>
+            <Flags>302006529</Flags>
         </AMIS_SWEEP>
         <AMIS_ALERT>
             <MisType>8</MisType>
@@ -7113,7 +7113,7 @@
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
-            <MinPlanTime>60</MinPlanTime>
+            <MinPlanTime>30</MinPlanTime>
             <MaxPlanTime>99</MaxPlanTime>
             <HoldingTime>0</HoldingTime>
             <HoldingDist>0</HoldingDist>
@@ -7122,8 +7122,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>25</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -7211,7 +7211,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -7221,7 +7221,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>402883391</Flags>
+            <Flags>402867007</Flags>
         </AMIS_OCASTRIKE>
         <AMIS_INTSTRIKE>
             <MisType>14</MisType>
@@ -7255,7 +7255,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7265,7 +7265,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268632883</Flags>
+            <Flags>268649267</Flags>
         </AMIS_INTSTRIKE>
         <AMIS_STRIKE>
             <MisType>15</MisType>
@@ -7299,7 +7299,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -7309,7 +7309,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>268649271</Flags>
         </AMIS_STRIKE>
         <AMIS_DEEPSTRIKE>
             <MisType>16</MisType>
@@ -7343,7 +7343,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -7353,7 +7353,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>268649271</Flags>
         </AMIS_DEEPSTRIKE>
         <AMIS_STSTRIKE>
             <MisType>17</MisType>
@@ -7387,7 +7387,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -7397,7 +7397,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>32</SpecialCapabilities>
-            <Flags>268632832</Flags>
+            <Flags>268649216</Flags>
         </AMIS_STSTRIKE>
         <AMIS_STRATBOMB>
             <MisType>18</MisType>
@@ -7497,9 +7497,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>9</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7519,7 +7519,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7529,7 +7529,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303565314</Flags>
+            <Flags>303598114</Flags>
         </AMIS_ONCALLCAS>
         <AMIS_PRPLANCAS>
             <MisType>21</MisType>
@@ -7541,9 +7541,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>14</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7563,7 +7563,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7573,7 +7573,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270008850</Flags>
+            <Flags>270041650</Flags>
         </AMIS_PRPLANCAS>
         <AMIS_CAS>
             <MisType>22</MisType>
@@ -7585,9 +7585,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7606,8 +7606,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7617,7 +7617,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>34669074</Flags>
+            <Flags>34701874</Flags>
         </AMIS_CAS>
         <AMIS_SAD>
             <MisType>23</MisType>
@@ -7629,9 +7629,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7651,7 +7651,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7661,7 +7661,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>272171522</Flags>
+            <Flags>272187938</Flags>
         </AMIS_SAD>
         <AMIS_INT>
             <MisType>24</MisType>
@@ -7673,9 +7673,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>200</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>160</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>60</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7695,7 +7695,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -7705,7 +7705,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>286851603</Flags>
+            <Flags>286868019</Flags>
         </AMIS_INT>
         <AMIS_BAI>
             <MisType>25</MisType>
@@ -7717,9 +7717,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>14</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>200</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>160</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>60</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -7739,7 +7739,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7749,7 +7749,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270074386</Flags>
+            <Flags>270090802</Flags>
         </AMIS_BAI>
         <AMIS_AWACS>
             <MisType>26</MisType>
@@ -7915,7 +7915,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -7959,7 +7959,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -8003,7 +8003,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -8090,8 +8090,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -8179,7 +8179,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -8222,8 +8222,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>100</MinDistSimilar>
+            <MinTimeSimilar>180</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -8266,8 +8266,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>300</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -8311,7 +8311,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -8867,7 +8867,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -8885,7 +8885,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -8911,7 +8911,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -8929,7 +8929,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -8999,7 +8999,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -9017,7 +9017,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -9148,8 +9148,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -9159,7 +9159,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>0</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>301990145</Flags>
+            <Flags>301994241</Flags>
         </AMIS_SWEEP>
         <AMIS_ALERT>
             <MisType>8</MisType>
@@ -9324,8 +9324,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -9335,7 +9335,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665399</Flags>
+            <Flags>268636727</Flags>
         </AMIS_SEADSTRIKE>
         <AMIS_SEADESCORT>
             <MisType>12</MisType>
@@ -9412,8 +9412,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -9423,7 +9423,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>402883391</Flags>
+            <Flags>402854719</Flags>
         </AMIS_OCASTRIKE>
         <AMIS_INTSTRIKE>
             <MisType>14</MisType>
@@ -9456,8 +9456,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9467,7 +9467,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268632883</Flags>
+            <Flags>268636979</Flags>
         </AMIS_INTSTRIKE>
         <AMIS_STRIKE>
             <MisType>15</MisType>
@@ -9500,8 +9500,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -9511,7 +9511,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>268636983</Flags>
         </AMIS_STRIKE>
         <AMIS_DEEPSTRIKE>
             <MisType>16</MisType>
@@ -9544,8 +9544,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -9555,7 +9555,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>268636983</Flags>
         </AMIS_DEEPSTRIKE>
         <AMIS_STSTRIKE>
             <MisType>17</MisType>
@@ -9588,8 +9588,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -9599,7 +9599,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>32</SpecialCapabilities>
-            <Flags>268632832</Flags>
+            <Flags>268636928</Flags>
         </AMIS_STSTRIKE>
         <AMIS_STRATBOMB>
             <MisType>18</MisType>
@@ -9632,8 +9632,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -9643,7 +9643,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>269189949</Flags>
+            <Flags>269161277</Flags>
         </AMIS_STRATBOMB>
         <AMIS_FAC>
             <MisType>19</MisType>
@@ -9676,8 +9676,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>40</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9687,7 +9687,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303039251</Flags>
+            <Flags>303043347</Flags>
         </AMIS_FAC>
         <AMIS_ONCALLCAS>
             <MisType>20</MisType>
@@ -9720,8 +9720,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9731,7 +9731,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303565314</Flags>
+            <Flags>303569410</Flags>
         </AMIS_ONCALLCAS>
         <AMIS_PRPLANCAS>
             <MisType>21</MisType>
@@ -9764,8 +9764,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9775,7 +9775,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270008850</Flags>
+            <Flags>270012946</Flags>
         </AMIS_PRPLANCAS>
         <AMIS_CAS>
             <MisType>22</MisType>
@@ -9808,8 +9808,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9819,7 +9819,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>34669074</Flags>
+            <Flags>34673170</Flags>
         </AMIS_CAS>
         <AMIS_SAD>
             <MisType>23</MisType>
@@ -9852,8 +9852,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9863,7 +9863,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>272171522</Flags>
+            <Flags>272175618</Flags>
         </AMIS_SAD>
         <AMIS_INT>
             <MisType>24</MisType>
@@ -9896,8 +9896,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -9907,7 +9907,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>286851603</Flags>
+            <Flags>286855699</Flags>
         </AMIS_INT>
         <AMIS_BAI>
             <MisType>25</MisType>
@@ -9940,8 +9940,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -9951,7 +9951,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270074386</Flags>
+            <Flags>270078482</Flags>
         </AMIS_BAI>
         <AMIS_AWACS>
             <MisType>26</MisType>
@@ -10117,7 +10117,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -10161,7 +10161,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -10205,7 +10205,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -10292,8 +10292,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -10381,7 +10381,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -10424,8 +10424,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>500</MinDistSimilar>
+            <MinTimeSimilar>1440</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -10435,7 +10435,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>469958672</Flags>
+            <Flags>469962768</Flags>
         </AMIS_ASHIP>
         <AMIS_PATROL>
             <MisType>37</MisType>
@@ -10469,7 +10469,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -10513,7 +10513,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -11069,7 +11069,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -11087,7 +11087,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -11113,7 +11113,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -11131,7 +11131,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -11201,7 +11201,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -11219,7 +11219,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -11351,7 +11351,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -11527,7 +11527,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -11615,7 +11615,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -11659,7 +11659,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -11703,7 +11703,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -11747,7 +11747,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -11791,7 +11791,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -11923,7 +11923,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -11967,7 +11967,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12010,8 +12010,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12055,7 +12055,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12099,7 +12099,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -12143,7 +12143,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12319,7 +12319,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12363,7 +12363,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12407,7 +12407,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12494,8 +12494,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -12583,7 +12583,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12627,7 +12627,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -12671,7 +12671,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -12715,7 +12715,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -13271,11 +13271,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-25</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -13289,7 +13289,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -13299,7 +13299,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303833601</Flags>
+            <Flags>303858177</Flags>
         </AMIS_BARCAP1>
         <AMIS_BARCAP2>
             <MisType>2</MisType>
@@ -13315,11 +13315,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-25</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -13333,7 +13333,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -13343,7 +13343,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303833601</Flags>
+            <Flags>303858177</Flags>
         </AMIS_BARCAP2>
         <AMIS_HAVCAP>
             <MisType>3</MisType>
@@ -13403,11 +13403,11 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>90</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
-            <LoiterOffset>0</LoiterOffset>
+            <LoiterOffset>-37</LoiterOffset>
             <LoiterTrackDist>0</LoiterTrackDist>
             <LoiterTimeOnEscort>0</LoiterTimeOnEscort>
             <MisStrength>2</MisStrength>
@@ -13421,7 +13421,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>90</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -13553,7 +13553,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -13563,7 +13563,7 @@
             <FormationTypePostSplit>11</FormationTypePostSplit>
             <FormationSpacingPostSplit>0</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>301990145</Flags>
+            <Flags>302022913</Flags>
         </AMIS_SWEEP>
         <AMIS_ALERT>
             <MisType>8</MisType>
@@ -13729,7 +13729,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -13817,7 +13817,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -13861,7 +13861,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -13871,7 +13871,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268632883</Flags>
+            <Flags>402883379</Flags>
         </AMIS_INTSTRIKE>
         <AMIS_STRIKE>
             <MisType>15</MisType>
@@ -13905,7 +13905,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -13915,7 +13915,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>402883383</Flags>
         </AMIS_STRIKE>
         <AMIS_DEEPSTRIKE>
             <MisType>16</MisType>
@@ -13949,7 +13949,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -13959,7 +13959,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>268665655</Flags>
+            <Flags>402883383</Flags>
         </AMIS_DEEPSTRIKE>
         <AMIS_STSTRIKE>
             <MisType>17</MisType>
@@ -13993,7 +13993,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -14003,7 +14003,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>32</SpecialCapabilities>
-            <Flags>268632832</Flags>
+            <Flags>268665600</Flags>
         </AMIS_STSTRIKE>
         <AMIS_STRATBOMB>
             <MisType>18</MisType>
@@ -14103,9 +14103,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>9</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14125,7 +14125,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14135,7 +14135,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>303565314</Flags>
+            <Flags>303565346</Flags>
         </AMIS_ONCALLCAS>
         <AMIS_PRPLANCAS>
             <MisType>21</MisType>
@@ -14147,9 +14147,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>14</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14169,7 +14169,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14179,7 +14179,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270008850</Flags>
+            <Flags>270008882</Flags>
         </AMIS_PRPLANCAS>
         <AMIS_CAS>
             <MisType>22</MisType>
@@ -14191,9 +14191,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14212,8 +14212,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14223,7 +14223,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>34669074</Flags>
+            <Flags>34669106</Flags>
         </AMIS_CAS>
         <AMIS_SAD>
             <MisType>23</MisType>
@@ -14235,9 +14235,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>150</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>150</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>600</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14257,7 +14257,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14267,7 +14267,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>272171522</Flags>
+            <Flags>272204322</Flags>
         </AMIS_SAD>
         <AMIS_INT>
             <MisType>24</MisType>
@@ -14279,9 +14279,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>16</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>200</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>160</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>60</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14301,7 +14301,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -14311,7 +14311,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>286851603</Flags>
+            <Flags>286884403</Flags>
         </AMIS_INT>
         <AMIS_BAI>
             <MisType>25</MisType>
@@ -14323,9 +14323,9 @@
             <RouteWpAction>0</RouteWpAction>
             <TgtWpAction>14</TgtWpAction>
             <TgtMinAlt>120</TgtMinAlt>
-            <TgtMaxAlt>200</TgtMaxAlt>
+            <TgtMaxAlt>250</TgtMaxAlt>
             <MisAltLowProfile>0</MisAltLowProfile>
-            <MisAltHighProfile>160</MisAltHighProfile>
+            <MisAltHighProfile>220</MisAltHighProfile>
             <SeparationTime>60</SeparationTime>
             <LoiterTime>20</LoiterTime>
             <LoiterTimeMinimum>10</LoiterTimeMinimum>
@@ -14345,7 +14345,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>60</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14355,7 +14355,7 @@
             <FormationTypePostSplit>1</FormationTypePostSplit>
             <FormationSpacingPostSplit>-4</FormationSpacingPostSplit>
             <SpecialCapabilities>0</SpecialCapabilities>
-            <Flags>270074386</Flags>
+            <Flags>270107186</Flags>
         </AMIS_BAI>
         <AMIS_AWACS>
             <MisType>26</MisType>
@@ -14521,7 +14521,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14565,7 +14565,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14609,7 +14609,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14696,8 +14696,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -14785,7 +14785,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14828,8 +14828,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
-            <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinDistSimilar>100</MinDistSimilar>
+            <MinTimeSimilar>90</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -14873,7 +14873,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -14917,7 +14917,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -15473,7 +15473,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -15491,7 +15491,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -15517,7 +15517,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -15535,7 +15535,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -15605,7 +15605,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -15623,7 +15623,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -15755,7 +15755,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -15931,7 +15931,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -16019,7 +16019,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -16063,7 +16063,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16107,7 +16107,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -16151,7 +16151,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -16195,7 +16195,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -16327,7 +16327,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16371,7 +16371,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16414,8 +16414,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16459,7 +16459,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16503,7 +16503,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -16547,7 +16547,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16723,7 +16723,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16767,7 +16767,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16811,7 +16811,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -16898,8 +16898,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -16987,7 +16987,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -17031,7 +17031,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -17075,7 +17075,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -17119,7 +17119,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -17675,7 +17675,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -17693,7 +17693,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -17719,7 +17719,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>0</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -17737,7 +17737,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>35</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -17807,7 +17807,7 @@
             <MisAltLowProfile>0</MisAltLowProfile>
             <MisAltHighProfile>320</MisAltHighProfile>
             <SeparationTime>-120</SeparationTime>
-            <LoiterTime>30</LoiterTime>
+            <LoiterTime>45</LoiterTime>
             <LoiterTimeMinimum>15</LoiterTimeMinimum>
             <LoiterDist>25</LoiterDist>
             <LoiterDirection>0</LoiterDirection>
@@ -17825,7 +17825,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>30</MinTimeSimilar>
+            <MinTimeSimilar>45</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>-2</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -17957,7 +17957,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>10</MinTimeSimilar>
+            <MinTimeSimilar>20</MinTimeSimilar>
             <FormationTypePrePush>11</FormationTypePrePush>
             <FormationSpacingPrePush>0</FormationSpacingPrePush>
             <FormationTypePreTgt>0</FormationTypePreTgt>
@@ -18133,7 +18133,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>11</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>3</FormationTypePreTgt>
@@ -18221,7 +18221,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -18265,7 +18265,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18309,7 +18309,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -18353,7 +18353,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -18397,7 +18397,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -18529,7 +18529,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18573,7 +18573,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18616,8 +18616,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
-            <MinDistSimilar>0</MinDistSimilar>
-            <MinTimeSimilar>0</MinTimeSimilar>
+            <MinDistSimilar>10</MinDistSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18661,7 +18661,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18705,7 +18705,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -18749,7 +18749,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>4</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>80</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18925,7 +18925,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -18969,7 +18969,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -19013,7 +19013,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>3</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>60</MinTimeSimilar>
+            <MinTimeSimilar>120</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -19100,8 +19100,8 @@
             <MinDistToFlot>0</MinDistToFlot>
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>0</EscortType>
-            <MinDistSimilar>1</MinDistSimilar>
-            <MinTimeSimilar>5</MinTimeSimilar>
+            <MinDistSimilar>5</MinDistSimilar>
+            <MinTimeSimilar>240</MinTimeSimilar>
             <FormationTypePrePush>2</FormationTypePrePush>
             <FormationSpacingPrePush>4</FormationSpacingPrePush>
             <FormationTypePreTgt>2</FormationTypePreTgt>
@@ -19189,7 +19189,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -19233,7 +19233,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>10</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>6</FormationTypePreTgt>
@@ -19277,7 +19277,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
@@ -19321,7 +19321,7 @@
             <MaxDistToFlot>0</MaxDistToFlot>
             <EscortType>7</EscortType>
             <MinDistSimilar>55</MinDistSimilar>
-            <MinTimeSimilar>20</MinTimeSimilar>
+            <MinTimeSimilar>40</MinTimeSimilar>
             <FormationTypePrePush>1</FormationTypePrePush>
             <FormationSpacingPrePush>-4</FormationSpacingPrePush>
             <FormationTypePreTgt>1</FormationTypePreTgt>
